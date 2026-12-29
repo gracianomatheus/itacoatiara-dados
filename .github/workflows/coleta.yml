@@ -13,9 +13,11 @@ concurrency:
 jobs:
   coleta:
     runs-on: ubuntu-latest
-    timeout-minutes: 14
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          ref: main                 # rodada que esperou na fila comeca do que a anterior gravou
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
         with:
           python-version: "3.13"
@@ -34,4 +36,4 @@ jobs:
           git add dados
           git diff --cached --quiet && exit 0
           git commit -q -m "coleta $(date -u +%FT%H:%MZ)"
-          git pull -q --rebase && git push -q
+          git pull -q --rebase -X theirs && git push -q

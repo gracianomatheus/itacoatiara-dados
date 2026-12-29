@@ -1,6 +1,6 @@
 """NOAA GFS: vento, rajada, temperatura e chuva previstos na costa de Itacoatiara. Mesma origem do Surfguru."""
-import datetime as dt, math, time
-from .comum import FonteFalhou, baixa, iso
+import datetime as dt, math
+from .comum import FonteFalhou, baixa, iso, le_varios, varios
 from .noaa import ciclos
 
 BASE = "https://nomads.ncep.noaa.gov/cgi-bin/filter_gfs_0p25.pl"
@@ -61,21 +61,7 @@ def coleta(agora, anterior, pega=None, pausa=0.6):
         except Exception as e:
             erro = e
             continue
-        serie, falhas = [], 0
-        for p in PASSOS:
-            for vez in (1, 2):
-                try:
-                    serie.append(ponto(c, p, le_grib(pega(endereco(c, p)))))
-                    break
-                except ImportError:
-                    raise
-                except Exception as e:
-                    erro = e
-                    time.sleep(pausa * 4 * vez)
-            else:
-                falhas += 1
-                if falhas > 6:
-                    raise FonteFalhou("GFS falhou em muitos horarios: %s" % erro)
-            time.sleep(pausa)
+        B = varios(PASSOS, lambda p: pega(endereco(c, p)), pausa)
+        serie = le_varios(PASSOS, B, lambda p, b: ponto(c, p, le_grib(b)), "GFS")
         return dict(fonte="gfs", rodada=iso(c), serie=serie)
     raise FonteFalhou("nenhuma rodada do GFS disponivel: %s" % erro)

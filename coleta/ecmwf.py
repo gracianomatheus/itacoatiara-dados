@@ -1,7 +1,7 @@
 """ECMWF, o centro europeu de previsao: segundo modelo de ondas, usado para conferir o da NOAA.
 Dados abertos, licenca CC BY 4.0. O arquivo .index diz em que pedaco do arquivo esta a altura de onda: baixa-se so isso (uns 400 KB)."""
-import datetime as dt, json, time
-from .comum import UTC, FonteFalhou, baixa, iso
+import datetime as dt, json
+from .comum import UTC, FonteFalhou, baixa, iso, le_varios, varios
 
 BASE = "https://data.ecmwf.int/forecasts/%Y%m%d/%Hz/ifs/0p25/wave/%Y%m%d%H0000"
 PONTO = (-23.0, -43.0)
@@ -38,29 +38,21 @@ def coleta(agora, anterior, pega=None, pausa=1):
     for c in ciclos(agora):
         if anterior and anterior.get("rodada") == iso(c):
             return anterior
-        P, serie, falhas = passos(c), [], 0
+        P = passos(c)
         ini = c.strftime(BASE)
         try:
             pega(f"{ini}-{P[-1]}h-wave-fc.index")
         except Exception as e:
             erro = e
             continue
-        for p in P:
-            try:
-                L = [json.loads(l) for l in pega(f"{ini}-{p}h-wave-fc.index").decode().splitlines() if l.strip()]
-                x = next(l for l in L if l["param"] == "swh")
-                o, n = int(x["_offset"]), int(x["_length"])
-                if not 1000 < n < 3_000_000:
-                    raise FonteFalhou("tamanho estranho")
-                b = pega(f"{ini}-{p}h-wave-fc.grib2", (o, o + n - 1))
-                serie.append(dict(t=int((c + dt.timedelta(hours=p)).timestamp()), altura=altura(b)))
-            except ImportError:
-                raise
-            except Exception as e:
-                erro = e
-                falhas += 1
-                if falhas > 6:
-                    raise FonteFalhou("ECMWF falhou em muitos horarios: %s" % erro)
-            time.sleep(pausa)
+
+        def pedaco(p):
+            L = [json.loads(l) for l in pega(f"{ini}-{p}h-wave-fc.index").decode().splitlines() if l.strip()]
+            x = next(l for l in L if l["param"] == "swh")
+            o, n = int(x["_offset"]), int(x["_length"])
+            if not 1000 < n < 3_000_000:
+                raise FonteFalhou("tamanho estranho")
+            return pega(f"{ini}-{p}h-wave-fc.grib2", (o, o + n - 1))
+        serie = le_varios(P, varios(P, pedaco, pausa), lambda p, b: dict(t=int((c + dt.timedelta(hours=p)).timestamp()), altura=altura(b)), "ECMWF")
         return dict(fonte="ecmwf", rodada=iso(c), serie=serie)
     raise FonteFalhou("nenhuma rodada do ECMWF disponivel: %s" % erro)

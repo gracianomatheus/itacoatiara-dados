@@ -1,6 +1,6 @@
 """NOAA GFS-Wave, que e o modelo WaveWatch III rodado pela NOAA: a mesma familia do Surfguru. Baixa so o recorte em frente a Itacoatiara, em GRIB2."""
-import datetime as dt, time, sys
-from .comum import UTC, FonteFalhou, baixa, iso
+import datetime as dt, sys
+from .comum import UTC, FonteFalhou, baixa, iso, le_varios, varios
 
 BASE = "https://nomads.ncep.noaa.gov/cgi-bin/filter_gfswave.pl"
 VARS = ["HTSGW", "PERPW", "DIRPW", "SWELL", "SWPER", "SWDIR", "WVHGT", "WVPER", "WVDIR", "WIND", "WDIR"]
@@ -69,21 +69,7 @@ def coleta(agora, anterior, pega=None, pausa=0.6):
         except Exception as e:
             erro = e
             continue
-        serie, falhas = [], 0
-        for p in PASSOS:
-            for vez in (1, 2):
-                try:
-                    serie.append(ponto(c, p, le_grib(pega(endereco(c, p)))))
-                    break
-                except ImportError:
-                    raise
-                except Exception as e:
-                    erro = e
-                    time.sleep(pausa * 4 * vez)
-            else:
-                falhas += 1
-                if falhas > 6:
-                    raise FonteFalhou("NOAA falhou em muitos horarios: %s" % erro)
-            time.sleep(pausa)                                              # a NOAA limita a 120 pedidos por minuto
+        B = varios(PASSOS, lambda p: pega(endereco(c, p)), pausa)                                 # pausa: a NOAA limita a 120 pedidos por minuto
+        serie = le_varios(PASSOS, B, lambda p, b: ponto(c, p, le_grib(b)), "NOAA")
         return dict(fonte="noaa", rodada=iso(c), serie=serie)
     raise FonteFalhou("nenhuma rodada da NOAA disponivel: %s" % erro)

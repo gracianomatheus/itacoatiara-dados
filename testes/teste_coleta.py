@@ -209,6 +209,27 @@ class Condicao(unittest.TestCase):
         s = self.k(manual(("", ""))); self.assertEqual(s["agua"]["situacao"], "sem dado"); self.assertNotIn("None", json.dumps(s["textos"]))
         s = self.k(manual(("propria", "2027-05-01"))); self.assertEqual(s["agua"]["situacao"], "sem dado")
 
+    def test_varios_pedidos_juntos(self):
+        import threading, time
+        from coleta.comum import le_varios, varios
+        agora, pico, t, tr, vistos = [0], [0], [], threading.Lock(), {}
+        def pega(i):
+            with tr:
+                agora[0] += 1; pico[0] = max(pico[0], agora[0]); t.append(time.monotonic()); vistos[i] = vistos.get(i, 0) + 1
+            time.sleep(.03)
+            with tr:
+                agora[0] -= 1
+            if i == 5 and vistos[i] == 1: raise OSError("tropeco")          # falha uma vez e volta
+            if i == 7: raise OSError("sempre fora")
+            return b"%d" % i
+        r = varios(range(20), pega, .01)
+        self.assertEqual(le_varios(range(20), r, lambda i, b: int(b), "X"), [i for i in range(20) if i != 7])
+        self.assertLessEqual(pico[0], 4); self.assertGreater(pico[0], 1); self.assertGreater(min(b - a for a, b in zip(sorted(t), sorted(t)[1:])), .005)
+        n = []
+        r = varios(range(200), lambda i: n.append(i) or cai(), 0)           # fonte fora do ar: desiste cedo
+        self.assertLess(len(n), 40)
+        with self.assertRaises(FonteFalhou): le_varios(range(200), r, lambda i, b: b, "X")
+
     def test_boletim_do_inea(self):
         L = lambda **k: AG.le(boletim(**k), link(), AGORA)
         self.assertEqual((L()["coleta"], L()["resultado"], [p["codigo"] for p in L()["pontos"]]), ("2026-12-21", "propria", ["IA001", "IA000"]))
