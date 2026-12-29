@@ -1,0 +1,37 @@
+name: coleta
+on:
+  schedule:
+    - cron: "4,19,34,49 * * * *"   # a cada 15 minutos
+  workflow_dispatch:                # botao "Run workflow"
+  push:
+    paths: ["manual/**"]            # salvou a agua ou um aviso a mao: atualiza na hora
+permissions:
+  contents: write                   # so grava neste repositorio
+concurrency:
+  group: coleta
+  cancel-in-progress: false
+jobs:
+  coleta:
+    runs-on: ubuntu-latest
+    timeout-minutes: 14
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -q -r requirements.txt
+        continue-on-error: true     # so a NOAA precisa disto; sem ela, a previsao vem do Open-Meteo
+      - name: Coleta
+        env:
+          SIMCOSTA_CHAVE: ${{ secrets.SIMCOSTA_CHAVE }}
+        run: python -m coleta
+      - name: Guarda o resultado
+        if: always()
+        run: |
+          git config user.name "coleta"
+          git config user.email "coleta@users.noreply.github.com"
+          git add dados
+          git diff --cached --quiet && exit 0
+          git commit -q -m "coleta $(date -u +%FT%H:%MZ)"
+          git pull -q --rebase && git push -q

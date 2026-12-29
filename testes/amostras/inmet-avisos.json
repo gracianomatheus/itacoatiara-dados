@@ -1,0 +1,44 @@
+{
+ "hoje": [
+  {
+   "id": 56876,
+   "id_aviso": 28999,
+   "descricao": "Onda de Calor",
+   "severidade": "Grande Perigo",
+   "id_severidade": 8,
+   "inicio": "2026-12-27 08:45",
+   "fim": "2026-12-29 23:59",
+   "aviso_cor": "#F80703",
+   "encerrado": false,
+   "alterado": false,
+   "geocodes": "3303302,3304557,3302700,3304904",
+   "riscos": [
+    "Risco à saúde. Temperatura 5ºC acima da média por período maior do que 5 dias. "
+   ],
+   "instrucoes": [
+    "Contate a Defesa Civil (telefone: 199)."
+   ]
+  }
+ ],
+ "futuro": [
+  {
+   "id": 56876,
+   "id_aviso": 28999,
+   "descricao": "Onda de Calor",
+   "severidade": "Grande Perigo",
+   "id_severidade": 8,
+   "inicio": "2026-12-27 08:45",
+   "fim": "2026-12-29 23:59",
+   "aviso_cor": "#F80703",
+   "encerrado": false,
+   "alterado": false,
+   "geocodes": "3303302,3304557,3302700,3304904",
+   "riscos": [
+    "Risco à saúde. Temperatura 5ºC acima da média por período maior do que 5 dias. "
+   ],
+   "instrucoes": [
+    "Contate a Defesa Civil (telefone: 199)."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "estacao": {
+  "UF": "RJ",
+  "CODIGO": "A627",
+  "NOME": "NITERÓI",
+  "GEOCODE": "3303302"
+ },
+ "dados": {
+  "DC_NOME": "NITERÓI",
+  "TEM_SEN": "33",
+  "TEM_MIN": "32.5",
+  "TEM_MAX": "33.7",
+  "UMD_MIN": "55",
+  "UMD_MAX": "63",
+  "DT_MEDICAO": "2026-12-27",
+  "TEM_INS": "33.1",
+  "UMD_INS": "57",
+  "CD_ESTACAO": "A627",
+  "HR_MEDICAO": "2000",
+  "VEN_DIR": "13",
+  "VEN_VEL": "3.7",
+  "VEN_RAJ": "8.9",
+  "CHUVA": "0",
+  "PRE_INS": "1011",
+  "RAD_GLO": "1201.3"
+ }
+}
