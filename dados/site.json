@@ -1,0 +1,1852 @@
+{
+ "versao": 1,
+ "atualizado": "2026-12-29T20:05-03:00",
+ "veredito_publicado": false,
+ "condicao": "calor",
+ "textos": {
+  "morador": {
+   "titulo": "CALOR EXTREMO",
+   "frase": "Evite a areia e o sol das 10h às 16h. Beba água mesmo sem sede e cuide de crianças, idosos e animais."
+  },
+  "visitante": {
+   "pergunta": "Como está a praia hoje?",
+   "grande": "CALOR",
+   "sub": "EXTREMO",
+   "frase": "Venha antes das 10h ou depois das 16h. Traga água, chapéu e protetor, e deixe a trilha para outro dia."
+  },
+  "surfista": {
+   "titulo": "MAR COM ONDA",
+   "frase": "Vaga de vento de sudeste, 1,2 m e 5 s. Vento oeste de 7 km/h, de lado. Calor extremo: evite das 10h às 16h."
+  }
+ },
+ "nota": null,
+ "mar": {
+  "altura": 1.25,
+  "periodo": 5.02,
+  "direcao": 127.08,
+  "swell": {
+   "altura": 0.3,
+   "periodo": 10.24,
+   "direcao": 172.1,
+   "rumo": "S"
+  },
+  "vaga": {
+   "altura": 1.21,
+   "periodo": 5.02,
+   "direcao": 114.69,
+   "rumo": "SE"
+  },
+  "hora": "2026-12-29T19:50-03:00",
+  "tipo": "medido",
+  "fonte": "ilha-do-pai",
+  "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
+  "temp_agua": null,
+  "reserva": false,
+  "rumo": "SE",
+  "tamanho": "com onda",
+  "energia": 982,
+  "potencia": 3.8
+ },
+ "vento": {
+  "kmh": 7,
+  "direcao": 248.985,
+  "hora": "2026-12-29T19:21-03:00",
+  "fonte": "boia RJ-4, perto de Copacabana (SiMCosta)",
+  "rumo": "W",
+  "lado": "lateral"
+ },
+ "tempo": {
+  "temp": 33,
+  "indice": 37,
+  "hora": "2026-12-29T19:00-03:00",
+  "fonte": "INMET, estação Niterói",
+  "resumo": "Muitas nuvens"
+ },
+ "chuva24": {
+  "mm": 0.0,
+  "fonte": "Open-Meteo"
+ },
+ "agua": {
+  "situacao": "sem dado",
+  "coleta": null,
+  "ultima": null,
+  "enterococos": null,
+  "pontos": [],
+  "url": null
+ },
+ "mare": {
+  "fonte": "modelo Open-Meteo",
+  "eventos": [
+   {
+    "t": "2026-12-29T06:10-03:00",
+    "tipo": "cheia"
+   },
+   {
+    "t": "2026-12-29T12:38-03:00",
+    "tipo": "baixa"
+   },
+   {
+    "t": "2026-12-29T17:37-03:00",
+    "tipo": "cheia"
+   },
+   {
+    "t": "2026-12-30T01:30-03:00",
+    "tipo": "baixa"
+   },
+   {
+    "t": "2026-12-30T06:30-03:00",
+    "tipo": "cheia"
+   },
+   {
+    "t": "2026-12-30T13:38-03:00",
+    "tipo": "baixa"
+   },
+   {
+    "t": "2026-12-30T18:21-03:00",
+    "tipo": "cheia"
+   },
+   {
+    "t": "2026-12-31T02:30-03:00",
+    "tipo": "baixa"
+   },
+   {
+    "t": "2026-12-31T07:15-03:00",
+    "tipo": "cheia"
+   },
+   {
+    "t": "2026-12-31T14:40-03:00",
+    "tipo": "baixa"
+   },
+   {
+    "t": "2026-12-31T19:30-03:00",
+    "tipo": "cheia"
+   },
+   {
+    "t": "2027-01-01T03:50-03:00",
+    "tipo": "baixa"
+   },
+   {
+    "t": "2027-01-01T08:20-03:00",
+    "tipo": "cheia"
+   },
+   {
+    "t": "2027-01-01T16:00-03:00",
+    "tipo": "baixa"
+   },
+   {
+    "t": "2027-01-01T22:30-03:00",
+    "tipo": "cheia"
+   },
+   {
+    "t": "2027-01-02T05:10-03:00",
+    "tipo": "baixa"
+   },
+   {
+    "t": "2027-01-02T10:00-03:00",
+    "tipo": "cheia"
+   },
+   {
+    "t": "2027-01-02T17:12-03:00",
+    "tipo": "baixa"
+   },
+   {
+    "t": "2027-01-03T00:00-03:00",
+    "tipo": "cheia"
+   },
+   {
+    "t": "2027-01-03T06:20-03:00",
+    "tipo": "baixa"
+   }
+  ]
+ },
+ "sol": {
+  "nasce": "05:08",
+  "poe": "18:40"
+ },
+ "previsao": {
+  "fonte": "noaa",
+  "rodada": "2026-12-29T15:00-03:00",
+  "ajuste": 1.42,
+  "dias": [
+   {
+    "data": "2026-12-29",
+    "manha": null,
+    "tarde": {
+     "hora": 15,
+     "altura": 1.2,
+     "periodo": 6,
+     "direcao": 182,
+     "rumo": "S",
+     "vento": 21,
+     "vento_dir": 114,
+     "vento_rumo": "SE",
+     "lado": "maral",
+     "segundo": 1.1
+    },
+    "min": 1.2,
+    "max": 1.3,
+    "confianca": "alta"
+   },
+   {
+    "data": "2026-12-30",
+    "manha": {
+     "hora": 9,
+     "altura": 1.2,
+     "periodo": 6,
+     "direcao": 180,
+     "rumo": "S",
+     "vento": 8,
+     "vento_dir": 36,
+     "vento_rumo": "NE",
+     "lado": "terral",
+     "segundo": 1.2
+    },
+    "tarde": {
+     "hora": 15,
+     "altura": 1.2,
+     "periodo": 6,
+     "direcao": 176,
+     "rumo": "S",
+     "vento": 22,
+     "vento_dir": 117,
+     "vento_rumo": "SE",
+     "lado": "maral",
+     "segundo": 1.3
+    },
+    "min": 1.1,
+    "max": 1.5,
+    "confianca": "alta"
+   },
+   {
+    "data": "2026-12-31",
+    "manha": {
+     "hora": 9,
+     "altura": 1.0,
+     "periodo": 6,
+     "direcao": 170,
+     "rumo": "S",
+     "vento": 11,
+     "vento_dir": 13,
+     "vento_rumo": "N",
+     "lado": "terral",
+     "segundo": 1.0
+    },
+    "tarde": {
+     "hora": 15,
+     "altura": 1.0,
+     "periodo": 6,
+     "direcao": 153,
+     "rumo": "SE",
+     "vento": 19,
+     "vento_dir": 116,
+     "vento_rumo": "SE",
+     "lado": "maral",
+     "segundo": 1.0
+    },
+    "min": 1.0,
+    "max": 1.1,
+    "confianca": "alta"
+   },
+   {
+    "data": "2027-01-01",
+    "manha": {
+     "hora": 9,
+     "altura": 0.8,
+     "periodo": 6,
+     "direcao": 151,
+     "rumo": "SE",
+     "vento": 11,
+     "vento_dir": 99,
+     "vento_rumo": "E",
+     "lado": "lateral",
+     "segundo": 0.8
+    },
+    "tarde": {
+     "hora": 15,
+     "altura": 0.8,
+     "periodo": 3,
+     "direcao": 153,
+     "rumo": "SE",
+     "vento": 19,
+     "vento_dir": 142,
+     "vento_rumo": "SE",
+     "lado": "maral",
+     "segundo": 0.8
+    },
+    "min": 0.8,
+    "max": 0.9,
+    "confianca": "alta"
+   },
+   {
+    "data": "2027-01-02",
+    "manha": {
+     "hora": 9,
+     "altura": 1.0,
+     "periodo": 7,
+     "direcao": 190,
+     "rumo": "S",
+     "vento": 10,
+     "vento_dir": 116,
+     "vento_rumo": "SE",
+     "lado": "maral",
+     "segundo": 1.0
+    },
+    "tarde": {
+     "hora": 15,
+     "altura": 1.3,
+     "periodo": 4,
+     "direcao": 190,
+     "rumo": "S",
+     "vento": 31,
+     "vento_dir": 129,
+     "vento_rumo": "SE",
+     "lado": "maral",
+     "segundo": 1.2
+    },
+    "min": 1.0,
+    "max": 1.3,
+    "confianca": "baixa"
+   },
+   {
+    "data": "2027-01-03",
+    "manha": {
+     "hora": 9,
+     "altura": 1.4,
+     "periodo": 7,
+     "direcao": 180,
+     "rumo": "S",
+     "vento": 11,
+     "vento_dir": 104,
+     "vento_rumo": "E",
+     "lado": "lateral",
+     "segundo": 1.4
+    },
+    "tarde": {
+     "hora": 15,
+     "altura": 1.7,
+     "periodo": 13,
+     "direcao": 183,
+     "rumo": "S",
+     "vento": 25,
+     "vento_dir": 117,
+     "vento_rumo": "SE",
+     "lado": "maral",
+     "segundo": 1.7
+    },
+    "min": 1.4,
+    "max": 1.7,
+    "confianca": "media"
+   },
+   {
+    "data": "2027-01-04",
+    "manha": {
+     "hora": 9,
+     "altura": 2.3,
+     "periodo": 14,
+     "direcao": 182,
+     "rumo": "S",
+     "vento": 4,
+     "vento_dir": 107,
+     "vento_rumo": "E",
+     "lado": "lateral",
+     "segundo": 2.4
+    },
+    "tarde": {
+     "hora": 15,
+     "altura": 2.2,
+     "periodo": 14,
+     "direcao": 181,
+     "rumo": "S",
+     "vento": 22,
+     "vento_dir": 122,
+     "vento_rumo": "SE",
+     "lado": "maral",
+     "segundo": 2.3
+    },
+    "min": 2.2,
+    "max": 2.3,
+    "confianca": "baixa"
+   },
+   {
+    "data": "2027-01-05",
+    "manha": {
+     "hora": 9,
+     "altura": 1.7,
+     "periodo": 12,
+     "direcao": 180,
+     "rumo": "S",
+     "vento": 7,
+     "vento_dir": 118,
+     "vento_rumo": "SE",
+     "lado": "maral",
+     "segundo": 1.8
+    },
+    "tarde": {
+     "hora": 15,
+     "altura": 1.6,
+     "periodo": 12,
+     "direcao": 181,
+     "rumo": "S",
+     "vento": 24,
+     "vento_dir": 116,
+     "vento_rumo": "SE",
+     "lado": "maral",
+     "segundo": 1.7
+    },
+    "min": 1.6,
+    "max": 1.7,
+    "confianca": "media"
+   }
+  ],
+  "horas": [
+   {
+    "t": "2026-12-29T15:00-03:00",
+    "hora": 15,
+    "altura": 1.2,
+    "modelo": 1.2,
+    "periodo": 6,
+    "direcao": 182,
+    "rumo": "S",
+    "swell": {
+     "altura": 0.9,
+     "periodo": 6,
+     "direcao": 183,
+     "rumo": "S"
+    },
+    "vaga": {
+     "altura": 0.5,
+     "periodo": 3,
+     "direcao": 114,
+     "rumo": "SE"
+    },
+    "vento": 21,
+    "vento_dir": 114,
+    "vento_rumo": "SE",
+    "lado": "maral",
+    "rajada": 26,
+    "temp": 28,
+    "chuva": 0.0,
+    "segundo": 1.1,
+    "confianca": "alta"
+   },
+   {
+    "t": "2026-12-29T18:00-03:00",
+    "hora": 18,
+    "altura": 1.3,
+    "modelo": 1.3,
+    "periodo": 4,
+    "direcao": 174,
+    "rumo": "S",
+    "swell": {
+     "altura": 0.7,
+     "periodo": 9,
+     "direcao": 188,
+     "rumo": "S"
+    },
+    "vaga": {
+     "altura": 0.9,
+     "periodo": 4,
+     "direcao": 114,
+     "rumo": "SE"
+    },
+    "vento": 22,
+    "vento_dir": 101,
+    "vento_rumo": "E",
+    "lado": "lateral",
+    "rajada": 31,
+    "temp": 27,
+    "chuva": 0.0,
+    "segundo": 1.3,
+    "confianca": "alta"
+   },
+   {
+    "t": "2026-12-29T21:00-03:00",
+    "hora": 21,
+    "altura": 1.3,
+    "modelo": 1.4,
+    "periodo": 5,
+    "direcao": 178,
+    "rumo": "S",
+    "swell": {
+     "altura": 0.8,
+     "periodo": 9,
+     "direcao": 190,
+     "rumo": "S"
+    },
+    "vaga": {
+     "altura": 0.9,
+     "periodo": 5,
+     "direcao": 111,
+     "rumo": "E"
+    },
+    "vento": 16,
+    "vento_dir": 74,
+    "vento_rumo": "E",
+    "lado": "lateral",
+    "rajada": 18,
+    "temp": 26,
+    "chuva": 0.0,
+    "segundo": 1.3,
+    "confianca": "alta"
+   },
+   {
+    "t": "2026-12-30T00:00-03:00",
+    "hora": 0,
+    "altura": 1.4,
+    "modelo": 1.4,
+    "periodo": 6,
+    "direcao": 180,
+    "rumo": "S",
+    "swell": {
+     "altura": 1.0,
+     "periodo": 6,
+     "direcao": 109,
+     "rumo": "E"
+    },
+    "vaga": {
+     "altura": 1.8,
+     "periodo": 6,
+     "direcao": 83,
+     "rumo": "E"
+    },
+    "vento": 10,
+    "vento_dir": 59,
+    "vento_rumo": "NE",
+    "lado": "terral",
+    "rajada": 10,
+    "temp": 26,
+    "chuva": 0.0,
+    "segundo": 1.4,
+    "confianca": "alta"
+   },
+   {
+    "t": "2026-12-30T03:00-03:00",
+    "hora": 3,
+    "altura": 1.3,
+    "modelo": 1.3,
+    "periodo": 6,
+    "direcao": 180,
+    "rumo": "S",
+    "swell": {
+     "altura": 1.0,
+     "periodo": 6,
+     "direcao": 106,
+     "rumo": "E"
+    },
+    "vaga": {
+     "altura": 1.7,
+     "periodo": 6,
+     "direcao": 82,
+     "rumo": "E"
+    },
+    "vento": 9,
+    "vento_dir": 32,
+    "vento_rumo": "NE",
+    "lado": "terral",
+    "rajada": 12,
+    "temp": 25,
+    "chuva": 0.0,
+    "segundo": 1.3,
+    "confianca": "alta"
+   },
+   {
+    "t": "2026-12-30T06:00-03:00",
+    "hora": 6,
+    "altura": 1.2,
+    "modelo": 1.2,
+    "periodo": 6,
+    "direcao": 181,
+    "rumo": "S",
+    "swell": {
+     "altura": 0.9,
+     "periodo": 6,
+     "direcao": 105,
+     "rumo": "E"
+    },
+    "vaga": {
+     "altura": 1.5,
+     "periodo": 6,
+     "direcao": 84,
+     "rumo": "E"
+    },
+    "vento": 9,
+    "vento_dir": 27,
+    "vento_rumo": "NE",
+    "lado": "terral",
+    "rajada": 10,
+    "temp": 25,
+    "chuva": 0.0,
+    "segundo": 1.2,
+    "confianca": "alta"
+   },
+   {
+    "t": "2026-12-30T09:00-03:00",
+    "hora": 9,
+    "altura": 1.2,
+    "modelo": 1.2,
+    "periodo": 6,
+    "direcao": 180,
+    "rumo": "S",
+    "swell": {
+     "altura": 0.8,
+     "periodo": 8,
+     "direcao": 188,
+     "rumo": "S"
+    },
+    "vaga": {
+     "altura": 1.9,
+     "periodo": 6,
+     "direcao": 73,
+     "rumo": "E"
+    },
+    "vento": 8,
+    "vento_dir": 36,
+    "vento_rumo": "NE",
+    "lado": "terral",
+    "rajada": 9,
+    "temp": 28,
+    "chuva": 0.0,
+    "segundo": 1.2,
+    "confianca": "alta"
+   },
+   {
+    "t": "2026-12-30T12:00-03:00",
+    "hora": 12,
+    "altura": 1.1,
+    "modelo": 1.1,
+    "periodo": 6,
+    "direcao": 179,
+    "rumo": "S",
+    "swell": {
+     "altura": 0.8,
+     "periodo": 6,
+     "direcao": 106,
+     "rumo": "E"
+    },
+    "vaga": {
+     "altura": 1.4,
+     "periodo": 6,
+     "direcao": 88,
+     "rumo": "E"
+    },
+    "vento": 15,
+    "vento_dir": 113,
+    "vento_rumo": "SE",
+    "lado": "maral",
+    "rajada": 17,
+    "temp": 30,
+    "chuva": 0.0,
+    "segundo": 1.2,
+    "confianca": "alta"
+   },
+   {
+    "t": "2026-12-30T15:00-03:00",
+    "hora": 15,
+    "altura": 1.2,
+    "modelo": 1.2,
+    "periodo": 6,
+    "direcao": 176,
+    "rumo": "S",
+    "swell": {
+     "altura": 0.7,
+     "periodo": 8,
+     "direcao": 188,
+     "rumo": "S"
+    },
+    "vaga": {
+     "altura": 1.0,
+     "periodo": 6,
+     "direcao": 107,
+     "rumo": "E"
+    },
+    "vento": 22,
+    "vento_dir": 117,
+    "vento_rumo": "SE",
+    "lado": "maral",
+    "rajada": 28,
+    "temp": 29,
+    "chuva": 0.0,
+    "segundo": 1.3,
+    "confianca": "alta"
+   },
+   {
+    "t": "2026-12-30T18:00-03:00",
+    "hora": 18,
+    "altura": 1.5,
+    "modelo": 1.3,
+    "periodo": 6,
+    "direcao": 174,
+    "rumo": "S",
+    "swell": {
+     "altura": 0.7,
+     "periodo": 8,
+     "direcao": 191,
+     "rumo": "S"
+    },
+    "vaga": {
+     "altura": 1.3,
+     "periodo": 6,
+     "direcao": 105,
+     "rumo": "E"
+    },
+    "vento": 24,
+    "vento_dir": 79,
+    "vento_rumo": "E",
+    "lado": "lateral",
+    "rajada": 34,
+    "temp": 29,
+    "chuva": 0.0,
+    "segundo": 1.7,
+    "confianca": "alta"
+   },
+   {
+    "t": "2026-12-30T21:00-03:00",
+    "hora": 21,
+    "altura": 1.5,
+    "modelo": 1.4,
+    "periodo": 6,
+    "direcao": 149,
+    "rumo": "SE",
+    "swell": {
+     "altura": 1.3,
+     "periodo": 6,
+     "direcao": 104,
+     "rumo": "E"
+    },
+    "vaga": {
+     "altura": 2.3,
+     "periodo": 6,
+     "direcao": 81,
+     "rumo": "E"
+    },
+    "vento": 14,
+    "vento_dir": 41,
+    "vento_rumo": "NE",
+    "lado": "terral",
+    "rajada": 15,
+    "temp": 27,
+    "chuva": 0.0,
+    "segundo": 1.5,
+    "confianca": "alta"
+   },
+   {
+    "t": "2026-12-31T00:00-03:00",
+    "hora": 0,
+    "altura": 1.4,
+    "modelo": 1.4,
+    "periodo": 7,
+    "direcao": 102,
+    "rumo": "E",
+    "swell": {
+     "altura": 1.2,
+     "periodo": 6,
+     "direcao": 104,
+     "rumo": "E"
+    },
+    "vaga": {
+     "altura": 1.9,
+     "periodo": 7,
+     "direcao": 83,
+     "rumo": "E"
+    },
+    "vento": 10,
+    "vento_dir": 38,
+    "vento_rumo": "NE",
+    "lado": "terral",
+    "rajada": 11,
+    "temp": 26,
+    "chuva": 0.0,
+    "segundo": 1.4,
+    "confianca": "alta"
+   },
+   {
+    "t": "2026-12-31T03:00-03:00",
+    "hora": 3,
+    "altura": 1.2,
+    "modelo": 1.2,
+    "periodo": 6,
+    "direcao": 101,
+    "rumo": "E",
+    "swell": {
+     "altura": 1.1,
+     "periodo": 6,
+     "direcao": 103,
+     "rumo": "E"
+    },
+    "vaga": {
+     "altura": 1.7,
+     "periodo": 6,
+     "direcao": 81,
+     "rumo": "E"
+    },
+    "vento": 9,
+    "vento_dir": 34,
+    "vento_rumo": "NE",
+    "lado": "terral",
+    "rajada": 10,
+    "temp": 25,
+    "chuva": 0.0,
+    "segundo": 1.2,
+    "confianca": "alta"
+   },
+   {
+    "t": "2026-12-31T06:00-03:00",
+    "hora": 6,
+    "altura": 1.1,
+    "modelo": 1.1,
+    "periodo": 7,
+    "direcao": 171,
+    "rumo": "S",
+    "swell": {
+     "altura": 0.9,
+     "periodo": 6,
+     "direcao": 103,
+     "rumo": "E"
+    },
+    "vaga": {
+     "altura": 2.1,
+     "periodo": 7,
+     "direcao": 70,
+     "rumo": "E"
+    },
+    "vento": 10,
+    "vento_dir": 13,
+    "vento_rumo": "N",
+    "lado": "terral",
+    "rajada": 12,
+    "temp": 25,
+    "chuva": 0.0,
+    "segundo": 1.1,
+    "confianca": "alta"
+   },
+   {
+    "t": "2026-12-31T09:00-03:00",
+    "hora": 9,
+    "altura": 1.0,
+    "modelo": 1.0,
+    "periodo": 6,
+    "direcao": 170,
+    "rumo": "S",
+    "swell": {
+     "altura": 0.8,
+     "periodo": 6,
+     "direcao": 103,
+     "rumo": "E"
+    },
+    "vaga": {
+     "altura": 1.9,
+     "periodo": 6,
+     "direcao": 72,
+     "rumo": "E"
+    },
+    "vento": 11,
+    "vento_dir": 13,
+    "vento_rumo": "N",
+    "lado": "terral",
+    "rajada": 12,
+    "temp": 29,
+    "chuva": 0.0,
+    "segundo": 1.0,
+    "confianca": "alta"
+   },
+   {
+    "t": "2026-12-31T12:00-03:00",
+    "hora": 12,
+    "altura": 1.0,
+    "modelo": 0.9,
+    "periodo": 6,
+    "direcao": 168,
+    "rumo": "S",
+    "swell": {
+     "altura": 0.8,
+     "periodo": 6,
+     "direcao": 104,
+     "rumo": "E"
+    },
+    "vaga": {
+     "altura": 1.2,
+     "periodo": 6,
+     "direcao": 86,
+     "rumo": "E"
+    },
+    "vento": 15,
+    "vento_dir": 113,
+    "vento_rumo": "SE",
+    "lado": "maral",
+    "rajada": 16,
+    "temp": 30,
+    "chuva": 0.0,
+    "segundo": 1.0,
+    "confianca": "alta"
+   },
+   {
+    "t": "2026-12-31T15:00-03:00",
+    "hora": 15,
+    "altura": 1.0,
+    "modelo": 0.9,
+    "periodo": 6,
+    "direcao": 153,
+    "rumo": "SE",
+    "swell": {
+     "altura": 0.4,
+     "periodo": 11,
+     "direcao": 158,
+     "rumo": "S"
+    },
+    "vaga": {
+     "altura": 0.8,
+     "periodo": 6,
+     "direcao": 107,
+     "rumo": "E"
+    },
+    "vento": 19,
+    "vento_dir": 116,
+    "vento_rumo": "SE",
+    "lado": "maral",
+    "rajada": 24,
+    "temp": 29,
+    "chuva": 0.0,
+    "segundo": 1.0,
+    "confianca": "alta"
+   },
+   {
+    "t": "2026-12-31T18:00-03:00",
+    "hora": 18,
+    "altura": 1.0,
+    "modelo": 0.9,
+    "periodo": 6,
+    "direcao": 151,
+    "rumo": "SE",
+    "swell": {
+     "altura": 0.4,
+     "periodo": 11,
+     "direcao": 157,
+     "rumo": "SE"
+    },
+    "vaga": {
+     "altura": 0.8,
+     "periodo": 6,
+     "direcao": 109,
+     "rumo": "E"
+    },
+    "vento": 15,
+    "vento_dir": 106,
+    "vento_rumo": "E",
+    "lado": "lateral",
+    "rajada": 23,
+    "temp": 27,
+    "chuva": 0.0,
+    "segundo": 1.1,
+    "confianca": "alta"
+   },
+   {
+    "t": "2026-12-31T21:00-03:00",
+    "hora": 21,
+    "altura": 1.0,
+    "modelo": 1.0,
+    "periodo": 6,
+    "direcao": 150,
+    "rumo": "SE",
+    "swell": {
+     "altura": 0.8,
+     "periodo": 6,
+     "direcao": 109,
+     "rumo": "E"
+    },
+    "vaga": {
+     "altura": 1.4,
+     "periodo": 6,
+     "direcao": 89,
+     "rumo": "E"
+    },
+    "vento": 4,
+    "vento_dir": 84,
+    "vento_rumo": "E",
+    "lado": "lateral",
+    "rajada": 6,
+    "temp": 26,
+    "chuva": 0.0,
+    "segundo": 1.1,
+    "confianca": "alta"
+   },
+   {
+    "t": "2027-01-01T00:00-03:00",
+    "hora": 0,
+    "altura": 1.0,
+    "modelo": 1.0,
+    "periodo": 6,
+    "direcao": 104,
+    "rumo": "E",
+    "swell": {
+     "altura": 0.9,
+     "periodo": 6,
+     "direcao": 109,
+     "rumo": "E"
+    },
+    "vaga": {
+     "altura": 0.1,
+     "periodo": 2,
+     "direcao": 251,
+     "rumo": "W"
+    },
+    "vento": 13,
+    "vento_dir": 251,
+    "vento_rumo": "W",
+    "lado": "lateral",
+    "rajada": 19,
+    "temp": 26,
+    "chuva": 0.0,
+    "segundo": 1.0,
+    "confianca": "alta"
+   },
+   {
+    "t": "2027-01-01T03:00-03:00",
+    "hora": 3,
+    "altura": 1.0,
+    "modelo": 1.0,
+    "periodo": 6,
+    "direcao": 105,
+    "rumo": "E",
+    "swell": {
+     "altura": 0.9,
+     "periodo": 6,
+     "direcao": 108,
+     "rumo": "E"
+    },
+    "vaga": {
+     "altura": 0.2,
+     "periodo": 2,
+     "direcao": 248,
+     "rumo": "W"
+    },
+    "vento": 10,
+    "vento_dir": 260,
+    "vento_rumo": "W",
+    "lado": "lateral",
+    "rajada": 11,
+    "temp": 25,
+    "chuva": 0.0,
+    "segundo": 1.0,
+    "confianca": "alta"
+   },
+   {
+    "t": "2027-01-01T06:00-03:00",
+    "hora": 6,
+    "altura": 0.9,
+    "modelo": 0.9,
+    "periodo": 6,
+    "direcao": 150,
+    "rumo": "SE",
+    "swell": {
+     "altura": 0.7,
+     "periodo": 6,
+     "direcao": 107,
+     "rumo": "E"
+    },
+    "vaga": {
+     "altura": 0.5,
+     "periodo": 3,
+     "direcao": 277,
+     "rumo": "W"
+    },
+    "vento": 7,
+    "vento_dir": 348,
+    "vento_rumo": "N",
+    "lado": "terral",
+    "rajada": 8,
+    "temp": 25,
+    "chuva": 0.0,
+    "segundo": 0.9,
+    "confianca": "alta"
+   },
+   {
+    "t": "2027-01-01T09:00-03:00",
+    "hora": 9,
+    "altura": 0.8,
+    "modelo": 0.9,
+    "periodo": 6,
+    "direcao": 151,
+    "rumo": "SE",
+    "swell": {
+     "altura": 0.6,
+     "periodo": 6,
+     "direcao": 109,
+     "rumo": "E"
+    },
+    "vaga": {
+     "altura": 0.4,
+     "periodo": 4,
+     "direcao": 285,
+     "rumo": "W"
+    },
+    "vento": 11,
+    "vento_dir": 99,
+    "vento_rumo": "E",
+    "lado": "lateral",
+    "rajada": 12,
+    "temp": 27,
+    "chuva": 0.0,
+    "segundo": 0.8,
+    "confianca": "alta"
+   },
+   {
+    "t": "2027-01-01T12:00-03:00",
+    "hora": 12,
+    "altura": 0.8,
+    "modelo": 0.8,
+    "periodo": 6,
+    "direcao": 151,
+    "rumo": "SE",
+    "swell": {
+     "altura": 0.5,
+     "periodo": 6,
+     "direcao": 110,
+     "rumo": "E"
+    },
+    "vaga": {
+     "altura": 0.3,
+     "periodo": 2,
+     "direcao": 138,
+     "rumo": "SE"
+    },
+    "vento": 22,
+    "vento_dir": 151,
+    "vento_rumo": "SE",
+    "lado": "maral",
+    "rajada": 23,
+    "temp": 26,
+    "chuva": 0.0,
+    "segundo": 0.8,
+    "confianca": "alta"
+   },
+   {
+    "t": "2027-01-01T15:00-03:00",
+    "hora": 15,
+    "altura": 0.8,
+    "modelo": 0.9,
+    "periodo": 3,
+    "direcao": 153,
+    "rumo": "SE",
+    "swell": {
+     "altura": 0.5,
+     "periodo": 10,
+     "direcao": 150,
+     "rumo": "SE"
+    },
+    "vaga": {
+     "altura": 0.5,
+     "periodo": 3,
+     "direcao": 138,
+     "rumo": "SE"
+    },
+    "vento": 19,
+    "vento_dir": 142,
+    "vento_rumo": "SE",
+    "lado": "maral",
+    "rajada": 23,
+    "temp": 26,
+    "chuva": 0.0,
+    "segundo": 0.8,
+    "confianca": "alta"
+   },
+   {
+    "t": "2027-01-01T18:00-03:00",
+    "hora": 18,
+    "altura": 0.8,
+    "modelo": 0.9,
+    "periodo": 3,
+    "direcao": 154,
+    "rumo": "SE",
+    "swell": {
+     "altura": 0.4,
+     "periodo": 10,
+     "direcao": 149,
+     "rumo": "SE"
+    },
+    "vaga": {
+     "altura": 0.5,
+     "periodo": 3,
+     "direcao": 122,
+     "rumo": "SE"
+    },
+    "vento": 16,
+    "vento_dir": 97,
+    "vento_rumo": "E",
+    "lado": "lateral",
+    "rajada": 23,
+    "temp": 26,
+    "chuva": 0.0,
+    "segundo": 0.8,
+    "confianca": "alta"
+   },
+   {
+    "t": "2027-01-01T21:00-03:00",
+    "hora": 21,
+    "altura": 0.8,
+    "modelo": 0.9,
+    "periodo": 4,
+    "direcao": 155,
+    "rumo": "SE",
+    "swell": {
+     "altura": 0.4,
+     "periodo": 10,
+     "direcao": 152,
+     "rumo": "SE"
+    },
+    "vaga": {
+     "altura": 0.6,
+     "periodo": 4,
+     "direcao": 115,
+     "rumo": "SE"
+    },
+    "vento": 13,
+    "vento_dir": 87,
+    "vento_rumo": "E",
+    "lado": "lateral",
+    "rajada": 15,
+    "temp": 25,
+    "chuva": 0.0,
+    "segundo": 0.8,
+    "confianca": "alta"
+   }
+  ],
+  "hoje": [
+   {
+    "t": "2026-12-29T15:00-03:00",
+    "hora": 15,
+    "altura": 1.2,
+    "modelo": 1.2,
+    "periodo": 6,
+    "direcao": 182,
+    "rumo": "S",
+    "swell": {
+     "altura": 0.9,
+     "periodo": 6,
+     "direcao": 183,
+     "rumo": "S"
+    },
+    "vaga": {
+     "altura": 0.5,
+     "periodo": 3,
+     "direcao": 114,
+     "rumo": "SE"
+    },
+    "vento": 21,
+    "vento_dir": 114,
+    "vento_rumo": "SE",
+    "lado": "maral",
+    "rajada": 26,
+    "temp": 28,
+    "chuva": 0.0,
+    "segundo": 1.1,
+    "confianca": "alta"
+   },
+   {
+    "t": "2026-12-29T18:00-03:00",
+    "hora": 18,
+    "altura": 1.3,
+    "modelo": 1.3,
+    "periodo": 4,
+    "direcao": 174,
+    "rumo": "S",
+    "swell": {
+     "altura": 0.7,
+     "periodo": 9,
+     "direcao": 188,
+     "rumo": "S"
+    },
+    "vaga": {
+     "altura": 0.9,
+     "periodo": 4,
+     "direcao": 114,
+     "rumo": "SE"
+    },
+    "vento": 22,
+    "vento_dir": 101,
+    "vento_rumo": "E",
+    "lado": "lateral",
+    "rajada": 31,
+    "temp": 27,
+    "chuva": 0.0,
+    "segundo": 1.3,
+    "confianca": "alta"
+   }
+  ],
+  "vento": {
+   "fonte": "gfs",
+   "rodada": "2026-12-29T15:00-03:00"
+  },
+  "segundo": {
+   "fonte": "ecmwf",
+   "rodada": "2026-12-29T09:00-03:00"
+  },
+  "acerto": {
+   "de": "2026-11-12",
+   "ate": "2026-12-28",
+   "horas": 1125,
+   "erro": {
+    "1": 0.13,
+    "3": 0.15,
+    "5": 0.18,
+    "7": 0.24
+   },
+   "proprio": false
+  }
+ },
+ "avisos": {
+  "lista": [
+   {
+    "id": "inmet-56912",
+    "fonte": "INMET",
+    "tipo": "calor",
+    "nivel": null,
+    "gravidade": 3,
+    "inicio": "2026-12-27T08:45-03:00",
+    "fim": "2026-12-30T23:59-03:00",
+    "emitido": null,
+    "titulo": "Onda de Calor: grande perigo",
+    "texto": "Risco à saúde. Temperatura 5ºC acima da média por período maior do que 5 dias.",
+    "orientacao": "Contate a Defesa Civil (telefone: 199).",
+    "url": "https://avisos.inmet.gov.br/56912",
+    "rotulo": "Alerta máximo"
+   },
+   {
+    "id": "idap-206409/2026",
+    "fonte": "Defesa Civil de Niterói",
+    "tipo": "calor",
+    "nivel": 3,
+    "gravidade": 2,
+    "inicio": "2026-12-29T16:00-03:00",
+    "fim": "2026-12-29T21:00-03:00",
+    "emitido": "2026-12-29T15:56-03:00",
+    "titulo": "Permanencia do Nivel 3 de calor nesta terca-feira (29/12). Consuma bastante agua e umidifique o ambiente. Em caso de emergencia, 199.",
+    "texto": "Defesa civil de Niterói informa: Devido aos registros de temperatura do ar elevados e umidade relativa nos últimos dias, o Nível de Calor está no NÍVEL 3.",
+    "orientacao": "* Evitar exercícios físicos ao ar livre até as 17 horas; * Umidificar o ambiente através de vaporizadores, toalhas molhadas, recipientes com água, etc; * Sempre que possível permanecer em locais protegidos do sol, em áreas vegetadas, etc; * Consumir bastante água.",
+    "url": null,
+    "rotulo": "Alerta"
+   }
+  ],
+  "sem_verificar": []
+ },
+ "fontes": {
+  "boias:ilha-do-pai": {
+   "ok": "2026-12-29T20:05-03:00",
+   "falhas": 0,
+   "fora_desde": null,
+   "erro": null
+  },
+  "boias:rj-4": {
+   "ok": "2026-12-29T20:05-03:00",
+   "falhas": 0,
+   "fora_desde": null,
+   "erro": null
+  },
+  "noaa": {
+   "ok": "2026-12-29T20:05-03:00",
+   "falhas": 0,
+   "fora_desde": null,
+   "erro": null
+  },
+  "gfs": {
+   "ok": "2026-12-29T20:05-03:00",
+   "falhas": 0,
+   "fora_desde": null,
+   "erro": null
+  },
+  "ecmwf": {
+   "ok": "2026-12-29T20:05-03:00",
+   "falhas": 0,
+   "fora_desde": null,
+   "erro": null
+  },
+  "inpe": {
+   "ok": "2026-12-29T20:05-03:00",
+   "falhas": 0,
+   "fora_desde": null,
+   "erro": null
+  },
+  "open-meteo-mar": {
+   "ok": "2026-12-29T20:05-03:00",
+   "falhas": 0,
+   "fora_desde": null,
+   "erro": null
+  },
+  "estacao": {
+   "ok": "2026-12-29T20:05-03:00",
+   "falhas": 0,
+   "fora_desde": null,
+   "erro": null
+  },
+  "previsao_inmet": {
+   "ok": "2026-12-29T20:05-03:00",
+   "falhas": 0,
+   "fora_desde": null,
+   "erro": null
+  },
+  "metar": {
+   "ok": "2026-12-29T20:05-03:00",
+   "falhas": 0,
+   "fora_desde": null,
+   "erro": null
+  },
+  "open-meteo-tempo": {
+   "ok": "2026-12-29T20:05-03:00",
+   "falhas": 0,
+   "fora_desde": null,
+   "erro": null
+  },
+  "agua": {
+   "ok": null,
+   "falhas": 1,
+   "fora_desde": "2026-12-29T20:05-03:00",
+   "erro": "FonteFalhou: INEA: <urlopen error timed out>; copia da HostGator: HTTP Error 404: Not Found"
+  },
+  "idap": {
+   "ok": "2026-12-29T20:05-03:00",
+   "falhas": 0,
+   "fora_desde": null,
+   "erro": null
+  },
+  "inmet": {
+   "ok": "2026-12-29T20:05-03:00",
+   "falhas": 0,
+   "fora_desde": null,
+   "erro": null
+  },
+  "marinha": {
+   "ok": "2026-12-29T20:05-03:00",
+   "falhas": 0,
+   "fora_desde": null,
+   "erro": null
+  }
+ },
+ "gatilho": {
+  "ativo": false,
+  "desde": null,
+  "motivo": null,
+  "mostrando": "ilha-do-pai"
+ },
+ "temp_agua": {
+  "valor": 25.56,
+  "fonte": "boia RJ-4, perto de Copacabana (SiMCosta)"
+ },
+ "boias": [
+  {
+   "altura": 1.25,
+   "periodo": 5.02,
+   "direcao": 127.08,
+   "swell": {
+    "altura": 0.3,
+    "periodo": 10.24,
+    "direcao": 172.1,
+    "rumo": "S"
+   },
+   "vaga": {
+    "altura": 1.21,
+    "periodo": 5.02,
+    "direcao": 114.69,
+    "rumo": "SE"
+   },
+   "hora": "2026-12-29T19:50-03:00",
+   "tipo": "medido",
+   "fonte": "ilha-do-pai",
+   "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
+   "temp_agua": null,
+   "vento": null,
+   "chave": "ilha-do-pai",
+   "serie": [
+    [
+     "2026-12-27T20:00-03:00",
+     0.77
+    ],
+    [
+     "2026-12-27T21:00-03:00",
+     0.79
+    ],
+    [
+     "2026-12-27T22:00-03:00",
+     0.82
+    ],
+    [
+     "2026-12-27T23:00-03:00",
+     0.82
+    ],
+    [
+     "2026-12-28T00:00-03:00",
+     0.68
+    ],
+    [
+     "2026-12-28T01:00-03:00",
+     0.68
+    ],
+    [
+     "2026-12-28T02:00-03:00",
+     0.63
+    ],
+    [
+     "2026-12-28T03:00-03:00",
+     0.66
+    ],
+    [
+     "2026-12-28T04:00-03:00",
+     0.65
+    ],
+    [
+     "2026-12-28T05:00-03:00",
+     0.56
+    ],
+    [
+     "2026-12-28T06:00-03:00",
+     0.58
+    ],
+    [
+     "2026-12-28T07:00-03:00",
+     0.64
+    ],
+    [
+     "2026-12-28T08:00-03:00",
+     0.69
+    ],
+    [
+     "2026-12-28T09:00-03:00",
+     0.7
+    ],
+    [
+     "2026-12-28T10:00-03:00",
+     0.7
+    ],
+    [
+     "2026-12-28T11:00-03:00",
+     0.74
+    ],
+    [
+     "2026-12-28T12:00-03:00",
+     0.78
+    ],
+    [
+     "2026-12-28T13:00-03:00",
+     0.77
+    ],
+    [
+     "2026-12-28T14:00-03:00",
+     0.84
+    ],
+    [
+     "2026-12-28T15:00-03:00",
+     0.8
+    ],
+    [
+     "2026-12-28T16:00-03:00",
+     0.79
+    ],
+    [
+     "2026-12-28T17:00-03:00",
+     0.87
+    ],
+    [
+     "2026-12-28T18:00-03:00",
+     0.85
+    ],
+    [
+     "2026-12-28T19:00-03:00",
+     0.91
+    ],
+    [
+     "2026-12-28T20:00-03:00",
+     1.04
+    ],
+    [
+     "2026-12-28T21:00-03:00",
+     1.04
+    ],
+    [
+     "2026-12-28T22:00-03:00",
+     1.11
+    ],
+    [
+     "2026-12-28T23:00-03:00",
+     1.15
+    ],
+    [
+     "2026-12-29T00:00-03:00",
+     1.17
+    ],
+    [
+     "2026-12-29T01:00-03:00",
+     1.21
+    ],
+    [
+     "2026-12-29T02:00-03:00",
+     1.18
+    ],
+    [
+     "2026-12-29T03:00-03:00",
+     1.18
+    ],
+    [
+     "2026-12-29T04:00-03:00",
+     1.2
+    ],
+    [
+     "2026-12-29T05:00-03:00",
+     1.08
+    ],
+    [
+     "2026-12-29T06:00-03:00",
+     1.07
+    ],
+    [
+     "2026-12-29T07:00-03:00",
+     1.12
+    ],
+    [
+     "2026-12-29T08:00-03:00",
+     1.06
+    ],
+    [
+     "2026-12-29T09:00-03:00",
+     1.1
+    ],
+    [
+     "2026-12-29T10:00-03:00",
+     1.02
+    ],
+    [
+     "2026-12-29T11:00-03:00",
+     1.07
+    ],
+    [
+     "2026-12-29T12:00-03:00",
+     0.96
+    ],
+    [
+     "2026-12-29T13:00-03:00",
+     1.06
+    ],
+    [
+     "2026-12-29T14:00-03:00",
+     1.07
+    ],
+    [
+     "2026-12-29T15:00-03:00",
+     1.09
+    ],
+    [
+     "2026-12-29T16:00-03:00",
+     1.08
+    ],
+    [
+     "2026-12-29T17:00-03:00",
+     1.16
+    ],
+    [
+     "2026-12-29T18:00-03:00",
+     1.27
+    ],
+    [
+     "2026-12-29T19:00-03:00",
+     1.35
+    ],
+    [
+     "2026-12-29T20:00-03:00",
+     1.25
+    ]
+   ],
+   "curto": "Ilha do Pai",
+   "sigla": "CDRJ-1",
+   "lugar": "Mar aberto em frente a Niterói, a uns 6 km da praia",
+   "rumo": "SE",
+   "previsto": []
+  },
+  {
+   "altura": 1.0,
+   "periodo": 8.7,
+   "direcao": 145.485,
+   "swell": null,
+   "vaga": null,
+   "hora": "2026-12-29T19:21-03:00",
+   "tipo": "medido",
+   "fonte": "rj-4",
+   "fonte_txt": "boia RJ-4, perto de Copacabana (SiMCosta)",
+   "temp_agua": 25.56,
+   "vento": {
+    "kmh": 7,
+    "direcao": 248.985,
+    "rumo": "W",
+    "lado": "lateral"
+   },
+   "chave": "rj-4",
+   "serie": [
+    [
+     "2026-12-27T21:00-03:00",
+     0.5
+    ],
+    [
+     "2026-12-27T22:00-03:00",
+     0.55
+    ],
+    [
+     "2026-12-27T23:00-03:00",
+     0.59
+    ],
+    [
+     "2026-12-28T00:00-03:00",
+     0.58
+    ],
+    [
+     "2026-12-28T04:00-03:00",
+     0.38
+    ],
+    [
+     "2026-12-28T05:00-03:00",
+     0.4
+    ],
+    [
+     "2026-12-28T06:00-03:00",
+     0.43
+    ],
+    [
+     "2026-12-28T07:00-03:00",
+     0.56
+    ],
+    [
+     "2026-12-28T08:00-03:00",
+     0.58
+    ],
+    [
+     "2026-12-28T09:00-03:00",
+     0.61
+    ],
+    [
+     "2026-12-28T10:00-03:00",
+     0.58
+    ],
+    [
+     "2026-12-28T11:00-03:00",
+     0.57
+    ],
+    [
+     "2026-12-28T12:00-03:00",
+     0.65
+    ],
+    [
+     "2026-12-28T13:00-03:00",
+     0.65
+    ],
+    [
+     "2026-12-28T16:00-03:00",
+     0.61
+    ],
+    [
+     "2026-12-28T17:00-03:00",
+     0.59
+    ],
+    [
+     "2026-12-28T18:00-03:00",
+     0.63
+    ],
+    [
+     "2026-12-28T19:00-03:00",
+     0.72
+    ],
+    [
+     "2026-12-28T20:00-03:00",
+     0.73
+    ],
+    [
+     "2026-12-28T21:00-03:00",
+     0.76
+    ],
+    [
+     "2026-12-28T22:00-03:00",
+     0.8
+    ],
+    [
+     "2026-12-28T23:00-03:00",
+     0.8
+    ],
+    [
+     "2026-12-29T00:00-03:00",
+     0.78
+    ],
+    [
+     "2026-12-29T01:00-03:00",
+     0.88
+    ],
+    [
+     "2026-12-29T02:00-03:00",
+     0.89
+    ],
+    [
+     "2026-12-29T03:00-03:00",
+     0.93
+    ],
+    [
+     "2026-12-29T04:00-03:00",
+     0.93
+    ],
+    [
+     "2026-12-29T05:00-03:00",
+     0.83
+    ],
+    [
+     "2026-12-29T06:00-03:00",
+     0.84
+    ],
+    [
+     "2026-12-29T07:00-03:00",
+     0.87
+    ],
+    [
+     "2026-12-29T08:00-03:00",
+     0.86
+    ],
+    [
+     "2026-12-29T09:00-03:00",
+     0.81
+    ],
+    [
+     "2026-12-29T10:00-03:00",
+     0.81
+    ],
+    [
+     "2026-12-29T11:00-03:00",
+     0.8
+    ],
+    [
+     "2026-12-29T12:00-03:00",
+     0.75
+    ],
+    [
+     "2026-12-29T13:00-03:00",
+     0.69
+    ],
+    [
+     "2026-12-29T14:00-03:00",
+     0.76
+    ],
+    [
+     "2026-12-29T15:00-03:00",
+     0.76
+    ],
+    [
+     "2026-12-29T17:00-03:00",
+     0.85
+    ],
+    [
+     "2026-12-29T18:00-03:00",
+     0.89
+    ],
+    [
+     "2026-12-29T19:00-03:00",
+     0.93
+    ]
+   ],
+   "curto": "Copacabana",
+   "sigla": "RJ-4",
+   "lugar": "Do outro lado da entrada da baía, perto de Copacabana",
+   "rumo": "SE",
+   "previsto": []
+  }
+ ]
+}
