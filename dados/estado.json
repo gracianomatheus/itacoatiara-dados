@@ -1,14 +1,14 @@
 {
  "fontes": {
   "boias:ilha-do-pai": {
-   "tentou": "2026-12-30T15:24-03:00",
-   "ok": "2026-12-30T15:24-03:00",
+   "tentou": "2026-12-30T15:41-03:00",
+   "ok": "2026-12-30T15:41-03:00",
    "falhas": 0,
    "erro": null
   },
   "boias:rj-4": {
-   "tentou": "2026-12-30T15:24-03:00",
-   "ok": "2026-12-30T15:24-03:00",
+   "tentou": "2026-12-30T15:41-03:00",
+   "ok": "2026-12-30T15:41-03:00",
    "falhas": 0,
    "erro": null
   },
@@ -43,8 +43,8 @@
    "erro": null
   },
   "estacao": {
-   "tentou": "2026-12-30T15:24-03:00",
-   "ok": "2026-12-30T15:24-03:00",
+   "tentou": "2026-12-30T15:41-03:00",
+   "ok": "2026-12-30T15:41-03:00",
    "falhas": 0,
    "erro": null
   },
@@ -55,14 +55,14 @@
    "erro": null
   },
   "metar": {
-   "tentou": "2026-12-30T15:24-03:00",
-   "ok": "2026-12-30T15:24-03:00",
+   "tentou": "2026-12-30T15:41-03:00",
+   "ok": "2026-12-30T15:41-03:00",
    "falhas": 0,
    "erro": null
   },
   "open-meteo-tempo": {
-   "tentou": "2026-12-30T15:24-03:00",
-   "ok": "2026-12-30T15:24-03:00",
+   "tentou": "2026-12-30T15:41-03:00",
+   "ok": "2026-12-30T15:41-03:00",
    "falhas": 0,
    "erro": null
   },
@@ -73,14 +73,14 @@
    "ok": "2026-12-30T15:24-03:00"
   },
   "idap": {
-   "tentou": "2026-12-30T15:24-03:00",
-   "ok": "2026-12-30T15:24-03:00",
+   "tentou": "2026-12-30T15:41-03:00",
+   "ok": "2026-12-30T15:41-03:00",
    "falhas": 0,
    "erro": null
   },
   "inmet": {
-   "tentou": "2026-12-30T15:24-03:00",
-   "ok": "2026-12-30T15:24-03:00",
+   "tentou": "2026-12-30T15:41-03:00",
+   "ok": "2026-12-30T15:41-03:00",
    "falhas": 0,
    "erro": null
   },
@@ -93,20 +93,20 @@
  },
  "cache": {
   "boias:ilha-do-pai": {
-   "altura": 1.08,
+   "altura": 1.06,
    "periodo": 8.83,
-   "direcao": 118.63,
+   "direcao": 118.19,
    "swell": {
-    "altura": 0.27,
-    "periodo": 10.67,
-    "direcao": 155.44
+    "altura": 0.31,
+    "periodo": 11.13,
+    "direcao": 157.9
    },
    "vaga": {
-    "altura": 1.05,
+    "altura": 1.02,
     "periodo": 8.83,
-    "direcao": 157.42
+    "direcao": 161.56
    },
-   "hora": "2026-12-30T15:00-03:00",
+   "hora": "2026-12-30T15:20-03:00",
    "tipo": "medido",
    "fonte": "ilha-do-pai",
    "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -7498,11 +7498,11 @@
   "open-meteo-tempo": {
    "temp": 35,
    "resumo": "Céu limpo",
-   "hora": "2026-12-30T15:15-03:00",
+   "hora": "2026-12-30T15:30-03:00",
    "fonte": "Open-Meteo",
    "vento": {
     "kmh": 13,
-    "direcao": 148
+    "direcao": 146
    },
    "chuva24": 0.0
   },
@@ -7588,20 +7588,20 @@
  },
  "paineis": {
   "ilha-do-pai": {
-   "altura": 1.08,
+   "altura": 1.06,
    "periodo": 8.83,
-   "direcao": 118.63,
+   "direcao": 118.19,
    "swell": {
-    "altura": 0.27,
-    "periodo": 10.67,
-    "direcao": 155.44
+    "altura": 0.31,
+    "periodo": 11.13,
+    "direcao": 157.9
    },
    "vaga": {
-    "altura": 1.05,
+    "altura": 1.02,
     "periodo": 8.83,
-    "direcao": 157.42
+    "direcao": 161.56
    },
-   "hora": "2026-12-30T15:00-03:00",
+   "hora": "2026-12-30T15:20-03:00",
    "tipo": "medido",
    "fonte": "ilha-do-pai",
    "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -7609,10 +7609,6 @@
    "vento": null,
    "chave": "ilha-do-pai",
    "serie": [
-    [
-     "2026-12-28T15:00-03:00",
-     0.8
-    ],
     [
      "2026-12-28T16:00-03:00",
      0.79
