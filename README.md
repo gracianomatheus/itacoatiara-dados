@@ -43,7 +43,7 @@ Cada vez que o gatilho liga ou desliga, a data e o motivo ficam em `dados/estado
 De hora em hora, a coleta abre o último boletim de Niterói no site do INEA e lê os dois pontos de Itacoatiara: IA001 (Rua das Azaléias) e IA000 (Rua das Papoulas).
 
 - Um ponto impróprio já deixa a praia imprópria no site, e o texto diz qual foi.
-- O resultado vale 8 dias a partir da coleta. Depois, o site mostra "sem dado".
+- A classificação fica no site até sair a próxima análise, sempre com o dia exato da medição. Só depois de 30 dias sem análise nova o site mostra "sem dado".
 - O INEA costuma recusar servidor de fora do Brasil, e o GitHub fica fora. Por isso a rotina da HostGator copia o boletim para `/dados/inea-niteroi.json`, e o GitHub lê essa cópia. **Antes de o site estar no ar, é normal a linha `agua` aparecer como falha.**
 - Se o boletim mudar de formato, a coleta recusa a leitura e mantém a última até vencer.
 

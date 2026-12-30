@@ -205,7 +205,9 @@ class Condicao(unittest.TestCase):
 
     def test_agua(self):
         s = self.k(manual(("impropria", "2026-12-22"))); self.assertEqual((s["condicao"], s["textos"]["morador"]["titulo"]), ("impropria", "IMPRÓPRIA"))
-        s = self.k(manual(("propria", "2026-12-19"))); self.assertEqual((s["condicao"], s["agua"]["situacao"]), ("agua-sem-dado", "sem dado"))
+        for q, r in (("propria", "própria"), ("impropria", "imprópria")):                                 # a classificacao fica, com o dia da medicao
+            s = self.k(manual((q, "2026-12-01"))); self.assertEqual((s["agua"]["situacao"], s["agua"]["coleta"]), (r, "2026-12-01"))
+        s = self.k(manual(("propria", "2026-11-27"))); self.assertEqual((s["condicao"], s["agua"]["situacao"]), ("agua-sem-dado", "sem dado"))
         s = self.k(manual(("", ""))); self.assertEqual(s["agua"]["situacao"], "sem dado"); self.assertNotIn("None", json.dumps(s["textos"]))
         s = self.k(manual(("propria", "2027-05-01"))); self.assertEqual(s["agua"]["situacao"], "sem dado")
 
@@ -272,7 +274,7 @@ class Condicao(unittest.TestCase):
     def test_boletim_sobrevive_a_queda_e_vence(self):
         ok = lambda a: AG.le(boletim(), link(), AGORA)
         s, E = roda(AGORA, None, manual(("", "")), rede(agua=ok))
-        for dias, espera in ((1, "própria"), (2, "sem dado")):                                          # 29/12 vale; 30/12 passou de 8 dias
+        for dias, espera in ((2, "própria"), (23, "própria"), (24, "sem dado")):                        # 21/12 + 30 dias = 20/01
             d = AGORA + dt.timedelta(days=dias); s, _ = roda(d, copy.deepcopy(E), manual(("", "")), rede(d)); self.assertEqual(s["agua"]["situacao"], espera)
 
     def test_ressaca_da_marinha(self):

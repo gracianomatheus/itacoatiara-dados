@@ -27,7 +27,7 @@ def vento_pronto(v):
 
 
 def agua(manual, agora):
-    """Vale 8 dias, como decidido para Niteroi. Depois disso vira 'sem dado', nunca 'propria'."""
+    """A classificacao vale ate a proxima analise, sempre com o dia da medicao na tela. So depois de 30 dias vira 'sem dado'."""
     m = manual or {}
     try:
         c = dt.date.fromisoformat(m.get("coleta", ""))
@@ -35,7 +35,7 @@ def agua(manual, agora):
     except (ValueError, KeyError, TypeError):
         return dict(situacao="sem dado", coleta=None, ultima=None, enterococos=None, pontos=[], url=None)
     idade = (agora.astimezone(BRT).date() - c).days
-    return dict(situacao=r if 0 <= idade <= 8 else "sem dado", coleta=c.isoformat(), ultima=r, enterococos=m.get("enterococos"),
+    return dict(situacao=r if 0 <= idade <= 30 else "sem dado", coleta=c.isoformat(), ultima=r, enterococos=m.get("enterococos"),
                 pontos=[dict(codigo=p["codigo"], local=p["local"], resultado=p["resultado"].replace("propria", "própria")) for p in m.get("pontos") or []], url=m.get("url"))
 
 
