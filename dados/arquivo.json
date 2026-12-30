@@ -1,5 +1,17 @@
 [
  {
+  "id": "idap-206571/2026",
+  "fonte": "Defesa Civil de Niterói",
+  "tipo": "chuva",
+  "gravidade": 2,
+  "rotulo": "Alerta",
+  "inicio": "2026-12-30T12:18-03:00",
+  "fim": "2026-12-30T23:55-03:00",
+  "titulo": "Mudanca do Risco de Fogo em Vegetacao para ALTO as 12h00min desta quarta-feira (30/12). Em caso de emergencia, ligue 199",
+  "texto": "Devido à ausência de chuvas nos últimos dias e a previsão de temperaturas elevadas para os próximos dias na cidade de Niterói, o Risco de Fogo em Vegetação será alterado para ALTO.",
+  "url": null
+ },
+ {
   "id": "idap-206547/2026",
   "fonte": "Defesa Civil de Niterói",
   "tipo": "umidade",

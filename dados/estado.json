@@ -1,26 +1,26 @@
 {
  "fontes": {
   "boias:ilha-do-pai": {
-   "tentou": "2026-12-30T11:48-03:00",
-   "ok": "2026-12-30T11:48-03:00",
+   "tentou": "2026-12-30T12:24-03:00",
+   "ok": "2026-12-30T12:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "boias:rj-4": {
-   "tentou": "2026-12-30T11:48-03:00",
-   "ok": "2026-12-30T11:48-03:00",
+   "tentou": "2026-12-30T12:24-03:00",
+   "ok": "2026-12-30T12:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "noaa": {
-   "tentou": "2026-12-30T11:24-03:00",
-   "ok": "2026-12-30T11:24-03:00",
+   "tentou": "2026-12-30T12:24-03:00",
+   "ok": "2026-12-30T12:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "gfs": {
-   "tentou": "2026-12-30T11:24-03:00",
-   "ok": "2026-12-30T11:24-03:00",
+   "tentou": "2026-12-30T12:24-03:00",
+   "ok": "2026-12-30T12:24-03:00",
    "falhas": 0,
    "erro": null
   },
@@ -43,70 +43,70 @@
    "erro": null
   },
   "estacao": {
-   "tentou": "2026-12-30T11:48-03:00",
-   "ok": "2026-12-30T11:48-03:00",
+   "tentou": "2026-12-30T12:24-03:00",
+   "ok": "2026-12-30T12:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "previsao_inmet": {
-   "tentou": "2026-12-30T11:24-03:00",
-   "ok": "2026-12-30T11:24-03:00",
+   "tentou": "2026-12-30T12:24-03:00",
+   "ok": "2026-12-30T12:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "metar": {
-   "tentou": "2026-12-30T11:48-03:00",
-   "ok": "2026-12-30T11:48-03:00",
+   "tentou": "2026-12-30T12:24-03:00",
+   "ok": "2026-12-30T12:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "open-meteo-tempo": {
-   "tentou": "2026-12-30T11:48-03:00",
-   "ok": "2026-12-30T11:48-03:00",
+   "tentou": "2026-12-30T12:24-03:00",
+   "ok": "2026-12-30T12:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "agua": {
-   "tentou": "2026-12-30T11:24-03:00",
+   "tentou": "2026-12-30T12:24-03:00",
    "erro": null,
    "falhas": 0,
-   "ok": "2026-12-30T11:24-03:00"
+   "ok": "2026-12-30T12:24-03:00"
   },
   "idap": {
-   "tentou": "2026-12-30T11:48-03:00",
-   "ok": "2026-12-30T11:48-03:00",
+   "tentou": "2026-12-30T12:24-03:00",
+   "ok": "2026-12-30T12:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "inmet": {
-   "tentou": "2026-12-30T11:48-03:00",
-   "ok": "2026-12-30T11:48-03:00",
+   "tentou": "2026-12-30T12:24-03:00",
+   "ok": "2026-12-30T12:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "marinha": {
-   "tentou": "2026-12-30T11:24-03:00",
-   "ok": "2026-12-30T11:24-03:00",
+   "tentou": "2026-12-30T12:24-03:00",
+   "ok": "2026-12-30T12:24-03:00",
    "falhas": 0,
    "erro": null
   }
  },
  "cache": {
   "boias:ilha-do-pai": {
-   "altura": 0.81,
-   "periodo": 9.14,
-   "direcao": 127.89,
+   "altura": 0.8,
+   "periodo": 9.48,
+   "direcao": 128.49,
    "swell": {
-    "altura": 0.25,
+    "altura": 0.27,
     "periodo": 10.67,
-    "direcao": 126.65
+    "direcao": 154.26
    },
    "vaga": {
-    "altura": 0.77,
-    "periodo": 9.14,
-    "direcao": 151.8
+    "altura": 0.76,
+    "periodo": 9.48,
+    "direcao": 136.05
    },
-   "hora": "2026-12-30T11:30-03:00",
+   "hora": "2026-12-30T12:00-03:00",
    "tipo": "medido",
    "fonte": "ilha-do-pai",
    "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -7494,39 +7494,39 @@
    }
   },
   "estacao": {
-   "temp": 35,
-   "umidade": 40.0,
-   "indice": 37,
+   "temp": 36,
+   "umidade": 39.0,
+   "indice": 38,
    "chuva": 0.0,
-   "hora": "2026-12-30T11:00-03:00",
+   "hora": "2026-12-30T12:00-03:00",
    "fonte": "INMET, estação Niterói",
    "vento": {
-    "kmh": 8,
-    "direcao": 137.0
+    "kmh": 6,
+    "direcao": 143.0
    }
   },
   "previsao_inmet": {
-   "resumo": "Muitas nuvens",
+   "resumo": "Muitas nuvens com possibilidade de chuva isolada",
    "maxima": 40.0,
    "minima": 25.0
   },
   "metar": {
-   "hora": "2026-12-30T11:00-03:00",
+   "hora": "2026-12-30T12:00-03:00",
    "fonte": "METAR, aeroporto Santos Dumont",
-   "temp": 32,
+   "temp": 35,
    "vento": {
-    "kmh": 9,
-    "direcao": 300.0
+    "kmh": 13,
+    "direcao": 330.0
    }
   },
   "open-meteo-tempo": {
    "temp": 35,
    "resumo": "Céu limpo",
-   "hora": "2026-12-30T11:45-03:00",
+   "hora": "2026-12-30T12:15-03:00",
    "fonte": "Open-Meteo",
    "vento": {
-    "kmh": 8,
-    "direcao": 155
+    "kmh": 10,
+    "direcao": 153
    },
    "chuva24": 0.0
   },
@@ -7557,6 +7557,20 @@
     "titulo": "Alerta de baixa umidade relativa do ar para esta quarta-feira (30/12). Consuma bastante agua e evite exposicao ao sol. Emergencia, 199.",
     "texto": "Nesta quarta-feira (30/12), houve registro de baixa umidade relativa do ar (44%). A previsão é que essa condição permaneça, com valores próximos a 30%, no final da manhã e período da tarde.",
     "orientacao": "* Evitar exercícios físicos ao ar livre até as 17 horas;\n* Umidificar o ambiente através de vaporizadores, toalhas molhadas, recipientes com água, etc;\n* Sempre que possível permanecer em locais protegidos do sol, em áreas vegetadas, etc;\n* Consumir bastante água.",
+    "url": null
+   },
+   {
+    "id": "idap-206571/2026",
+    "fonte": "Defesa Civil de Niterói",
+    "tipo": "chuva",
+    "nivel": null,
+    "gravidade": 2,
+    "inicio": "2026-12-30T12:18-03:00",
+    "fim": "2026-12-30T23:55-03:00",
+    "emitido": "2026-12-30T12:18-03:00",
+    "titulo": "Mudanca do Risco de Fogo em Vegetacao para ALTO as 12h00min desta quarta-feira (30/12). Em caso de emergencia, ligue 199",
+    "texto": "Devido à ausência de chuvas nos últimos dias e a previsão de temperaturas elevadas para os próximos dias na cidade de Niterói, o Risco de Fogo em Vegetação será alterado para ALTO.",
+    "orientacao": "Não coloque fogo em lixo; não solte balões; não jogue guimba de cigarro aceso próximo a vegetação. Ajude a preservar as áreas verdes da nossa cidade.",
     "url": null
    }
   ],
@@ -7598,20 +7612,20 @@
  },
  "paineis": {
   "ilha-do-pai": {
-   "altura": 0.81,
-   "periodo": 9.14,
-   "direcao": 127.89,
+   "altura": 0.8,
+   "periodo": 9.48,
+   "direcao": 128.49,
    "swell": {
-    "altura": 0.25,
+    "altura": 0.27,
     "periodo": 10.67,
-    "direcao": 126.65
+    "direcao": 154.26
    },
    "vaga": {
-    "altura": 0.77,
-    "periodo": 9.14,
-    "direcao": 151.8
+    "altura": 0.76,
+    "periodo": 9.48,
+    "direcao": 136.05
    },
-   "hora": "2026-12-30T11:30-03:00",
+   "hora": "2026-12-30T12:00-03:00",
    "tipo": "medido",
    "fonte": "ilha-do-pai",
    "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -7810,6 +7824,10 @@
     [
      "2026-12-30T11:00-03:00",
      0.76
+    ],
+    [
+     "2026-12-30T12:00-03:00",
+     0.8
     ]
    ],
    "curto": "Ilha do Pai",
@@ -8104,6 +8122,10 @@
    "1798632000": [
     0.87,
     0
+   ],
+   "1798642800": [
+    0.8,
+    0
    ]
   },
   "previsto": {
@@ -8261,7 +8283,8 @@
   "2026-12-30T08:00-03:00": 0.0,
   "2026-12-30T09:00-03:00": 0.0,
   "2026-12-30T10:00-03:00": 0.0,
-  "2026-12-30T11:00-03:00": 0.0
+  "2026-12-30T11:00-03:00": 0.0,
+  "2026-12-30T12:00-03:00": 0.0
  },
  "avisos": [
   {
@@ -8306,6 +8329,21 @@
    "titulo": "Alerta de baixa umidade relativa do ar para esta quarta-feira (30/12). Consuma bastante agua e evite exposicao ao sol. Emergencia, 199.",
    "texto": "Nesta quarta-feira (30/12), houve registro de baixa umidade relativa do ar (44%). A previsão é que essa condição permaneça, com valores próximos a 30%, no final da manhã e período da tarde.",
    "orientacao": "* Evitar exercícios físicos ao ar livre até as 17 horas; * Umidificar o ambiente através de vaporizadores, toalhas molhadas, recipientes com água, etc; * Sempre que possível permanecer em locais protegidos do sol, em áreas vegetadas, etc; * Consumir bastante água.",
+   "url": null,
+   "rotulo": "Alerta"
+  },
+  {
+   "id": "idap-206571/2026",
+   "fonte": "Defesa Civil de Niterói",
+   "tipo": "chuva",
+   "nivel": null,
+   "gravidade": 2,
+   "inicio": "2026-12-30T12:18-03:00",
+   "fim": "2026-12-30T23:55-03:00",
+   "emitido": "2026-12-30T12:18-03:00",
+   "titulo": "Mudanca do Risco de Fogo em Vegetacao para ALTO as 12h00min desta quarta-feira (30/12). Em caso de emergencia, ligue 199",
+   "texto": "Devido à ausência de chuvas nos últimos dias e a previsão de temperaturas elevadas para os próximos dias na cidade de Niterói, o Risco de Fogo em Vegetação será alterado para ALTO.",
+   "orientacao": "Não coloque fogo em lixo; não solte balões; não jogue guimba de cigarro aceso próximo a vegetação. Ajude a preservar as áreas verdes da nossa cidade.",
    "url": null,
    "rotulo": "Alerta"
   }
