@@ -1,26 +1,27 @@
 {
  "fontes": {
   "boias:ilha-do-pai": {
-   "tentou": "2026-12-30T17:48-03:00",
-   "ok": "2026-12-30T17:48-03:00",
+   "tentou": "2026-12-30T18:24-03:00",
+   "ok": "2026-12-30T18:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "boias:rj-4": {
-   "tentou": "2026-12-30T17:48-03:00",
+   "tentou": "2026-12-30T18:24-03:00",
    "ok": "2026-12-30T17:48-03:00",
-   "falhas": 0,
-   "erro": null
+   "falhas": 1,
+   "erro": "FonteFalhou: ultima leitura ha 122 min",
+   "fora_desde": "2026-12-30T18:24-03:00"
   },
   "noaa": {
-   "tentou": "2026-12-30T17:24-03:00",
-   "ok": "2026-12-30T17:24-03:00",
+   "tentou": "2026-12-30T18:24-03:00",
+   "ok": "2026-12-30T18:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "gfs": {
-   "tentou": "2026-12-30T17:24-03:00",
-   "ok": "2026-12-30T17:24-03:00",
+   "tentou": "2026-12-30T18:24-03:00",
+   "ok": "2026-12-30T18:24-03:00",
    "falhas": 0,
    "erro": null
   },
@@ -43,20 +44,20 @@
    "erro": null
   },
   "estacao": {
-   "tentou": "2026-12-30T17:48-03:00",
-   "ok": "2026-12-30T17:48-03:00",
+   "tentou": "2026-12-30T18:24-03:00",
+   "ok": "2026-12-30T18:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "previsao_inmet": {
-   "tentou": "2026-12-30T17:24-03:00",
-   "ok": "2026-12-30T17:24-03:00",
+   "tentou": "2026-12-30T18:24-03:00",
+   "ok": "2026-12-30T18:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "metar": {
-   "tentou": "2026-12-30T17:48-03:00",
-   "ok": "2026-12-30T17:48-03:00",
+   "tentou": "2026-12-30T18:24-03:00",
+   "ok": "2026-12-30T18:24-03:00",
    "falhas": 0,
    "erro": null
   },
@@ -67,46 +68,46 @@
    "erro": null
   },
   "agua": {
-   "tentou": "2026-12-30T17:24-03:00",
+   "tentou": "2026-12-30T18:24-03:00",
    "erro": null,
    "falhas": 0,
-   "ok": "2026-12-30T17:24-03:00"
+   "ok": "2026-12-30T18:24-03:00"
   },
   "idap": {
-   "tentou": "2026-12-30T17:48-03:00",
-   "ok": "2026-12-30T17:48-03:00",
+   "tentou": "2026-12-30T18:24-03:00",
+   "ok": "2026-12-30T18:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "inmet": {
-   "tentou": "2026-12-30T17:48-03:00",
-   "ok": "2026-12-30T17:48-03:00",
+   "tentou": "2026-12-30T18:24-03:00",
+   "ok": "2026-12-30T18:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "marinha": {
-   "tentou": "2026-12-30T17:24-03:00",
-   "ok": "2026-12-30T17:24-03:00",
+   "tentou": "2026-12-30T18:24-03:00",
+   "ok": "2026-12-30T18:24-03:00",
    "falhas": 0,
    "erro": null
   }
  },
  "cache": {
   "boias:ilha-do-pai": {
-   "altura": 1.13,
-   "periodo": 4.49,
-   "direcao": 117.38,
+   "altura": 1.15,
+   "periodo": 4.83,
+   "direcao": 118.08,
    "swell": {
-    "altura": 0.28,
-    "periodo": 11.13,
-    "direcao": 151.27
+    "altura": 0.34,
+    "periodo": 10.24,
+    "direcao": 139.52
    },
    "vaga": {
-    "altura": 1.09,
-    "periodo": 4.49,
-    "direcao": 100.95
+    "altura": 1.1,
+    "periodo": 4.83,
+    "direcao": 108.38
    },
-   "hora": "2026-12-30T17:30-03:00",
+   "hora": "2026-12-30T18:00-03:00",
    "tipo": "medido",
    "fonte": "ilha-do-pai",
    "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -7454,29 +7455,29 @@
    }
   },
   "estacao": {
-   "temp": 38,
-   "umidade": 38.0,
-   "indice": 42,
+   "temp": 36,
+   "umidade": 40.0,
+   "indice": 40,
    "chuva": 0.0,
-   "hora": "2026-12-30T17:00-03:00",
+   "hora": "2026-12-30T18:00-03:00",
    "fonte": "INMET, estação Niterói",
    "vento": {
-    "kmh": 6,
-    "direcao": 286.0
+    "kmh": 9,
+    "direcao": 231.0
    }
   },
   "previsao_inmet": {
-   "resumo": "Muitas nuvens com possibilidade de chuva isolada",
+   "resumo": "Muitas nuvens",
    "maxima": 40.0,
    "minima": 25.0
   },
   "metar": {
-   "hora": "2026-12-30T17:00-03:00",
+   "hora": "2026-12-30T18:00-03:00",
    "fonte": "METAR, aeroporto Santos Dumont",
-   "temp": 35,
+   "temp": 33,
    "vento": {
-    "kmh": 7,
-    "direcao": 160.0
+    "kmh": 13,
+    "direcao": 180.0
    }
   },
   "open-meteo-tempo": {
@@ -7582,40 +7583,24 @@
    ],
    "url": "https://www.inea.rj.gov.br/wp-content/uploads/2026/12/Niteroi-29-12-26.pdf",
    "origem": "boletim do INEA"
-  },
-  "boias:rj-4": {
-   "altura": 0.96,
-   "periodo": 5.1,
-   "direcao": 136.385,
-   "swell": null,
-   "vaga": null,
-   "hora": "2026-12-30T16:21-03:00",
-   "tipo": "medido",
-   "fonte": "rj-4",
-   "fonte_txt": "boia RJ-4, perto de Copacabana (SiMCosta)",
-   "temp_agua": 23.83,
-   "vento": {
-    "kmh": 23,
-    "direcao": 108.985
-   }
   }
  },
  "paineis": {
   "ilha-do-pai": {
-   "altura": 1.13,
-   "periodo": 4.49,
-   "direcao": 117.38,
+   "altura": 1.15,
+   "periodo": 4.83,
+   "direcao": 118.08,
    "swell": {
-    "altura": 0.28,
-    "periodo": 11.13,
-    "direcao": 151.27
+    "altura": 0.34,
+    "periodo": 10.24,
+    "direcao": 139.52
    },
    "vaga": {
-    "altura": 1.09,
-    "periodo": 4.49,
-    "direcao": 100.95
+    "altura": 1.1,
+    "periodo": 4.83,
+    "direcao": 108.38
    },
-   "hora": "2026-12-30T17:30-03:00",
+   "hora": "2026-12-30T18:00-03:00",
    "tipo": "medido",
    "fonte": "ilha-do-pai",
    "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -7813,6 +7798,10 @@
     ],
     [
      "2026-12-30T17:00-03:00",
+     1.15
+    ],
+    [
+     "2026-12-30T18:00-03:00",
      1.15
     ]
    ],
@@ -8116,6 +8105,10 @@
    "1798653600": [
     1.08,
     0
+   ],
+   "1798664400": [
+    1.15,
+    0
    ]
   },
   "previsto": {
@@ -8315,7 +8308,8 @@
   "2026-12-30T14:00-03:00": 0.0,
   "2026-12-30T15:00-03:00": 0.0,
   "2026-12-30T16:00-03:00": 0.0,
-  "2026-12-30T17:00-03:00": 0.0
+  "2026-12-30T17:00-03:00": 0.0,
+  "2026-12-30T18:00-03:00": 0.0
  },
  "avisos": [
   {
