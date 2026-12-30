@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizado": "2026-12-30T15:41-03:00",
+ "atualizado": "2026-12-30T16:00-03:00",
  "veredito_publicado": false,
  "condicao": "calor",
  "textos": {
@@ -16,27 +16,27 @@
   },
   "surfista": {
    "titulo": "MAR COM ONDA",
-   "frase": "Vaga de vento de sul, 1,0 m e 9 s. Vento leste de 17 km/h, de lado. Calor extremo: evite das 10h às 16h."
+   "frase": "Vaga de vento de sudeste, 1,1 m e 10 s. Vento leste de 17 km/h, de lado. Calor extremo: evite das 10h às 16h."
   }
  },
  "nota": null,
  "mar": {
-  "altura": 1.06,
-  "periodo": 8.83,
-  "direcao": 118.19,
+  "altura": 1.12,
+  "periodo": 9.85,
+  "direcao": 117.01,
   "swell": {
-   "altura": 0.31,
-   "periodo": 11.13,
-   "direcao": 157.9,
-   "rumo": "S"
+   "altura": 0.28,
+   "periodo": 10.24,
+   "direcao": 151.99,
+   "rumo": "SE"
   },
   "vaga": {
-   "altura": 1.02,
-   "periodo": 8.83,
-   "direcao": 161.56,
-   "rumo": "S"
+   "altura": 1.08,
+   "periodo": 9.85,
+   "direcao": 153.73,
+   "rumo": "SE"
   },
-  "hora": "2026-12-30T15:20-03:00",
+  "hora": "2026-12-30T15:50-03:00",
   "tipo": "medido",
   "fonte": "ilha-do-pai",
   "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -44,8 +44,8 @@
   "reserva": false,
   "rumo": "SE",
   "tamanho": "com onda",
-  "energia": 706,
-  "potencia": 4.9
+  "energia": 788,
+  "potencia": 6.1
  },
  "vento": {
   "kmh": 17,
@@ -1429,21 +1429,6 @@
     "rotulo": "Alerta máximo"
    },
    {
-    "id": "idap-206541/2026",
-    "fonte": "Defesa Civil de Niterói",
-    "tipo": "calor",
-    "nivel": 3,
-    "gravidade": 2,
-    "inicio": "2026-12-30T09:11-03:00",
-    "fim": "2026-12-30T16:00-03:00",
-    "emitido": "2026-12-30T09:11-03:00",
-    "titulo": "Permanencia do Nivel 3 de calor nesta quarta-feira(30/12).Hidrate-se, use roupas leves e aplique protetor solar. Em caso de emergencia,199",
-    "texto": "Devido aos registros de temperatura do ar elevados e umidade relativa nos últimos dias, o Nível de Calor está no NÍVEL 3.",
-    "orientacao": "* Crianças, idosos e animais de estimação precisam de cuidado redobrado. * Mantenha-se em locais frescos. * Beba bastante água e evite ficar exposto ao sol nos horários mais quentes do dia. * Opte por refeições leves e alimentos ricos em água, como frutas, verduras e legumes. * Use roupas leves e claras, aplique protetor solar, utilize chapéu ou sombrinha e procure permanecer na sombra sempre que possível.",
-    "url": null,
-    "rotulo": "Alerta"
-   },
-   {
     "id": "idap-206547/2026",
     "fonte": "Defesa Civil de Niterói",
     "tipo": "umidade",
@@ -1478,13 +1463,13 @@
  },
  "fontes": {
   "boias:ilha-do-pai": {
-   "ok": "2026-12-30T15:41-03:00",
+   "ok": "2026-12-30T16:00-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "boias:rj-4": {
-   "ok": "2026-12-30T15:41-03:00",
+   "ok": "2026-12-30T16:00-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1520,7 +1505,7 @@
    "erro": null
   },
   "estacao": {
-   "ok": "2026-12-30T15:41-03:00",
+   "ok": "2026-12-30T16:00-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1532,13 +1517,13 @@
    "erro": null
   },
   "metar": {
-   "ok": "2026-12-30T15:41-03:00",
+   "ok": "2026-12-30T16:00-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "open-meteo-tempo": {
-   "ok": "2026-12-30T15:41-03:00",
+   "ok": "2026-12-30T16:00-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1550,19 +1535,19 @@
    "erro": null
   },
   "idap": {
-   "ok": "2026-12-30T15:41-03:00",
+   "ok": "2026-12-30T16:00-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "inmet": {
-   "ok": "2026-12-30T15:41-03:00",
+   "ok": "2026-12-30T16:00-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "marinha": {
-   "ok": "2026-12-30T15:24-03:00",
+   "ok": "2026-12-30T16:00-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1580,22 +1565,22 @@
  },
  "boias": [
   {
-   "altura": 1.06,
-   "periodo": 8.83,
-   "direcao": 118.19,
+   "altura": 1.12,
+   "periodo": 9.85,
+   "direcao": 117.01,
    "swell": {
-    "altura": 0.31,
-    "periodo": 11.13,
-    "direcao": 157.9,
-    "rumo": "S"
+    "altura": 0.28,
+    "periodo": 10.24,
+    "direcao": 151.99,
+    "rumo": "SE"
    },
    "vaga": {
-    "altura": 1.02,
-    "periodo": 8.83,
-    "direcao": 161.56,
-    "rumo": "S"
+    "altura": 1.08,
+    "periodo": 9.85,
+    "direcao": 153.73,
+    "rumo": "SE"
    },
-   "hora": "2026-12-30T15:20-03:00",
+   "hora": "2026-12-30T15:50-03:00",
    "tipo": "medido",
    "fonte": "ilha-do-pai",
    "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -1794,6 +1779,10 @@
     [
      "2026-12-30T15:00-03:00",
      1.08
+    ],
+    [
+     "2026-12-30T16:00-03:00",
+     1.12
     ]
    ],
    "curto": "Ilha do Pai",

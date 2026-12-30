@@ -1,14 +1,14 @@
 {
  "fontes": {
   "boias:ilha-do-pai": {
-   "tentou": "2026-12-30T15:41-03:00",
-   "ok": "2026-12-30T15:41-03:00",
+   "tentou": "2026-12-30T16:00-03:00",
+   "ok": "2026-12-30T16:00-03:00",
    "falhas": 0,
    "erro": null
   },
   "boias:rj-4": {
-   "tentou": "2026-12-30T15:41-03:00",
-   "ok": "2026-12-30T15:41-03:00",
+   "tentou": "2026-12-30T16:00-03:00",
+   "ok": "2026-12-30T16:00-03:00",
    "falhas": 0,
    "erro": null
   },
@@ -43,8 +43,8 @@
    "erro": null
   },
   "estacao": {
-   "tentou": "2026-12-30T15:41-03:00",
-   "ok": "2026-12-30T15:41-03:00",
+   "tentou": "2026-12-30T16:00-03:00",
+   "ok": "2026-12-30T16:00-03:00",
    "falhas": 0,
    "erro": null
   },
@@ -55,14 +55,14 @@
    "erro": null
   },
   "metar": {
-   "tentou": "2026-12-30T15:41-03:00",
-   "ok": "2026-12-30T15:41-03:00",
+   "tentou": "2026-12-30T16:00-03:00",
+   "ok": "2026-12-30T16:00-03:00",
    "falhas": 0,
    "erro": null
   },
   "open-meteo-tempo": {
-   "tentou": "2026-12-30T15:41-03:00",
-   "ok": "2026-12-30T15:41-03:00",
+   "tentou": "2026-12-30T16:00-03:00",
+   "ok": "2026-12-30T16:00-03:00",
    "falhas": 0,
    "erro": null
   },
@@ -73,40 +73,40 @@
    "ok": "2026-12-30T15:24-03:00"
   },
   "idap": {
-   "tentou": "2026-12-30T15:41-03:00",
-   "ok": "2026-12-30T15:41-03:00",
+   "tentou": "2026-12-30T16:00-03:00",
+   "ok": "2026-12-30T16:00-03:00",
    "falhas": 0,
    "erro": null
   },
   "inmet": {
-   "tentou": "2026-12-30T15:41-03:00",
-   "ok": "2026-12-30T15:41-03:00",
+   "tentou": "2026-12-30T16:00-03:00",
+   "ok": "2026-12-30T16:00-03:00",
    "falhas": 0,
    "erro": null
   },
   "marinha": {
-   "tentou": "2026-12-30T15:24-03:00",
-   "ok": "2026-12-30T15:24-03:00",
+   "tentou": "2026-12-30T16:00-03:00",
+   "ok": "2026-12-30T16:00-03:00",
    "falhas": 0,
    "erro": null
   }
  },
  "cache": {
   "boias:ilha-do-pai": {
-   "altura": 1.06,
-   "periodo": 8.83,
-   "direcao": 118.19,
+   "altura": 1.12,
+   "periodo": 9.85,
+   "direcao": 117.01,
    "swell": {
-    "altura": 0.31,
-    "periodo": 11.13,
-    "direcao": 157.9
+    "altura": 0.28,
+    "periodo": 10.24,
+    "direcao": 151.99
    },
    "vaga": {
-    "altura": 1.02,
-    "periodo": 8.83,
-    "direcao": 161.56
+    "altura": 1.08,
+    "periodo": 9.85,
+    "direcao": 153.73
    },
-   "hora": "2026-12-30T15:20-03:00",
+   "hora": "2026-12-30T15:50-03:00",
    "tipo": "medido",
    "fonte": "ilha-do-pai",
    "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -7487,22 +7487,22 @@
    "minima": 25.0
   },
   "metar": {
-   "hora": "2026-12-30T15:00-03:00",
+   "hora": "2026-12-30T16:00-03:00",
    "fonte": "METAR, aeroporto Santos Dumont",
-   "temp": 34,
+   "temp": 35,
    "vento": {
-    "kmh": 17,
-    "direcao": 160.0
+    "kmh": 13,
+    "direcao": 170.0
    }
   },
   "open-meteo-tempo": {
-   "temp": 35,
+   "temp": 37,
    "resumo": "Céu limpo",
-   "hora": "2026-12-30T15:30-03:00",
+   "hora": "2026-12-30T16:00-03:00",
    "fonte": "Open-Meteo",
    "vento": {
-    "kmh": 13,
-    "direcao": 146
+    "kmh": 10,
+    "direcao": 103
    },
    "chuva24": 0.0
   },
@@ -7588,20 +7588,20 @@
  },
  "paineis": {
   "ilha-do-pai": {
-   "altura": 1.06,
-   "periodo": 8.83,
-   "direcao": 118.19,
+   "altura": 1.12,
+   "periodo": 9.85,
+   "direcao": 117.01,
    "swell": {
-    "altura": 0.31,
-    "periodo": 11.13,
-    "direcao": 157.9
+    "altura": 0.28,
+    "periodo": 10.24,
+    "direcao": 151.99
    },
    "vaga": {
-    "altura": 1.02,
-    "periodo": 8.83,
-    "direcao": 161.56
+    "altura": 1.08,
+    "periodo": 9.85,
+    "direcao": 153.73
    },
-   "hora": "2026-12-30T15:20-03:00",
+   "hora": "2026-12-30T15:50-03:00",
    "tipo": "medido",
    "fonte": "ilha-do-pai",
    "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -7800,6 +7800,10 @@
     [
      "2026-12-30T15:00-03:00",
      1.08
+    ],
+    [
+     "2026-12-30T16:00-03:00",
+     1.12
     ]
    ],
    "curto": "Ilha do Pai",
@@ -8308,21 +8312,6 @@
    "orientacao": "Contate a Defesa Civil (telefone: 199).",
    "url": "https://avisos.inmet.gov.br/56934",
    "rotulo": "Alerta máximo"
-  },
-  {
-   "id": "idap-206541/2026",
-   "fonte": "Defesa Civil de Niterói",
-   "tipo": "calor",
-   "nivel": 3,
-   "gravidade": 2,
-   "inicio": "2026-12-30T09:11-03:00",
-   "fim": "2026-12-30T16:00-03:00",
-   "emitido": "2026-12-30T09:11-03:00",
-   "titulo": "Permanencia do Nivel 3 de calor nesta quarta-feira(30/12).Hidrate-se, use roupas leves e aplique protetor solar. Em caso de emergencia,199",
-   "texto": "Devido aos registros de temperatura do ar elevados e umidade relativa nos últimos dias, o Nível de Calor está no NÍVEL 3.",
-   "orientacao": "* Crianças, idosos e animais de estimação precisam de cuidado redobrado. * Mantenha-se em locais frescos. * Beba bastante água e evite ficar exposto ao sol nos horários mais quentes do dia. * Opte por refeições leves e alimentos ricos em água, como frutas, verduras e legumes. * Use roupas leves e claras, aplique protetor solar, utilize chapéu ou sombrinha e procure permanecer na sombra sempre que possível.",
-   "url": null,
-   "rotulo": "Alerta"
   },
   {
    "id": "idap-206547/2026",
