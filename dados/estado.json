@@ -1,32 +1,32 @@
 {
  "fontes": {
   "boias:ilha-do-pai": {
-   "tentou": "2026-12-30T16:48-03:00",
-   "ok": "2026-12-30T16:48-03:00",
+   "tentou": "2026-12-30T17:24-03:00",
+   "ok": "2026-12-30T17:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "boias:rj-4": {
-   "tentou": "2026-12-30T16:48-03:00",
-   "ok": "2026-12-30T16:48-03:00",
+   "tentou": "2026-12-30T17:24-03:00",
+   "ok": "2026-12-30T17:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "noaa": {
-   "tentou": "2026-12-30T16:24-03:00",
-   "ok": "2026-12-30T16:24-03:00",
+   "tentou": "2026-12-30T17:24-03:00",
+   "ok": "2026-12-30T17:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "gfs": {
-   "tentou": "2026-12-30T16:24-03:00",
-   "ok": "2026-12-30T16:24-03:00",
+   "tentou": "2026-12-30T17:24-03:00",
+   "ok": "2026-12-30T17:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "ecmwf": {
-   "tentou": "2026-12-30T15:24-03:00",
-   "ok": "2026-12-30T15:24-03:00",
+   "tentou": "2026-12-30T17:24-03:00",
+   "ok": "2026-12-30T17:24-03:00",
    "falhas": 0,
    "erro": null
   },
@@ -43,20 +43,20 @@
    "erro": null
   },
   "estacao": {
-   "tentou": "2026-12-30T16:48-03:00",
-   "ok": "2026-12-30T16:48-03:00",
+   "tentou": "2026-12-30T17:24-03:00",
+   "ok": "2026-12-30T17:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "previsao_inmet": {
-   "tentou": "2026-12-30T16:24-03:00",
-   "ok": "2026-12-30T16:24-03:00",
+   "tentou": "2026-12-30T17:24-03:00",
+   "ok": "2026-12-30T17:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "metar": {
-   "tentou": "2026-12-30T16:48-03:00",
-   "ok": "2026-12-30T16:48-03:00",
+   "tentou": "2026-12-30T17:24-03:00",
+   "ok": "2026-12-30T17:24-03:00",
    "falhas": 0,
    "erro": null
   },
@@ -67,46 +67,46 @@
    "erro": null
   },
   "agua": {
-   "tentou": "2026-12-30T16:24-03:00",
+   "tentou": "2026-12-30T17:24-03:00",
    "erro": null,
    "falhas": 0,
-   "ok": "2026-12-30T16:24-03:00"
+   "ok": "2026-12-30T17:24-03:00"
   },
   "idap": {
-   "tentou": "2026-12-30T16:48-03:00",
-   "ok": "2026-12-30T16:48-03:00",
+   "tentou": "2026-12-30T17:24-03:00",
+   "ok": "2026-12-30T17:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "inmet": {
-   "tentou": "2026-12-30T16:48-03:00",
-   "ok": "2026-12-30T16:48-03:00",
+   "tentou": "2026-12-30T17:24-03:00",
+   "ok": "2026-12-30T17:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "marinha": {
-   "tentou": "2026-12-30T16:48-03:00",
-   "ok": "2026-12-30T16:48-03:00",
+   "tentou": "2026-12-30T17:24-03:00",
+   "ok": "2026-12-30T17:24-03:00",
    "falhas": 0,
    "erro": null
   }
  },
  "cache": {
   "boias:ilha-do-pai": {
-   "altura": 1.13,
-   "periodo": 5.22,
-   "direcao": 114.42,
+   "altura": 1.15,
+   "periodo": 4.83,
+   "direcao": 114.97,
    "swell": {
-    "altura": 0.28,
+    "altura": 0.3,
     "periodo": 10.24,
-    "direcao": 137.4
+    "direcao": 147.2
    },
    "vaga": {
-    "altura": 1.1,
-    "periodo": 5.22,
-    "direcao": 114.41
+    "altura": 1.11,
+    "periodo": 4.83,
+    "direcao": 110.02
    },
-   "hora": "2026-12-30T16:40-03:00",
+   "hora": "2026-12-30T17:00-03:00",
    "tipo": "medido",
    "fonte": "ilha-do-pai",
    "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -1761,59 +1761,43 @@
   },
   "ecmwf": {
    "fonte": "ecmwf",
-   "rodada": "2026-12-29T21:00-03:00",
+   "rodada": "2026-12-30T09:00-03:00",
    "serie": [
-    {
-     "t": 1798588800,
-     "altura": 1.21
-    },
-    {
-     "t": 1798599600,
-     "altura": 1.25
-    },
-    {
-     "t": 1798610400,
-     "altura": 1.19
-    },
-    {
-     "t": 1798621200,
-     "altura": 1.07
-    },
     {
      "t": 1798632000,
      "altura": 1.0
     },
     {
      "t": 1798642800,
-     "altura": 0.99
+     "altura": 0.97
     },
     {
      "t": 1798653600,
-     "altura": 1.13
+     "altura": 1.18
     },
     {
      "t": 1798664400,
-     "altura": 1.47
+     "altura": 1.4
     },
     {
      "t": 1798675200,
-     "altura": 1.35
+     "altura": 1.32
     },
     {
      "t": 1798686000,
-     "altura": 1.27
+     "altura": 1.19
     },
     {
      "t": 1798696800,
-     "altura": 1.11
+     "altura": 1.05
     },
     {
      "t": 1798707600,
-     "altura": 0.99
+     "altura": 0.94
     },
     {
      "t": 1798718400,
-     "altura": 0.93
+     "altura": 0.9
     },
     {
      "t": 1798729200,
@@ -1821,27 +1805,27 @@
     },
     {
      "t": 1798740000,
-     "altura": 0.88
+     "altura": 0.93
     },
     {
      "t": 1798750800,
-     "altura": 0.96
+     "altura": 0.93
     },
     {
      "t": 1798761600,
-     "altura": 0.96
+     "altura": 0.94
     },
     {
      "t": 1798772400,
-     "altura": 0.97
+     "altura": 0.99
     },
     {
      "t": 1798783200,
-     "altura": 0.91
+     "altura": 0.94
     },
     {
      "t": 1798794000,
-     "altura": 0.85
+     "altura": 0.88
     },
     {
      "t": 1798804800,
@@ -1857,43 +1841,55 @@
     },
     {
      "t": 1798837200,
-     "altura": 0.75
+     "altura": 0.77
     },
     {
      "t": 1798848000,
-     "altura": 0.75
+     "altura": 0.82
     },
     {
      "t": 1798858800,
-     "altura": 0.8
-    },
-    {
-     "t": 1798869600,
      "altura": 0.88
     },
     {
-     "t": 1798880400,
+     "t": 1798869600,
      "altura": 0.96
     },
     {
+     "t": 1798880400,
+     "altura": 1.04
+    },
+    {
      "t": 1798891200,
-     "altura": 1.02
+     "altura": 1.11
     },
     {
      "t": 1798902000,
-     "altura": 1.15
+     "altura": 1.22
     },
     {
      "t": 1798912800,
-     "altura": 1.3
+     "altura": 1.35
     },
     {
      "t": 1798923600,
-     "altura": 1.44
+     "altura": 1.47
     },
     {
      "t": 1798934400,
-     "altura": 1.43
+     "altura": 1.46
+    },
+    {
+     "t": 1798945200,
+     "altura": 1.33
+    },
+    {
+     "t": 1798956000,
+     "altura": 1.3
+    },
+    {
+     "t": 1798966800,
+     "altura": 1.3
     },
     {
      "t": 1798977600,
@@ -1901,31 +1897,35 @@
     },
     {
      "t": 1798999200,
-     "altura": 1.63
+     "altura": 1.65
     },
     {
      "t": 1799064000,
-     "altura": 2.15
+     "altura": 2.1
     },
     {
      "t": 1799085600,
-     "altura": 1.97
+     "altura": 1.96
     },
     {
      "t": 1799150400,
-     "altura": 1.57
+     "altura": 1.63
     },
     {
      "t": 1799172000,
-     "altura": 1.43
+     "altura": 1.46
     },
     {
      "t": 1799236800,
-     "altura": 1.11
+     "altura": 1.13
     },
     {
      "t": 1799258400,
-     "altura": 1.21
+     "altura": 1.1
+    },
+    {
+     "t": 1799323200,
+     "altura": 1.46
     }
    ]
   },
@@ -7455,14 +7455,14 @@
   },
   "estacao": {
    "temp": 38,
-   "umidade": 34.0,
-   "indice": 41,
+   "umidade": 38.0,
+   "indice": 42,
    "chuva": 0.0,
-   "hora": "2026-12-30T16:00-03:00",
+   "hora": "2026-12-30T17:00-03:00",
    "fonte": "INMET, estação Niterói",
    "vento": {
-    "kmh": 8,
-    "direcao": 49.0
+    "kmh": 6,
+    "direcao": 286.0
    }
   },
   "previsao_inmet": {
@@ -7471,12 +7471,12 @@
    "minima": 25.0
   },
   "metar": {
-   "hora": "2026-12-30T16:00-03:00",
+   "hora": "2026-12-30T17:00-03:00",
    "fonte": "METAR, aeroporto Santos Dumont",
    "temp": 35,
    "vento": {
-    "kmh": 13,
-    "direcao": 170.0
+    "kmh": 7,
+    "direcao": 160.0
    }
   },
   "open-meteo-tempo": {
@@ -7566,7 +7566,7 @@
   ],
   "marinha": [],
   "agua": {
-   "coleta": "2026-12-21",
+   "coleta": "2026-12-29",
    "resultado": "propria",
    "pontos": [
     {
@@ -7580,7 +7580,7 @@
      "resultado": "propria"
     }
    ],
-   "url": "https://www.inea.rj.gov.br/wp-content/uploads/2026/12/Niteroi-21-12-26.pdf",
+   "url": "https://www.inea.rj.gov.br/wp-content/uploads/2026/12/Niteroi-29-12-26.pdf",
    "origem": "boletim do INEA"
   },
   "boias:rj-4": {
@@ -7602,20 +7602,20 @@
  },
  "paineis": {
   "ilha-do-pai": {
-   "altura": 1.13,
-   "periodo": 5.22,
-   "direcao": 114.42,
+   "altura": 1.15,
+   "periodo": 4.83,
+   "direcao": 114.97,
    "swell": {
-    "altura": 0.28,
+    "altura": 0.3,
     "periodo": 10.24,
-    "direcao": 137.4
+    "direcao": 147.2
    },
    "vaga": {
-    "altura": 1.1,
-    "periodo": 5.22,
-    "direcao": 114.41
+    "altura": 1.11,
+    "periodo": 4.83,
+    "direcao": 110.02
    },
-   "hora": "2026-12-30T16:40-03:00",
+   "hora": "2026-12-30T17:00-03:00",
    "tipo": "medido",
    "fonte": "ilha-do-pai",
    "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -7817,7 +7817,7 @@
     ],
     [
      "2026-12-30T17:00-03:00",
-     1.13
+     1.15
     ]
    ],
    "curto": "Ilha do Pai",
@@ -8232,49 +8232,61 @@
     "noaa1": 0.75
    },
    "1798718400": {
-    "noaa1": 0.69
+    "noaa1": 0.69,
+    "ecmwf1": 0.9
    },
    "1798729200": {
-    "noaa1": 0.64
+    "noaa1": 0.64,
+    "ecmwf1": 0.88
    },
    "1798891200": {
-    "noaa3": 0.83
+    "noaa3": 0.83,
+    "ecmwf3": 1.11
    },
    "1798902000": {
-    "noaa3": 0.9
+    "noaa3": 0.9,
+    "ecmwf3": 1.22
    },
    "1799064000": {
-    "noaa5": 1.44
+    "noaa5": 1.44,
+    "ecmwf5": 2.1
    },
    "1799074800": {
     "noaa5": 1.43
    },
    "1799236800": {
-    "noaa7": 0.81
+    "noaa7": 0.81,
+    "ecmwf7": 1.13
    },
    "1799247600": {
     "noaa7": 0.79
    },
    "1798740000": {
-    "noaa1": 0.62
+    "noaa1": 0.62,
+    "ecmwf1": 0.93
    },
    "1798750800": {
-    "noaa1": 0.6
+    "noaa1": 0.6,
+    "ecmwf1": 0.93
    },
    "1798912800": {
-    "noaa3": 1.07
+    "noaa3": 1.07,
+    "ecmwf3": 1.35
    },
    "1798923600": {
-    "noaa3": 1.1
+    "noaa3": 1.1,
+    "ecmwf3": 1.47
    },
    "1799085600": {
-    "noaa5": 1.5
+    "noaa5": 1.5,
+    "ecmwf5": 1.96
    },
    "1799096400": {
     "noaa5": 1.47
    },
    "1799258400": {
-    "noaa7": 0.82
+    "noaa7": 0.82,
+    "ecmwf7": 1.1
    },
    "1799269200": {
     "noaa7": 0.85
@@ -8282,7 +8294,7 @@
   },
   "rodadas": {
    "noaa": "2026-12-30T09:00-03:00",
-   "ecmwf": "2026-12-29T21:00-03:00"
+   "ecmwf": "2026-12-30T09:00-03:00"
   }
  },
  "gatilho": {
@@ -8310,7 +8322,8 @@
   "2026-12-30T13:00-03:00": 0.0,
   "2026-12-30T14:00-03:00": 0.0,
   "2026-12-30T15:00-03:00": 0.0,
-  "2026-12-30T16:00-03:00": 0.0
+  "2026-12-30T16:00-03:00": 0.0,
+  "2026-12-30T17:00-03:00": 0.0
  },
  "avisos": [
   {
@@ -8327,21 +8340,6 @@
    "orientacao": "Contate a Defesa Civil (telefone: 199).",
    "url": "https://avisos.inmet.gov.br/56934",
    "rotulo": "Alerta máximo"
-  },
-  {
-   "id": "idap-206547/2026",
-   "fonte": "Defesa Civil de Niterói",
-   "tipo": "umidade",
-   "nivel": null,
-   "gravidade": 2,
-   "inicio": "2026-12-30T09:56-03:00",
-   "fim": "2026-12-30T16:50-03:00",
-   "emitido": "2026-12-30T09:58-03:00",
-   "titulo": "Alerta de baixa umidade relativa do ar para esta quarta-feira (30/12). Consuma bastante agua e evite exposicao ao sol. Emergencia, 199.",
-   "texto": "Nesta quarta-feira (30/12), houve registro de baixa umidade relativa do ar (44%). A previsão é que essa condição permaneça, com valores próximos a 30%, no final da manhã e período da tarde.",
-   "orientacao": "* Evitar exercícios físicos ao ar livre até as 17 horas; * Umidificar o ambiente através de vaporizadores, toalhas molhadas, recipientes com água, etc; * Sempre que possível permanecer em locais protegidos do sol, em áreas vegetadas, etc; * Consumir bastante água.",
-   "url": null,
-   "rotulo": "Alerta"
   },
   {
    "id": "idap-206571/2026",
