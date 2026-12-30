@@ -1,32 +1,32 @@
 {
  "fontes": {
   "boias:ilha-do-pai": {
-   "tentou": "2026-12-30T08:20-03:00",
-   "ok": "2026-12-30T08:20-03:00",
+   "tentou": "2026-12-30T09:24-03:00",
+   "ok": "2026-12-30T09:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "boias:rj-4": {
-   "tentou": "2026-12-30T08:20-03:00",
-   "ok": "2026-12-30T08:20-03:00",
+   "tentou": "2026-12-30T09:24-03:00",
+   "ok": "2026-12-30T09:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "noaa": {
-   "tentou": "2026-12-30T07:48-03:00",
-   "ok": "2026-12-30T07:48-03:00",
+   "tentou": "2026-12-30T09:24-03:00",
+   "ok": "2026-12-30T09:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "gfs": {
-   "tentou": "2026-12-30T07:48-03:00",
-   "ok": "2026-12-30T07:48-03:00",
+   "tentou": "2026-12-30T09:24-03:00",
+   "ok": "2026-12-30T09:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "ecmwf": {
-   "tentou": "2026-12-30T06:48-03:00",
-   "ok": "2026-12-30T06:48-03:00",
+   "tentou": "2026-12-30T09:24-03:00",
+   "ok": "2026-12-30T09:24-03:00",
    "falhas": 0,
    "erro": null
   },
@@ -43,50 +43,50 @@
    "erro": null
   },
   "estacao": {
-   "tentou": "2026-12-30T08:20-03:00",
-   "ok": "2026-12-30T08:20-03:00",
+   "tentou": "2026-12-30T09:24-03:00",
+   "ok": "2026-12-30T09:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "previsao_inmet": {
-   "tentou": "2026-12-30T07:48-03:00",
-   "ok": "2026-12-30T07:48-03:00",
+   "tentou": "2026-12-30T09:24-03:00",
+   "ok": "2026-12-30T09:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "metar": {
-   "tentou": "2026-12-30T08:20-03:00",
-   "ok": "2026-12-30T08:20-03:00",
+   "tentou": "2026-12-30T09:24-03:00",
+   "ok": "2026-12-30T09:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "open-meteo-tempo": {
-   "tentou": "2026-12-30T08:20-03:00",
-   "ok": "2026-12-30T08:20-03:00",
+   "tentou": "2026-12-30T09:24-03:00",
+   "ok": "2026-12-30T09:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "agua": {
-   "tentou": "2026-12-30T07:48-03:00",
+   "tentou": "2026-12-30T09:24-03:00",
    "erro": null,
    "falhas": 0,
-   "ok": "2026-12-30T07:48-03:00"
+   "ok": "2026-12-30T09:24-03:00"
   },
   "idap": {
-   "tentou": "2026-12-30T08:20-03:00",
-   "ok": "2026-12-30T08:20-03:00",
+   "tentou": "2026-12-30T09:24-03:00",
+   "ok": "2026-12-30T09:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "inmet": {
-   "tentou": "2026-12-30T08:20-03:00",
-   "ok": "2026-12-30T08:20-03:00",
+   "tentou": "2026-12-30T09:24-03:00",
+   "ok": "2026-12-30T09:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "marinha": {
-   "tentou": "2026-12-30T08:20-03:00",
-   "ok": "2026-12-30T08:20-03:00",
+   "tentou": "2026-12-30T09:24-03:00",
+   "ok": "2026-12-30T09:24-03:00",
    "falhas": 0,
    "erro": null
   }
@@ -95,18 +95,18 @@
   "boias:ilha-do-pai": {
    "altura": 0.87,
    "periodo": 9.14,
-   "direcao": 126.62,
+   "direcao": 134.11,
    "swell": {
-    "altura": 0.33,
-    "periodo": 11.13,
-    "direcao": 129.55
+    "altura": 0.3,
+    "periodo": 10.24,
+    "direcao": 150.12
    },
    "vaga": {
-    "altura": 0.8,
+    "altura": 0.82,
     "periodo": 9.14,
-    "direcao": 148.93
+    "direcao": 161.9
    },
-   "hora": "2026-12-30T08:00-03:00",
+   "hora": "2026-12-30T09:00-03:00",
    "tipo": "medido",
    "fonte": "ilha-do-pai",
    "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -114,19 +114,19 @@
    "vento": null
   },
   "boias:rj-4": {
-   "altura": 0.72,
+   "altura": 0.63,
    "periodo": 9.5,
-   "direcao": 153.885,
+   "direcao": 140.385,
    "swell": null,
    "vaga": null,
-   "hora": "2026-12-30T07:21-03:00",
+   "hora": "2026-12-30T08:21-03:00",
    "tipo": "medido",
    "fonte": "rj-4",
    "fonte_txt": "boia RJ-4, perto de Copacabana (SiMCosta)",
-   "temp_agua": 25.05,
+   "temp_agua": 23.94,
    "vento": {
     "kmh": 16,
-    "direcao": 11.985
+    "direcao": 23.985
    }
   },
   "noaa": {
@@ -7494,15 +7494,15 @@
    }
   },
   "estacao": {
-   "temp": 30,
-   "umidade": 61.0,
-   "indice": 33,
+   "temp": 32,
+   "umidade": 55.0,
+   "indice": 36,
    "chuva": 0.0,
-   "hora": "2026-12-30T08:00-03:00",
+   "hora": "2026-12-30T09:00-03:00",
    "fonte": "INMET, estação Niterói",
    "vento": {
     "kmh": 4,
-    "direcao": 121.0
+    "direcao": 147.0
    }
   },
   "previsao_inmet": {
@@ -7511,40 +7511,55 @@
    "minima": 25.0
   },
   "metar": {
-   "hora": "2026-12-30T08:00-03:00",
+   "hora": "2026-12-30T09:00-03:00",
    "fonte": "METAR, aeroporto Santos Dumont",
-   "temp": 29,
+   "temp": 30,
    "vento": {
-    "kmh": 9,
-    "direcao": 320.0
+    "kmh": 7,
+    "direcao": 360.0
    }
   },
   "open-meteo-tempo": {
-   "temp": 32,
+   "temp": 34,
    "resumo": "Céu limpo",
-   "hora": "2026-12-30T08:15-03:00",
+   "hora": "2026-12-30T09:15-03:00",
    "fonte": "Open-Meteo",
    "vento": {
-    "kmh": 3,
-    "direcao": 14
+    "kmh": 1,
+    "direcao": 79
    },
    "chuva24": 0.0
   },
-  "idap": [],
+  "idap": [
+   {
+    "id": "idap-206541/2026",
+    "fonte": "Defesa Civil de Niterói",
+    "tipo": "calor",
+    "nivel": 3,
+    "gravidade": 2,
+    "inicio": "2026-12-30T09:11-03:00",
+    "fim": "2026-12-30T16:00-03:00",
+    "emitido": "2026-12-30T09:11-03:00",
+    "titulo": "Permanencia do Nivel 3 de calor nesta quarta-feira(30/12).Hidrate-se, use roupas leves e aplique protetor solar. Em caso de emergencia,199",
+    "texto": "Devido aos registros de temperatura do ar elevados e umidade relativa nos últimos dias, o Nível de Calor está no NÍVEL 3.",
+    "orientacao": "* Crianças, idosos e animais de estimação precisam de cuidado redobrado. \n* Mantenha-se em locais frescos.\n* Beba bastante água e evite ficar exposto ao sol nos horários mais quentes do dia.\n* Opte por refeições leves e alimentos ricos em água, como frutas, verduras e legumes.\n* Use roupas leves e claras, aplique protetor solar, utilize chapéu ou sombrinha e procure permanecer na sombra sempre que possível.",
+    "url": null
+   }
+  ],
   "inmet": [
    {
-    "id": "inmet-56912",
+    "id": "inmet-56934",
     "fonte": "INMET",
     "tipo": "calor",
     "nivel": null,
     "gravidade": 3,
     "inicio": "2026-12-27T08:45-03:00",
-    "fim": "2026-12-30T23:59-03:00",
+    "fim": "2027-01-02T23:59-03:00",
     "emitido": null,
     "titulo": "Onda de Calor: grande perigo",
     "texto": "Risco à saúde. Temperatura 5ºC acima da média por período maior do que 5 dias.",
     "orientacao": "Contate a Defesa Civil (telefone: 199).",
-    "url": "https://avisos.inmet.gov.br/56912"
+    "url": "https://avisos.inmet.gov.br/56934"
    }
   ],
   "marinha": [],
@@ -7571,18 +7586,18 @@
   "ilha-do-pai": {
    "altura": 0.87,
    "periodo": 9.14,
-   "direcao": 126.62,
+   "direcao": 134.11,
    "swell": {
-    "altura": 0.33,
-    "periodo": 11.13,
-    "direcao": 129.55
+    "altura": 0.3,
+    "periodo": 10.24,
+    "direcao": 150.12
    },
    "vaga": {
-    "altura": 0.8,
+    "altura": 0.82,
     "periodo": 9.14,
-    "direcao": 148.93
+    "direcao": 161.9
    },
-   "hora": "2026-12-30T08:00-03:00",
+   "hora": "2026-12-30T09:00-03:00",
    "tipo": "medido",
    "fonte": "ilha-do-pai",
    "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -7590,10 +7605,6 @@
    "vento": null,
    "chave": "ilha-do-pai",
    "serie": [
-    [
-     "2026-12-28T08:00-03:00",
-     0.69
-    ],
     [
      "2026-12-28T09:00-03:00",
      0.7
@@ -7785,6 +7796,10 @@
     [
      "2026-12-30T08:00-03:00",
      0.87
+    ],
+    [
+     "2026-12-30T09:00-03:00",
+     0.87
     ]
    ],
    "curto": "Ilha do Pai",
@@ -7792,26 +7807,22 @@
    "lugar": "Mar aberto em frente a Niterói, a uns 6 km da praia"
   },
   "rj-4": {
-   "altura": 0.72,
+   "altura": 0.63,
    "periodo": 9.5,
-   "direcao": 153.885,
+   "direcao": 140.385,
    "swell": null,
    "vaga": null,
-   "hora": "2026-12-30T07:21-03:00",
+   "hora": "2026-12-30T08:21-03:00",
    "tipo": "medido",
    "fonte": "rj-4",
    "fonte_txt": "boia RJ-4, perto de Copacabana (SiMCosta)",
-   "temp_agua": 25.05,
+   "temp_agua": 23.94,
    "vento": {
     "kmh": 16,
-    "direcao": 11.985
+    "direcao": 23.985
    },
    "chave": "rj-4",
    "serie": [
-    [
-     "2026-12-28T08:00-03:00",
-     0.58
-    ],
     [
      "2026-12-28T09:00-03:00",
      0.61
@@ -7987,6 +7998,10 @@
     [
      "2026-12-30T07:00-03:00",
      0.73
+    ],
+    [
+     "2026-12-30T08:00-03:00",
+     0.69
     ]
    ],
    "curto": "Copacabana",
@@ -8074,6 +8089,10 @@
    ],
    "1798621200": [
     0.93,
+    0
+   ],
+   "1798632000": [
+    0.87,
     0
    ]
   },
@@ -8229,23 +8248,39 @@
   "2026-12-30T05:00-03:00": 0.0,
   "2026-12-30T06:00-03:00": 0.0,
   "2026-12-30T07:00-03:00": 0.0,
-  "2026-12-30T08:00-03:00": 0.0
+  "2026-12-30T08:00-03:00": 0.0,
+  "2026-12-30T09:00-03:00": 0.0
  },
  "avisos": [
   {
-   "id": "inmet-56912",
+   "id": "inmet-56934",
    "fonte": "INMET",
    "tipo": "calor",
    "nivel": null,
    "gravidade": 3,
    "inicio": "2026-12-27T08:45-03:00",
-   "fim": "2026-12-30T23:59-03:00",
+   "fim": "2027-01-02T23:59-03:00",
    "emitido": null,
    "titulo": "Onda de Calor: grande perigo",
    "texto": "Risco à saúde. Temperatura 5ºC acima da média por período maior do que 5 dias.",
    "orientacao": "Contate a Defesa Civil (telefone: 199).",
-   "url": "https://avisos.inmet.gov.br/56912",
+   "url": "https://avisos.inmet.gov.br/56934",
    "rotulo": "Alerta máximo"
+  },
+  {
+   "id": "idap-206541/2026",
+   "fonte": "Defesa Civil de Niterói",
+   "tipo": "calor",
+   "nivel": 3,
+   "gravidade": 2,
+   "inicio": "2026-12-30T09:11-03:00",
+   "fim": "2026-12-30T16:00-03:00",
+   "emitido": "2026-12-30T09:11-03:00",
+   "titulo": "Permanencia do Nivel 3 de calor nesta quarta-feira(30/12).Hidrate-se, use roupas leves e aplique protetor solar. Em caso de emergencia,199",
+   "texto": "Devido aos registros de temperatura do ar elevados e umidade relativa nos últimos dias, o Nível de Calor está no NÍVEL 3.",
+   "orientacao": "* Crianças, idosos e animais de estimação precisam de cuidado redobrado. * Mantenha-se em locais frescos. * Beba bastante água e evite ficar exposto ao sol nos horários mais quentes do dia. * Opte por refeições leves e alimentos ricos em água, como frutas, verduras e legumes. * Use roupas leves e claras, aplique protetor solar, utilize chapéu ou sombrinha e procure permanecer na sombra sempre que possível.",
+   "url": null,
+   "rotulo": "Alerta"
   }
  ],
  "estado_do_tempo": "evento"
