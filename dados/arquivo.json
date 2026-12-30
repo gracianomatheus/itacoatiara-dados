@@ -1,5 +1,17 @@
 [
  {
+  "id": "idap-206547/2026",
+  "fonte": "Defesa Civil de Niterói",
+  "tipo": "umidade",
+  "gravidade": 2,
+  "rotulo": "Alerta",
+  "inicio": "2026-12-30T09:56-03:00",
+  "fim": "2026-12-30T16:50-03:00",
+  "titulo": "Alerta de baixa umidade relativa do ar para esta quarta-feira (30/12). Consuma bastante agua e evite exposicao ao sol. Emergencia, 199.",
+  "texto": "Nesta quarta-feira (30/12), houve registro de baixa umidade relativa do ar (44%). A previsão é que essa condição permaneça, com valores próximos a 30%, no final da manhã e período da tarde.",
+  "url": null
+ },
+ {
   "id": "idap-206541/2026",
   "fonte": "Defesa Civil de Niterói",
   "tipo": "calor",

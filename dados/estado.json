@@ -1,26 +1,26 @@
 {
  "fontes": {
   "boias:ilha-do-pai": {
-   "tentou": "2026-12-30T09:48-03:00",
-   "ok": "2026-12-30T09:48-03:00",
+   "tentou": "2026-12-30T10:24-03:00",
+   "ok": "2026-12-30T10:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "boias:rj-4": {
-   "tentou": "2026-12-30T09:48-03:00",
-   "ok": "2026-12-30T09:48-03:00",
+   "tentou": "2026-12-30T10:24-03:00",
+   "ok": "2026-12-30T10:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "noaa": {
-   "tentou": "2026-12-30T09:24-03:00",
-   "ok": "2026-12-30T09:24-03:00",
+   "tentou": "2026-12-30T10:24-03:00",
+   "ok": "2026-12-30T10:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "gfs": {
-   "tentou": "2026-12-30T09:24-03:00",
-   "ok": "2026-12-30T09:24-03:00",
+   "tentou": "2026-12-30T10:24-03:00",
+   "ok": "2026-12-30T10:24-03:00",
    "falhas": 0,
    "erro": null
   },
@@ -43,70 +43,70 @@
    "erro": null
   },
   "estacao": {
-   "tentou": "2026-12-30T09:48-03:00",
-   "ok": "2026-12-30T09:48-03:00",
+   "tentou": "2026-12-30T10:24-03:00",
+   "ok": "2026-12-30T10:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "previsao_inmet": {
-   "tentou": "2026-12-30T09:24-03:00",
-   "ok": "2026-12-30T09:24-03:00",
+   "tentou": "2026-12-30T10:24-03:00",
+   "ok": "2026-12-30T10:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "metar": {
-   "tentou": "2026-12-30T09:48-03:00",
-   "ok": "2026-12-30T09:48-03:00",
+   "tentou": "2026-12-30T10:24-03:00",
+   "ok": "2026-12-30T10:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "open-meteo-tempo": {
-   "tentou": "2026-12-30T09:48-03:00",
-   "ok": "2026-12-30T09:48-03:00",
+   "tentou": "2026-12-30T10:24-03:00",
+   "ok": "2026-12-30T10:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "agua": {
-   "tentou": "2026-12-30T09:24-03:00",
+   "tentou": "2026-12-30T10:24-03:00",
    "erro": null,
    "falhas": 0,
-   "ok": "2026-12-30T09:24-03:00"
+   "ok": "2026-12-30T10:24-03:00"
   },
   "idap": {
-   "tentou": "2026-12-30T09:48-03:00",
-   "ok": "2026-12-30T09:48-03:00",
+   "tentou": "2026-12-30T10:24-03:00",
+   "ok": "2026-12-30T10:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "inmet": {
-   "tentou": "2026-12-30T09:48-03:00",
-   "ok": "2026-12-30T09:48-03:00",
+   "tentou": "2026-12-30T10:24-03:00",
+   "ok": "2026-12-30T10:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "marinha": {
-   "tentou": "2026-12-30T09:24-03:00",
-   "ok": "2026-12-30T09:24-03:00",
+   "tentou": "2026-12-30T10:24-03:00",
+   "ok": "2026-12-30T10:24-03:00",
    "falhas": 0,
    "erro": null
   }
  },
  "cache": {
   "boias:ilha-do-pai": {
-   "altura": 0.85,
-   "periodo": 9.14,
-   "direcao": 129.94,
+   "altura": 0.78,
+   "periodo": 8.83,
+   "direcao": 132.25,
    "swell": {
     "altura": 0.27,
-    "periodo": 10.24,
-    "direcao": 139.17
+    "periodo": 11.13,
+    "direcao": 139.09
    },
    "vaga": {
-    "altura": 0.8,
-    "periodo": 9.14,
-    "direcao": 149.96
+    "altura": 0.73,
+    "periodo": 8.83,
+    "direcao": 156.24
    },
-   "hora": "2026-12-30T09:30-03:00",
+   "hora": "2026-12-30T10:00-03:00",
    "tipo": "medido",
    "fonte": "ilha-do-pai",
    "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -7494,15 +7494,15 @@
    }
   },
   "estacao": {
-   "temp": 32,
-   "umidade": 55.0,
-   "indice": 36,
+   "temp": 33,
+   "umidade": 49.0,
+   "indice": 37,
    "chuva": 0.0,
-   "hora": "2026-12-30T09:00-03:00",
+   "hora": "2026-12-30T10:00-03:00",
    "fonte": "INMET, estação Niterói",
    "vento": {
-    "kmh": 4,
-    "direcao": 147.0
+    "kmh": 5,
+    "direcao": 127.0
    }
   },
   "previsao_inmet": {
@@ -7511,22 +7511,22 @@
    "minima": 25.0
   },
   "metar": {
-   "hora": "2026-12-30T09:00-03:00",
+   "hora": "2026-12-30T10:00-03:00",
    "fonte": "METAR, aeroporto Santos Dumont",
-   "temp": 30,
+   "temp": 32,
    "vento": {
-    "kmh": 7,
+    "kmh": 9,
     "direcao": 360.0
    }
   },
   "open-meteo-tempo": {
    "temp": 34,
    "resumo": "Céu limpo",
-   "hora": "2026-12-30T09:45-03:00",
+   "hora": "2026-12-30T10:15-03:00",
    "fonte": "Open-Meteo",
    "vento": {
-    "kmh": 0,
-    "direcao": 117
+    "kmh": 2,
+    "direcao": 162
    },
    "chuva24": 0.0
   },
@@ -7543,6 +7543,20 @@
     "titulo": "Permanencia do Nivel 3 de calor nesta quarta-feira(30/12).Hidrate-se, use roupas leves e aplique protetor solar. Em caso de emergencia,199",
     "texto": "Devido aos registros de temperatura do ar elevados e umidade relativa nos últimos dias, o Nível de Calor está no NÍVEL 3.",
     "orientacao": "* Crianças, idosos e animais de estimação precisam de cuidado redobrado. \n* Mantenha-se em locais frescos.\n* Beba bastante água e evite ficar exposto ao sol nos horários mais quentes do dia.\n* Opte por refeições leves e alimentos ricos em água, como frutas, verduras e legumes.\n* Use roupas leves e claras, aplique protetor solar, utilize chapéu ou sombrinha e procure permanecer na sombra sempre que possível.",
+    "url": null
+   },
+   {
+    "id": "idap-206547/2026",
+    "fonte": "Defesa Civil de Niterói",
+    "tipo": "umidade",
+    "nivel": null,
+    "gravidade": 2,
+    "inicio": "2026-12-30T09:56-03:00",
+    "fim": "2026-12-30T16:50-03:00",
+    "emitido": "2026-12-30T09:58-03:00",
+    "titulo": "Alerta de baixa umidade relativa do ar para esta quarta-feira (30/12). Consuma bastante agua e evite exposicao ao sol. Emergencia, 199.",
+    "texto": "Nesta quarta-feira (30/12), houve registro de baixa umidade relativa do ar (44%). A previsão é que essa condição permaneça, com valores próximos a 30%, no final da manhã e período da tarde.",
+    "orientacao": "* Evitar exercícios físicos ao ar livre até as 17 horas;\n* Umidificar o ambiente através de vaporizadores, toalhas molhadas, recipientes com água, etc;\n* Sempre que possível permanecer em locais protegidos do sol, em áreas vegetadas, etc;\n* Consumir bastante água.",
     "url": null
    }
   ],
@@ -7584,20 +7598,20 @@
  },
  "paineis": {
   "ilha-do-pai": {
-   "altura": 0.85,
-   "periodo": 9.14,
-   "direcao": 129.94,
+   "altura": 0.78,
+   "periodo": 8.83,
+   "direcao": 132.25,
    "swell": {
     "altura": 0.27,
-    "periodo": 10.24,
-    "direcao": 139.17
+    "periodo": 11.13,
+    "direcao": 139.09
    },
    "vaga": {
-    "altura": 0.8,
-    "periodo": 9.14,
-    "direcao": 149.96
+    "altura": 0.73,
+    "periodo": 8.83,
+    "direcao": 156.24
    },
-   "hora": "2026-12-30T09:30-03:00",
+   "hora": "2026-12-30T10:00-03:00",
    "tipo": "medido",
    "fonte": "ilha-do-pai",
    "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -7796,6 +7810,10 @@
     [
      "2026-12-30T09:00-03:00",
      0.87
+    ],
+    [
+     "2026-12-30T10:00-03:00",
+     0.78
     ]
    ],
    "curto": "Ilha do Pai",
@@ -8245,7 +8263,8 @@
   "2026-12-30T06:00-03:00": 0.0,
   "2026-12-30T07:00-03:00": 0.0,
   "2026-12-30T08:00-03:00": 0.0,
-  "2026-12-30T09:00-03:00": 0.0
+  "2026-12-30T09:00-03:00": 0.0,
+  "2026-12-30T10:00-03:00": 0.0
  },
  "avisos": [
   {
@@ -8275,6 +8294,21 @@
    "titulo": "Permanencia do Nivel 3 de calor nesta quarta-feira(30/12).Hidrate-se, use roupas leves e aplique protetor solar. Em caso de emergencia,199",
    "texto": "Devido aos registros de temperatura do ar elevados e umidade relativa nos últimos dias, o Nível de Calor está no NÍVEL 3.",
    "orientacao": "* Crianças, idosos e animais de estimação precisam de cuidado redobrado. * Mantenha-se em locais frescos. * Beba bastante água e evite ficar exposto ao sol nos horários mais quentes do dia. * Opte por refeições leves e alimentos ricos em água, como frutas, verduras e legumes. * Use roupas leves e claras, aplique protetor solar, utilize chapéu ou sombrinha e procure permanecer na sombra sempre que possível.",
+   "url": null,
+   "rotulo": "Alerta"
+  },
+  {
+   "id": "idap-206547/2026",
+   "fonte": "Defesa Civil de Niterói",
+   "tipo": "umidade",
+   "nivel": null,
+   "gravidade": 2,
+   "inicio": "2026-12-30T09:56-03:00",
+   "fim": "2026-12-30T16:50-03:00",
+   "emitido": "2026-12-30T09:58-03:00",
+   "titulo": "Alerta de baixa umidade relativa do ar para esta quarta-feira (30/12). Consuma bastante agua e evite exposicao ao sol. Emergencia, 199.",
+   "texto": "Nesta quarta-feira (30/12), houve registro de baixa umidade relativa do ar (44%). A previsão é que essa condição permaneça, com valores próximos a 30%, no final da manhã e período da tarde.",
+   "orientacao": "* Evitar exercícios físicos ao ar livre até as 17 horas; * Umidificar o ambiente através de vaporizadores, toalhas molhadas, recipientes com água, etc; * Sempre que possível permanecer em locais protegidos do sol, em áreas vegetadas, etc; * Consumir bastante água.",
    "url": null,
    "rotulo": "Alerta"
   }
