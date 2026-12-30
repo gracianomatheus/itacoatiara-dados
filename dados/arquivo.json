@@ -1,5 +1,17 @@
 [
  {
+  "id": "idap-206620/2026",
+  "fonte": "Defesa Civil de Niterói",
+  "tipo": "calor",
+  "gravidade": 2,
+  "rotulo": "Alerta",
+  "inicio": "2026-12-30T16:14-03:00",
+  "fim": "2026-12-30T19:00-03:00",
+  "titulo": "Permanencia do Nivel 3 de calor nesta quarta-feira (30/12). Consuma bastante agua e umidifique o ambiente. Em caso de emergencia,199",
+  "texto": "Devido aos registros de temperatura do ar elevados e umidade relativa nos últimos dias, o Nível de Calor está no NÍVEL 3.",
+  "url": null
+ },
+ {
   "id": "idap-206571/2026",
   "fonte": "Defesa Civil de Niterói",
   "tipo": "chuva",

@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizado": "2026-12-30T16:00-03:00",
+ "atualizado": "2026-12-30T16:24-03:00",
  "veredito_publicado": false,
  "condicao": "calor",
  "textos": {
@@ -16,27 +16,27 @@
   },
   "surfista": {
    "titulo": "MAR COM ONDA",
-   "frase": "Vaga de vento de sudeste, 1,1 m e 10 s. Vento leste de 17 km/h, de lado. Calor extremo: evite das 10h às 16h."
+   "frase": "Vaga de vento de sul, 1,1 m e 9 s. Vento nordeste de 8 km/h, terral: alisa a onda. Calor extremo: evite das 10h às 16h."
   }
  },
  "nota": null,
  "mar": {
-  "altura": 1.12,
-  "periodo": 9.85,
-  "direcao": 117.01,
+  "altura": 1.1,
+  "periodo": 8.83,
+  "direcao": 120.86,
   "swell": {
    "altura": 0.28,
    "periodo": 10.24,
-   "direcao": 151.99,
+   "direcao": 149.8,
    "rumo": "SE"
   },
   "vaga": {
-   "altura": 1.08,
-   "periodo": 9.85,
-   "direcao": 153.73,
-   "rumo": "SE"
+   "altura": 1.07,
+   "periodo": 8.83,
+   "direcao": 172.38,
+   "rumo": "S"
   },
-  "hora": "2026-12-30T15:50-03:00",
+  "hora": "2026-12-30T16:00-03:00",
   "tipo": "medido",
   "fonte": "ilha-do-pai",
   "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -44,21 +44,21 @@
   "reserva": false,
   "rumo": "SE",
   "tamanho": "com onda",
-  "energia": 788,
-  "potencia": 6.1
+  "energia": 760,
+  "potencia": 5.2
  },
  "vento": {
-  "kmh": 17,
-  "direcao": 111.985,
-  "hora": "2026-12-30T14:21-03:00",
-  "fonte": "boia RJ-4, perto de Copacabana (SiMCosta)",
-  "rumo": "E",
-  "lado": "lateral"
+  "kmh": 8,
+  "direcao": 49.0,
+  "hora": "2026-12-30T16:00-03:00",
+  "fonte": "INMET, estação Niterói",
+  "rumo": "NE",
+  "lado": "terral"
  },
  "tempo": {
-  "temp": 39,
-  "indice": 43,
-  "hora": "2026-12-30T15:00-03:00",
+  "temp": 38,
+  "indice": 41,
+  "hora": "2026-12-30T16:00-03:00",
   "fonte": "INMET, estação Niterói",
   "resumo": "Muitas nuvens com possibilidade de chuva isolada"
  },
@@ -1457,31 +1457,46 @@
     "orientacao": "Não coloque fogo em lixo; não solte balões; não jogue guimba de cigarro aceso próximo a vegetação. Ajude a preservar as áreas verdes da nossa cidade.",
     "url": null,
     "rotulo": "Alerta"
+   },
+   {
+    "id": "idap-206620/2026",
+    "fonte": "Defesa Civil de Niterói",
+    "tipo": "calor",
+    "nivel": 3,
+    "gravidade": 2,
+    "inicio": "2026-12-30T16:14-03:00",
+    "fim": "2026-12-30T19:00-03:00",
+    "emitido": "2026-12-30T16:14-03:00",
+    "titulo": "Permanencia do Nivel 3 de calor nesta quarta-feira (30/12). Consuma bastante agua e umidifique o ambiente. Em caso de emergencia,199",
+    "texto": "Devido aos registros de temperatura do ar elevados e umidade relativa nos últimos dias, o Nível de Calor está no NÍVEL 3.",
+    "orientacao": "* Crianças, idosos e animais de estimação precisam de cuidado redobrado. * Mantenha-se em locais frescos. * Beba bastante água e evite ficar exposto ao sol nos horários mais quentes do dia. * Opte por refeições leves e alimentos ricos em água, como frutas, verduras e legumes. * Use roupas leves e claras, aplique protetor solar, utilize chapéu ou sombrinha e procure permanecer na sombra sempre que possível.",
+    "url": null,
+    "rotulo": "Alerta"
    }
   ],
   "sem_verificar": []
  },
  "fontes": {
   "boias:ilha-do-pai": {
-   "ok": "2026-12-30T16:00-03:00",
+   "ok": "2026-12-30T16:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "boias:rj-4": {
    "ok": "2026-12-30T16:00-03:00",
-   "falhas": 0,
-   "fora_desde": null,
-   "erro": null
+   "falhas": 1,
+   "fora_desde": "2026-12-30T16:24-03:00",
+   "erro": "FonteFalhou: ultima leitura ha 122 min"
   },
   "noaa": {
-   "ok": "2026-12-30T15:24-03:00",
+   "ok": "2026-12-30T16:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "gfs": {
-   "ok": "2026-12-30T15:24-03:00",
+   "ok": "2026-12-30T16:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1505,43 +1520,43 @@
    "erro": null
   },
   "estacao": {
-   "ok": "2026-12-30T16:00-03:00",
+   "ok": "2026-12-30T16:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "previsao_inmet": {
-   "ok": "2026-12-30T15:24-03:00",
+   "ok": "2026-12-30T16:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "metar": {
-   "ok": "2026-12-30T16:00-03:00",
+   "ok": "2026-12-30T16:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "open-meteo-tempo": {
-   "ok": "2026-12-30T16:00-03:00",
+   "ok": "2026-12-30T16:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "agua": {
-   "ok": "2026-12-30T15:24-03:00",
+   "ok": "2026-12-30T16:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "idap": {
-   "ok": "2026-12-30T16:00-03:00",
+   "ok": "2026-12-30T16:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "inmet": {
-   "ok": "2026-12-30T16:00-03:00",
+   "ok": "2026-12-30T16:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1560,27 +1575,27 @@
   "mostrando": "ilha-do-pai"
  },
  "temp_agua": {
-  "valor": 23.98,
-  "fonte": "boia RJ-4, perto de Copacabana (SiMCosta)"
+  "valor": 28.4,
+  "fonte": "modelo Open-Meteo"
  },
  "boias": [
   {
-   "altura": 1.12,
-   "periodo": 9.85,
-   "direcao": 117.01,
+   "altura": 1.1,
+   "periodo": 8.83,
+   "direcao": 120.86,
    "swell": {
     "altura": 0.28,
     "periodo": 10.24,
-    "direcao": 151.99,
+    "direcao": 149.8,
     "rumo": "SE"
    },
    "vaga": {
-    "altura": 1.08,
-    "periodo": 9.85,
-    "direcao": 153.73,
-    "rumo": "SE"
+    "altura": 1.07,
+    "periodo": 8.83,
+    "direcao": 172.38,
+    "rumo": "S"
    },
-   "hora": "2026-12-30T15:50-03:00",
+   "hora": "2026-12-30T16:00-03:00",
    "tipo": "medido",
    "fonte": "ilha-do-pai",
    "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -1782,7 +1797,7 @@
     ],
     [
      "2026-12-30T16:00-03:00",
-     1.12
+     1.1
     ]
    ],
    "curto": "Ilha do Pai",
