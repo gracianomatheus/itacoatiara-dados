@@ -1,32 +1,34 @@
 {
  "fontes": {
   "boias:ilha-do-pai": {
-   "tentou": "2026-12-30T18:48-03:00",
+   "tentou": "2026-12-30T19:24-03:00",
    "ok": "2026-12-30T18:48-03:00",
-   "falhas": 0,
-   "erro": null
+   "falhas": 1,
+   "erro": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+   "fora_desde": "2026-12-30T19:24-03:00"
   },
   "boias:rj-4": {
-   "tentou": "2026-12-30T18:48-03:00",
+   "tentou": "2026-12-30T19:24-03:00",
    "ok": "2026-12-30T18:48-03:00",
-   "falhas": 0,
-   "erro": null
+   "falhas": 1,
+   "erro": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+   "fora_desde": "2026-12-30T19:24-03:00"
   },
   "noaa": {
-   "tentou": "2026-12-30T18:24-03:00",
-   "ok": "2026-12-30T18:24-03:00",
+   "tentou": "2026-12-30T19:24-03:00",
+   "ok": "2026-12-30T19:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "gfs": {
-   "tentou": "2026-12-30T18:24-03:00",
-   "ok": "2026-12-30T18:24-03:00",
+   "tentou": "2026-12-30T19:24-03:00",
+   "ok": "2026-12-30T19:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "ecmwf": {
-   "tentou": "2026-12-30T17:24-03:00",
-   "ok": "2026-12-30T17:24-03:00",
+   "tentou": "2026-12-30T19:24-03:00",
+   "ok": "2026-12-30T19:24-03:00",
    "falhas": 0,
    "erro": null
   },
@@ -43,20 +45,22 @@
    "erro": null
   },
   "estacao": {
-   "tentou": "2026-12-30T18:48-03:00",
+   "tentou": "2026-12-30T19:24-03:00",
    "ok": "2026-12-30T18:48-03:00",
-   "falhas": 0,
-   "erro": null
+   "falhas": 1,
+   "erro": "URLError: <urlopen error timed out>",
+   "fora_desde": "2026-12-30T19:24-03:00"
   },
   "previsao_inmet": {
-   "tentou": "2026-12-30T18:24-03:00",
+   "tentou": "2026-12-30T19:24-03:00",
    "ok": "2026-12-30T18:24-03:00",
-   "falhas": 0,
-   "erro": null
+   "falhas": 1,
+   "erro": "URLError: <urlopen error timed out>",
+   "fora_desde": "2026-12-30T19:24-03:00"
   },
   "metar": {
-   "tentou": "2026-12-30T18:48-03:00",
-   "ok": "2026-12-30T18:48-03:00",
+   "tentou": "2026-12-30T19:24-03:00",
+   "ok": "2026-12-30T19:24-03:00",
    "falhas": 0,
    "erro": null
   },
@@ -67,26 +71,27 @@
    "erro": null
   },
   "agua": {
-   "tentou": "2026-12-30T18:24-03:00",
+   "tentou": "2026-12-30T19:24-03:00",
    "erro": null,
    "falhas": 0,
-   "ok": "2026-12-30T18:24-03:00"
+   "ok": "2026-12-30T19:24-03:00"
   },
   "idap": {
-   "tentou": "2026-12-30T18:48-03:00",
-   "ok": "2026-12-30T18:48-03:00",
+   "tentou": "2026-12-30T19:24-03:00",
+   "ok": "2026-12-30T19:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "inmet": {
-   "tentou": "2026-12-30T18:48-03:00",
+   "tentou": "2026-12-30T19:24-03:00",
    "ok": "2026-12-30T18:48-03:00",
-   "falhas": 0,
-   "erro": null
+   "falhas": 1,
+   "erro": "URLError: <urlopen error timed out>",
+   "fora_desde": "2026-12-30T19:24-03:00"
   },
   "marinha": {
-   "tentou": "2026-12-30T18:24-03:00",
-   "ok": "2026-12-30T18:24-03:00",
+   "tentou": "2026-12-30T19:24-03:00",
+   "ok": "2026-12-30T19:24-03:00",
    "falhas": 0,
    "erro": null
   }
@@ -7471,12 +7476,12 @@
    "minima": 25.0
   },
   "metar": {
-   "hora": "2026-12-30T18:00-03:00",
+   "hora": "2026-12-30T19:00-03:00",
    "fonte": "METAR, aeroporto Santos Dumont",
    "temp": 33,
    "vento": {
-    "kmh": 13,
-    "direcao": 180.0
+    "kmh": 7,
+    "direcao": 40.0
    }
   },
   "open-meteo-tempo": {
@@ -8350,21 +8355,6 @@
    "titulo": "Mudanca do Risco de Fogo em Vegetacao para ALTO as 12h00min desta quarta-feira (30/12). Em caso de emergencia, ligue 199",
    "texto": "Devido à ausência de chuvas nos últimos dias e a previsão de temperaturas elevadas para os próximos dias na cidade de Niterói, o Risco de Fogo em Vegetação será alterado para ALTO.",
    "orientacao": "Não coloque fogo em lixo; não solte balões; não jogue guimba de cigarro aceso próximo a vegetação. Ajude a preservar as áreas verdes da nossa cidade.",
-   "url": null,
-   "rotulo": "Alerta"
-  },
-  {
-   "id": "idap-206620/2026",
-   "fonte": "Defesa Civil de Niterói",
-   "tipo": "calor",
-   "nivel": 3,
-   "gravidade": 2,
-   "inicio": "2026-12-30T16:14-03:00",
-   "fim": "2026-12-30T19:00-03:00",
-   "emitido": "2026-12-30T16:14-03:00",
-   "titulo": "Permanencia do Nivel 3 de calor nesta quarta-feira (30/12). Consuma bastante agua e umidifique o ambiente. Em caso de emergencia,199",
-   "texto": "Devido aos registros de temperatura do ar elevados e umidade relativa nos últimos dias, o Nível de Calor está no NÍVEL 3.",
-   "orientacao": "* Crianças, idosos e animais de estimação precisam de cuidado redobrado. * Mantenha-se em locais frescos. * Beba bastante água e evite ficar exposto ao sol nos horários mais quentes do dia. * Opte por refeições leves e alimentos ricos em água, como frutas, verduras e legumes. * Use roupas leves e claras, aplique protetor solar, utilize chapéu ou sombrinha e procure permanecer na sombra sempre que possível.",
    "url": null,
    "rotulo": "Alerta"
   }
