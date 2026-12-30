@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizado": "2026-12-30T02:50-03:00",
+ "atualizado": "2026-12-30T03:05-03:00",
  "veredito_publicado": false,
  "condicao": "calor",
  "textos": {
@@ -16,27 +16,27 @@
   },
   "surfista": {
    "titulo": "MAR COM ONDA",
-   "frase": "Vaga de vento de sul, 1,1 m e 10 s. Vento norte de 17 km/h, terral: alisa a onda. Calor extremo: evite das 10h às 16h."
+   "frase": "Vaga de vento de sul, 1,1 m e 9 s. Vento norte de 17 km/h, terral: alisa a onda. Calor extremo: evite das 10h às 16h."
   }
  },
  "nota": null,
  "mar": {
-  "altura": 1.18,
-  "periodo": 9.85,
-  "direcao": 121.64,
+  "altura": 1.09,
+  "periodo": 9.48,
+  "direcao": 122.49,
   "swell": {
-   "altura": 0.34,
+   "altura": 0.27,
    "periodo": 10.24,
-   "direcao": 142.31,
-   "rumo": "SE"
-  },
-  "vaga": {
-   "altura": 1.13,
-   "periodo": 9.85,
-   "direcao": 159.94,
+   "direcao": 159.64,
    "rumo": "S"
   },
-  "hora": "2026-12-30T02:20-03:00",
+  "vaga": {
+   "altura": 1.05,
+   "periodo": 9.48,
+   "direcao": 178.86,
+   "rumo": "S"
+  },
+  "hora": "2026-12-30T02:50-03:00",
   "tipo": "medido",
   "fonte": "ilha-do-pai",
   "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -44,8 +44,8 @@
   "reserva": false,
   "rumo": "SE",
   "tamanho": "com onda",
-  "energia": 875,
-  "potencia": 6.7
+  "energia": 747,
+  "potencia": 5.5
  },
  "vento": {
   "kmh": 17,
@@ -1517,13 +1517,13 @@
  },
  "fontes": {
   "boias:ilha-do-pai": {
-   "ok": "2026-12-30T02:50-03:00",
+   "ok": "2026-12-30T03:05-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "boias:rj-4": {
-   "ok": "2026-12-30T02:50-03:00",
+   "ok": "2026-12-30T03:05-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1559,7 +1559,7 @@
    "erro": null
   },
   "estacao": {
-   "ok": "2026-12-30T02:50-03:00",
+   "ok": "2026-12-30T03:05-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1571,13 +1571,13 @@
    "erro": null
   },
   "metar": {
-   "ok": "2026-12-30T02:50-03:00",
+   "ok": "2026-12-30T03:05-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "open-meteo-tempo": {
-   "ok": "2026-12-30T02:50-03:00",
+   "ok": "2026-12-30T03:05-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1589,19 +1589,19 @@
    "erro": null
   },
   "idap": {
-   "ok": "2026-12-30T02:50-03:00",
+   "ok": "2026-12-30T03:05-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "inmet": {
-   "ok": "2026-12-30T02:50-03:00",
+   "ok": "2026-12-30T03:05-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "marinha": {
-   "ok": "2026-12-30T02:35-03:00",
+   "ok": "2026-12-30T03:05-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1619,22 +1619,22 @@
  },
  "boias": [
   {
-   "altura": 1.18,
-   "periodo": 9.85,
-   "direcao": 121.64,
+   "altura": 1.09,
+   "periodo": 9.48,
+   "direcao": 122.49,
    "swell": {
-    "altura": 0.34,
+    "altura": 0.27,
     "periodo": 10.24,
-    "direcao": 142.31,
-    "rumo": "SE"
-   },
-   "vaga": {
-    "altura": 1.13,
-    "periodo": 9.85,
-    "direcao": 159.94,
+    "direcao": 159.64,
     "rumo": "S"
    },
-   "hora": "2026-12-30T02:20-03:00",
+   "vaga": {
+    "altura": 1.05,
+    "periodo": 9.48,
+    "direcao": 178.86,
+    "rumo": "S"
+   },
+   "hora": "2026-12-30T02:50-03:00",
    "tipo": "medido",
    "fonte": "ilha-do-pai",
    "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -1833,6 +1833,10 @@
     [
      "2026-12-30T02:00-03:00",
      1.17
+    ],
+    [
+     "2026-12-30T03:00-03:00",
+     1.09
     ]
    ],
    "curto": "Ilha do Pai",
