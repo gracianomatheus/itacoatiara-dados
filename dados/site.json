@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizado": "2026-12-30T03:05-03:00",
+ "atualizado": "2026-12-30T03:20-03:00",
  "veredito_publicado": false,
  "condicao": "calor",
  "textos": {
@@ -56,9 +56,9 @@
   "lado": "terral"
  },
  "tempo": {
-  "temp": 28,
-  "indice": 30,
-  "hora": "2026-12-30T02:00-03:00",
+  "temp": 27,
+  "indice": 29,
+  "hora": "2026-12-30T03:00-03:00",
   "fonte": "INMET, estação Niterói",
   "resumo": "Muitas nuvens"
  },
@@ -1517,13 +1517,13 @@
  },
  "fontes": {
   "boias:ilha-do-pai": {
-   "ok": "2026-12-30T03:05-03:00",
+   "ok": "2026-12-30T03:20-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "boias:rj-4": {
-   "ok": "2026-12-30T03:05-03:00",
+   "ok": "2026-12-30T03:20-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1559,7 +1559,7 @@
    "erro": null
   },
   "estacao": {
-   "ok": "2026-12-30T03:05-03:00",
+   "ok": "2026-12-30T03:20-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1571,13 +1571,13 @@
    "erro": null
   },
   "metar": {
-   "ok": "2026-12-30T03:05-03:00",
+   "ok": "2026-12-30T03:20-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "open-meteo-tempo": {
-   "ok": "2026-12-30T03:05-03:00",
+   "ok": "2026-12-30T03:20-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1589,13 +1589,13 @@
    "erro": null
   },
   "idap": {
-   "ok": "2026-12-30T03:05-03:00",
+   "ok": "2026-12-30T03:20-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "inmet": {
-   "ok": "2026-12-30T03:05-03:00",
+   "ok": "2026-12-30T03:20-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
