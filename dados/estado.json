@@ -1,18 +1,16 @@
 {
  "fontes": {
   "boias:ilha-do-pai": {
-   "tentou": "2026-12-30T19:24-03:00",
-   "ok": "2026-12-30T18:48-03:00",
-   "falhas": 1,
-   "erro": "URLError: <urlopen error [Errno 101] Network is unreachable>",
-   "fora_desde": "2026-12-30T19:24-03:00"
+   "tentou": "2026-12-30T19:48-03:00",
+   "ok": "2026-12-30T19:48-03:00",
+   "falhas": 0,
+   "erro": null
   },
   "boias:rj-4": {
-   "tentou": "2026-12-30T19:24-03:00",
-   "ok": "2026-12-30T18:48-03:00",
-   "falhas": 1,
-   "erro": "URLError: <urlopen error [Errno 101] Network is unreachable>",
-   "fora_desde": "2026-12-30T19:24-03:00"
+   "tentou": "2026-12-30T19:48-03:00",
+   "ok": "2026-12-30T19:48-03:00",
+   "falhas": 0,
+   "erro": null
   },
   "noaa": {
    "tentou": "2026-12-30T19:24-03:00",
@@ -45,22 +43,20 @@
    "erro": null
   },
   "estacao": {
-   "tentou": "2026-12-30T19:24-03:00",
-   "ok": "2026-12-30T18:48-03:00",
-   "falhas": 1,
-   "erro": "URLError: <urlopen error timed out>",
-   "fora_desde": "2026-12-30T19:24-03:00"
+   "tentou": "2026-12-30T19:48-03:00",
+   "ok": "2026-12-30T19:48-03:00",
+   "falhas": 0,
+   "erro": null
   },
   "previsao_inmet": {
-   "tentou": "2026-12-30T19:24-03:00",
-   "ok": "2026-12-30T18:24-03:00",
-   "falhas": 1,
-   "erro": "URLError: <urlopen error timed out>",
-   "fora_desde": "2026-12-30T19:24-03:00"
+   "tentou": "2026-12-30T19:48-03:00",
+   "ok": "2026-12-30T19:48-03:00",
+   "falhas": 0,
+   "erro": null
   },
   "metar": {
-   "tentou": "2026-12-30T19:24-03:00",
-   "ok": "2026-12-30T19:24-03:00",
+   "tentou": "2026-12-30T19:48-03:00",
+   "ok": "2026-12-30T19:48-03:00",
    "falhas": 0,
    "erro": null
   },
@@ -77,17 +73,16 @@
    "ok": "2026-12-30T19:24-03:00"
   },
   "idap": {
-   "tentou": "2026-12-30T19:24-03:00",
-   "ok": "2026-12-30T19:24-03:00",
+   "tentou": "2026-12-30T19:48-03:00",
+   "ok": "2026-12-30T19:48-03:00",
    "falhas": 0,
    "erro": null
   },
   "inmet": {
-   "tentou": "2026-12-30T19:24-03:00",
-   "ok": "2026-12-30T18:48-03:00",
-   "falhas": 1,
-   "erro": "URLError: <urlopen error timed out>",
-   "fora_desde": "2026-12-30T19:24-03:00"
+   "tentou": "2026-12-30T19:48-03:00",
+   "ok": "2026-12-30T19:48-03:00",
+   "falhas": 0,
+   "erro": null
   },
   "marinha": {
    "tentou": "2026-12-30T19:24-03:00",
@@ -98,20 +93,20 @@
  },
  "cache": {
   "boias:ilha-do-pai": {
-   "altura": 1.11,
-   "periodo": 5.22,
-   "direcao": 115.5,
+   "altura": 0.97,
+   "periodo": 8.53,
+   "direcao": 126.63,
    "swell": {
-    "altura": 0.31,
+    "altura": 0.26,
     "periodo": 11.64,
-    "direcao": 108.31
+    "direcao": 135.55
    },
    "vaga": {
-    "altura": 1.07,
-    "periodo": 5.22,
-    "direcao": 111.53
+    "altura": 0.94,
+    "periodo": 8.53,
+    "direcao": 136.65
    },
-   "hora": "2026-12-30T18:30-03:00",
+   "hora": "2026-12-30T19:30-03:00",
    "tipo": "medido",
    "fonte": "ilha-do-pai",
    "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -7459,15 +7454,15 @@
    }
   },
   "estacao": {
-   "temp": 36,
-   "umidade": 40.0,
-   "indice": 40,
+   "temp": 33,
+   "umidade": 47.0,
+   "indice": 36,
    "chuva": 0.0,
-   "hora": "2026-12-30T18:00-03:00",
+   "hora": "2026-12-30T19:00-03:00",
    "fonte": "INMET, estação Niterói",
    "vento": {
-    "kmh": 9,
-    "direcao": 231.0
+    "kmh": 11,
+    "direcao": 242.0
    }
   },
   "previsao_inmet": {
@@ -7589,38 +7584,38 @@
    "origem": "boletim do INEA"
   },
   "boias:rj-4": {
-   "altura": 0.91,
+   "altura": 0.8,
    "periodo": 4.9,
-   "direcao": 122.485,
+   "direcao": 127.385,
    "swell": null,
    "vaga": null,
-   "hora": "2026-12-30T18:21-03:00",
+   "hora": "2026-12-30T19:21-03:00",
    "tipo": "medido",
    "fonte": "rj-4",
    "fonte_txt": "boia RJ-4, perto de Copacabana (SiMCosta)",
-   "temp_agua": 23.24,
+   "temp_agua": 24.28,
    "vento": {
-    "kmh": 20,
-    "direcao": 111.985
+    "kmh": 5,
+    "direcao": 131.985
    }
   }
  },
  "paineis": {
   "ilha-do-pai": {
-   "altura": 1.11,
-   "periodo": 5.22,
-   "direcao": 115.5,
+   "altura": 0.97,
+   "periodo": 8.53,
+   "direcao": 126.63,
    "swell": {
-    "altura": 0.31,
+    "altura": 0.26,
     "periodo": 11.64,
-    "direcao": 108.31
+    "direcao": 135.55
    },
    "vaga": {
-    "altura": 1.07,
-    "periodo": 5.22,
-    "direcao": 111.53
+    "altura": 0.94,
+    "periodo": 8.53,
+    "direcao": 136.65
    },
-   "hora": "2026-12-30T18:30-03:00",
+   "hora": "2026-12-30T19:30-03:00",
    "tipo": "medido",
    "fonte": "ilha-do-pai",
    "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -7628,10 +7623,6 @@
    "vento": null,
    "chave": "ilha-do-pai",
    "serie": [
-    [
-     "2026-12-28T19:00-03:00",
-     0.91
-    ],
     [
      "2026-12-28T20:00-03:00",
      1.04
@@ -7819,6 +7810,10 @@
     [
      "2026-12-30T18:00-03:00",
      1.15
+    ],
+    [
+     "2026-12-30T19:00-03:00",
+     1.07
     ]
    ],
    "curto": "Ilha do Pai",
@@ -7826,26 +7821,22 @@
    "lugar": "Mar aberto em frente a Niterói, a uns 6 km da praia"
   },
   "rj-4": {
-   "altura": 0.91,
+   "altura": 0.8,
    "periodo": 4.9,
-   "direcao": 122.485,
+   "direcao": 127.385,
    "swell": null,
    "vaga": null,
-   "hora": "2026-12-30T18:21-03:00",
+   "hora": "2026-12-30T19:21-03:00",
    "tipo": "medido",
    "fonte": "rj-4",
    "fonte_txt": "boia RJ-4, perto de Copacabana (SiMCosta)",
-   "temp_agua": 23.24,
+   "temp_agua": 24.28,
    "vento": {
-    "kmh": 20,
-    "direcao": 111.985
+    "kmh": 5,
+    "direcao": 131.985
    },
    "chave": "rj-4",
    "serie": [
-    [
-     "2026-12-28T19:00-03:00",
-     0.72
-    ],
     [
      "2026-12-28T20:00-03:00",
      0.73
@@ -8021,6 +8012,10 @@
     [
      "2026-12-30T18:00-03:00",
      0.87
+    ],
+    [
+     "2026-12-30T19:00-03:00",
+     0.81
     ]
    ],
    "curto": "Copacabana",
@@ -8325,7 +8320,8 @@
   "2026-12-30T15:00-03:00": 0.0,
   "2026-12-30T16:00-03:00": 0.0,
   "2026-12-30T17:00-03:00": 0.0,
-  "2026-12-30T18:00-03:00": 0.0
+  "2026-12-30T18:00-03:00": 0.0,
+  "2026-12-30T19:00-03:00": 0.0
  },
  "avisos": [
   {
