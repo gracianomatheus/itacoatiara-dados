@@ -1,14 +1,14 @@
 {
  "fontes": {
   "boias:ilha-do-pai": {
-   "tentou": "2026-12-31T00:24-03:00",
-   "ok": "2026-12-31T00:24-03:00",
+   "tentou": "2026-12-31T00:48-03:00",
+   "ok": "2026-12-31T00:48-03:00",
    "falhas": 0,
    "erro": null
   },
   "boias:rj-4": {
-   "tentou": "2026-12-31T00:24-03:00",
-   "ok": "2026-12-31T00:24-03:00",
+   "tentou": "2026-12-31T00:48-03:00",
+   "ok": "2026-12-31T00:48-03:00",
    "falhas": 0,
    "erro": null
   },
@@ -43,20 +43,20 @@
    "erro": null
   },
   "estacao": {
-   "tentou": "2026-12-31T00:24-03:00",
-   "ok": "2026-12-31T00:24-03:00",
+   "tentou": "2026-12-31T00:48-03:00",
+   "ok": "2026-12-31T00:48-03:00",
    "falhas": 0,
    "erro": null
   },
   "previsao_inmet": {
-   "tentou": "2026-12-30T23:48-03:00",
-   "ok": "2026-12-30T23:48-03:00",
+   "tentou": "2026-12-31T00:48-03:00",
+   "ok": "2026-12-31T00:48-03:00",
    "falhas": 0,
    "erro": null
   },
   "metar": {
-   "tentou": "2026-12-31T00:24-03:00",
-   "ok": "2026-12-31T00:24-03:00",
+   "tentou": "2026-12-31T00:48-03:00",
+   "ok": "2026-12-31T00:48-03:00",
    "falhas": 0,
    "erro": null
   },
@@ -73,14 +73,14 @@
    "ok": "2026-12-31T00:24-03:00"
   },
   "idap": {
-   "tentou": "2026-12-31T00:24-03:00",
-   "ok": "2026-12-31T00:24-03:00",
+   "tentou": "2026-12-31T00:48-03:00",
+   "ok": "2026-12-31T00:48-03:00",
    "falhas": 0,
    "erro": null
   },
   "inmet": {
-   "tentou": "2026-12-31T00:24-03:00",
-   "ok": "2026-12-31T00:24-03:00",
+   "tentou": "2026-12-31T00:48-03:00",
+   "ok": "2026-12-31T00:48-03:00",
    "falhas": 0,
    "erro": null
   },
@@ -93,20 +93,20 @@
  },
  "cache": {
   "boias:ilha-do-pai": {
-   "altura": 0.94,
-   "periodo": 5.95,
-   "direcao": 125.09,
+   "altura": 0.91,
+   "periodo": 5.02,
+   "direcao": 122.07,
    "swell": {
     "altura": 0.32,
     "periodo": 10.67,
-    "direcao": 139.92
+    "direcao": 124.03
    },
    "vaga": {
-    "altura": 0.88,
-    "periodo": 5.95,
-    "direcao": 118.97
+    "altura": 0.85,
+    "periodo": 5.02,
+    "direcao": 114.02
    },
-   "hora": "2026-12-31T00:00-03:00",
+   "hora": "2026-12-31T00:30-03:00",
    "tipo": "medido",
    "fonte": "ilha-do-pai",
    "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -7486,8 +7486,8 @@
    }
   },
   "previsao_inmet": {
-   "resumo": "Muitas nuvens",
-   "maxima": 40.0,
+   "resumo": "Poucas nuvens",
+   "maxima": 42.0,
    "minima": 25.0
   },
   "metar": {
@@ -7562,38 +7562,38 @@
    "origem": "boletim do INEA"
   },
   "boias:rj-4": {
-   "altura": 0.76,
-   "periodo": 9.1,
-   "direcao": 134.785,
+   "altura": 0.81,
+   "periodo": 4.7,
+   "direcao": 138.085,
    "swell": null,
    "vaga": null,
-   "hora": "2026-12-30T23:21-03:00",
+   "hora": "2026-12-31T00:21-03:00",
    "tipo": "medido",
    "fonte": "rj-4",
    "fonte_txt": "boia RJ-4, perto de Copacabana (SiMCosta)",
-   "temp_agua": 22.19,
+   "temp_agua": 22.54,
    "vento": {
-    "kmh": 17,
-    "direcao": 18.985
+    "kmh": 11,
+    "direcao": 39.985
    }
   }
  },
  "paineis": {
   "ilha-do-pai": {
-   "altura": 0.94,
-   "periodo": 5.95,
-   "direcao": 125.09,
+   "altura": 0.91,
+   "periodo": 5.02,
+   "direcao": 122.07,
    "swell": {
     "altura": 0.32,
     "periodo": 10.67,
-    "direcao": 139.92
+    "direcao": 124.03
    },
    "vaga": {
-    "altura": 0.88,
-    "periodo": 5.95,
-    "direcao": 118.97
+    "altura": 0.85,
+    "periodo": 5.02,
+    "direcao": 114.02
    },
-   "hora": "2026-12-31T00:00-03:00",
+   "hora": "2026-12-31T00:30-03:00",
    "tipo": "medido",
    "fonte": "ilha-do-pai",
    "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -7601,10 +7601,6 @@
    "vento": null,
    "chave": "ilha-do-pai",
    "serie": [
-    [
-     "2026-12-29T00:00-03:00",
-     1.17
-    ],
     [
      "2026-12-29T01:00-03:00",
      1.21
@@ -7803,26 +7799,22 @@
    "lugar": "Mar aberto em frente a Niterói, a uns 6 km da praia"
   },
   "rj-4": {
-   "altura": 0.76,
-   "periodo": 9.1,
-   "direcao": 134.785,
+   "altura": 0.81,
+   "periodo": 4.7,
+   "direcao": 138.085,
    "swell": null,
    "vaga": null,
-   "hora": "2026-12-30T23:21-03:00",
+   "hora": "2026-12-31T00:21-03:00",
    "tipo": "medido",
    "fonte": "rj-4",
    "fonte_txt": "boia RJ-4, perto de Copacabana (SiMCosta)",
-   "temp_agua": 22.19,
+   "temp_agua": 22.54,
    "vento": {
-    "kmh": 17,
-    "direcao": 18.985
+    "kmh": 11,
+    "direcao": 39.985
    },
    "chave": "rj-4",
    "serie": [
-    [
-     "2026-12-29T00:00-03:00",
-     0.78
-    ],
     [
      "2026-12-29T01:00-03:00",
      0.88
@@ -7998,6 +7990,10 @@
     [
      "2026-12-30T23:00-03:00",
      0.82
+    ],
+    [
+     "2026-12-31T00:00-03:00",
+     0.77
     ]
    ],
    "curto": "Copacabana",
