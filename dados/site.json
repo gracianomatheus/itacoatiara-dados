@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizado": "2026-12-31T09:48-03:00",
+ "atualizado": "2026-12-31T10:24-03:00",
  "veredito_publicado": false,
  "condicao": "calor",
  "textos": {
@@ -21,22 +21,22 @@
  },
  "nota": null,
  "mar": {
-  "altura": 0.81,
+  "altura": 0.82,
   "periodo": 9.85,
-  "direcao": 119.48,
+  "direcao": 121.03,
   "swell": {
    "altura": 0.3,
-   "periodo": 10.67,
-   "direcao": 129.46,
+   "periodo": 10.24,
+   "direcao": 129.86,
    "rumo": "SE"
   },
   "vaga": {
-   "altura": 0.75,
+   "altura": 0.76,
    "periodo": 9.85,
-   "direcao": 116.64,
+   "direcao": 125.74,
    "rumo": "SE"
   },
-  "hora": "2026-12-31T09:30-03:00",
+  "hora": "2026-12-31T09:50-03:00",
   "tipo": "medido",
   "fonte": "ilha-do-pai",
   "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -44,7 +44,7 @@
   "reserva": false,
   "rumo": "SE",
   "tamanho": "pequeno",
-  "energia": 412,
+  "energia": 423,
   "potencia": 3.2
  },
  "vento": {
@@ -56,9 +56,9 @@
   "lado": "terral"
  },
  "tempo": {
-  "temp": 32,
-  "indice": 35,
-  "hora": "2026-12-31T09:00-03:00",
+  "temp": 34,
+  "indice": 38,
+  "hora": "2026-12-31T10:00-03:00",
   "fonte": "INMET, estação Niterói",
   "resumo": "Poucas nuvens"
  },
@@ -1577,25 +1577,25 @@
  },
  "fontes": {
   "boias:ilha-do-pai": {
-   "ok": "2026-12-31T09:48-03:00",
+   "ok": "2026-12-31T10:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "boias:rj-4": {
-   "ok": "2026-12-31T09:48-03:00",
+   "ok": "2026-12-31T10:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "noaa": {
-   "ok": "2026-12-31T09:24-03:00",
+   "ok": "2026-12-31T10:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "gfs": {
-   "ok": "2026-12-31T09:24-03:00",
+   "ok": "2026-12-31T10:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1619,7 +1619,7 @@
    "erro": null
   },
   "estacao": {
-   "ok": "2026-12-31T09:48-03:00",
+   "ok": "2026-12-31T10:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1631,7 +1631,7 @@
    "erro": null
   },
   "metar": {
-   "ok": "2026-12-31T09:48-03:00",
+   "ok": "2026-12-31T10:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1643,25 +1643,25 @@
    "erro": null
   },
   "agua": {
-   "ok": "2026-12-31T09:24-03:00",
+   "ok": "2026-12-31T10:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "idap": {
-   "ok": "2026-12-31T09:48-03:00",
+   "ok": "2026-12-31T10:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "inmet": {
-   "ok": "2026-12-31T09:48-03:00",
+   "ok": "2026-12-31T10:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "marinha": {
-   "ok": "2026-12-31T09:24-03:00",
+   "ok": "2026-12-31T10:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1679,22 +1679,22 @@
  },
  "boias": [
   {
-   "altura": 0.81,
+   "altura": 0.82,
    "periodo": 9.85,
-   "direcao": 119.48,
+   "direcao": 121.03,
    "swell": {
     "altura": 0.3,
-    "periodo": 10.67,
-    "direcao": 129.46,
+    "periodo": 10.24,
+    "direcao": 129.86,
     "rumo": "SE"
    },
    "vaga": {
-    "altura": 0.75,
+    "altura": 0.76,
     "periodo": 9.85,
-    "direcao": 116.64,
+    "direcao": 125.74,
     "rumo": "SE"
    },
-   "hora": "2026-12-31T09:30-03:00",
+   "hora": "2026-12-31T09:50-03:00",
    "tipo": "medido",
    "fonte": "ilha-do-pai",
    "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -1892,6 +1892,10 @@
     ],
     [
      "2026-12-31T09:00-03:00",
+     0.82
+    ],
+    [
+     "2026-12-31T10:00-03:00",
      0.82
     ]
    ],
