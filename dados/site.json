@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizado": "2026-12-31T14:48-03:00",
+ "atualizado": "2026-12-31T15:24-03:00",
  "veredito_publicado": false,
  "condicao": "calor",
  "textos": {
@@ -16,27 +16,27 @@
   },
   "surfista": {
    "titulo": "MAR PEQUENO",
-   "frase": "Vaga de vento de sudeste, 0,7 m e 10 s. Vento sudeste de 22 km/h, do mar: mexe a onda. Calor extremo: evite das 10h às 16h."
+   "frase": "Vaga de vento de sudeste, 0,7 m e 9 s. Vento sudeste de 22 km/h, do mar: mexe a onda. Calor extremo: evite das 10h às 16h."
   }
  },
  "nota": null,
  "mar": {
   "altura": 0.73,
-  "periodo": 9.85,
-  "direcao": 124.25,
+  "periodo": 9.48,
+  "direcao": 122.23,
   "swell": {
-   "altura": 0.34,
-   "periodo": 10.24,
-   "direcao": 129.43,
+   "altura": 0.32,
+   "periodo": 11.64,
+   "direcao": 118.19,
    "rumo": "SE"
   },
   "vaga": {
    "altura": 0.65,
-   "periodo": 9.85,
-   "direcao": 133.56,
+   "periodo": 9.48,
+   "direcao": 127.2,
    "rumo": "SE"
   },
-  "hora": "2026-12-31T14:30-03:00",
+  "hora": "2026-12-31T15:00-03:00",
   "tipo": "medido",
   "fonte": "ilha-do-pai",
   "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -45,7 +45,7 @@
   "rumo": "SE",
   "tamanho": "pequeno",
   "energia": 335,
-  "potencia": 2.6
+  "potencia": 2.5
  },
  "vento": {
   "kmh": 22,
@@ -56,9 +56,9 @@
   "lado": "maral"
  },
  "tempo": {
-  "temp": 39,
-  "indice": 39,
-  "hora": "2026-12-31T14:00-03:00",
+  "temp": 40,
+  "indice": 40,
+  "hora": "2026-12-31T15:00-03:00",
   "fonte": "INMET, estação Niterói",
   "resumo": "Muitas nuvens"
  },
@@ -1492,31 +1492,31 @@
  },
  "fontes": {
   "boias:ilha-do-pai": {
-   "ok": "2026-12-31T14:48-03:00",
+   "ok": "2026-12-31T15:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "boias:rj-4": {
-   "ok": "2026-12-31T14:48-03:00",
+   "ok": "2026-12-31T15:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "noaa": {
-   "ok": "2026-12-31T14:24-03:00",
+   "ok": "2026-12-31T15:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "gfs": {
-   "ok": "2026-12-31T14:24-03:00",
+   "ok": "2026-12-31T15:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "ecmwf": {
-   "ok": "2026-12-31T13:24-03:00",
+   "ok": "2026-12-31T15:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1534,7 +1534,7 @@
    "erro": null
   },
   "estacao": {
-   "ok": "2026-12-31T14:48-03:00",
+   "ok": "2026-12-31T15:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1546,7 +1546,7 @@
    "erro": null
   },
   "metar": {
-   "ok": "2026-12-31T14:48-03:00",
+   "ok": "2026-12-31T15:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1558,25 +1558,25 @@
    "erro": null
   },
   "agua": {
-   "ok": "2026-12-31T14:24-03:00",
+   "ok": "2026-12-31T15:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "idap": {
-   "ok": "2026-12-31T14:48-03:00",
+   "ok": "2026-12-31T15:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "inmet": {
-   "ok": "2026-12-31T14:48-03:00",
+   "ok": "2026-12-31T15:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "marinha": {
-   "ok": "2026-12-31T14:24-03:00",
+   "ok": "2026-12-31T15:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1595,21 +1595,21 @@
  "boias": [
   {
    "altura": 0.73,
-   "periodo": 9.85,
-   "direcao": 124.25,
+   "periodo": 9.48,
+   "direcao": 122.23,
    "swell": {
-    "altura": 0.34,
-    "periodo": 10.24,
-    "direcao": 129.43,
+    "altura": 0.32,
+    "periodo": 11.64,
+    "direcao": 118.19,
     "rumo": "SE"
    },
    "vaga": {
     "altura": 0.65,
-    "periodo": 9.85,
-    "direcao": 133.56,
+    "periodo": 9.48,
+    "direcao": 127.2,
     "rumo": "SE"
    },
-   "hora": "2026-12-31T14:30-03:00",
+   "hora": "2026-12-31T15:00-03:00",
    "tipo": "medido",
    "fonte": "ilha-do-pai",
    "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -1808,6 +1808,10 @@
     [
      "2026-12-31T14:00-03:00",
      0.74
+    ],
+    [
+     "2026-12-31T15:00-03:00",
+     0.73
     ]
    ],
    "curto": "Ilha do Pai",
