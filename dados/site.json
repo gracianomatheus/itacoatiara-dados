@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizado": "2026-12-31T06:48-03:00",
+ "atualizado": "2026-12-31T07:24-03:00",
  "veredito_publicado": false,
  "condicao": "calor",
  "textos": {
@@ -1553,30 +1553,30 @@
  "fontes": {
   "boias:ilha-do-pai": {
    "ok": "2026-12-31T06:48-03:00",
-   "falhas": 0,
-   "fora_desde": null,
-   "erro": null
+   "falhas": 1,
+   "fora_desde": "2026-12-31T07:24-03:00",
+   "erro": "URLError: <urlopen error [Errno 101] Network is unreachable>"
   },
   "boias:rj-4": {
    "ok": "2026-12-31T06:48-03:00",
-   "falhas": 0,
-   "fora_desde": null,
-   "erro": null
+   "falhas": 1,
+   "fora_desde": "2026-12-31T07:24-03:00",
+   "erro": "URLError: <urlopen error [Errno 101] Network is unreachable>"
   },
   "noaa": {
-   "ok": "2026-12-31T06:24-03:00",
+   "ok": "2026-12-31T07:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "gfs": {
-   "ok": "2026-12-31T06:24-03:00",
+   "ok": "2026-12-31T07:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "ecmwf": {
-   "ok": "2026-12-31T05:24-03:00",
+   "ok": "2026-12-31T07:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1595,18 +1595,18 @@
   },
   "estacao": {
    "ok": "2026-12-31T06:48-03:00",
-   "falhas": 0,
-   "fora_desde": null,
-   "erro": null
+   "falhas": 1,
+   "fora_desde": "2026-12-31T07:24-03:00",
+   "erro": "URLError: <urlopen error timed out>"
   },
   "previsao_inmet": {
    "ok": "2026-12-31T06:24-03:00",
-   "falhas": 0,
-   "fora_desde": null,
-   "erro": null
+   "falhas": 1,
+   "fora_desde": "2026-12-31T07:24-03:00",
+   "erro": "URLError: <urlopen error timed out>"
   },
   "metar": {
-   "ok": "2026-12-31T06:48-03:00",
+   "ok": "2026-12-31T07:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1618,25 +1618,25 @@
    "erro": null
   },
   "agua": {
-   "ok": "2026-12-31T06:24-03:00",
+   "ok": "2026-12-31T07:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "idap": {
-   "ok": "2026-12-31T06:48-03:00",
+   "ok": "2026-12-31T07:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "inmet": {
    "ok": "2026-12-31T06:48-03:00",
-   "falhas": 0,
-   "fora_desde": null,
-   "erro": null
+   "falhas": 1,
+   "fora_desde": "2026-12-31T07:24-03:00",
+   "erro": "URLError: <urlopen error timed out>"
   },
   "marinha": {
-   "ok": "2026-12-31T06:24-03:00",
+   "ok": "2026-12-31T07:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null

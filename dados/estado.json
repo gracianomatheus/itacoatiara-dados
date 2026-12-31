@@ -1,32 +1,34 @@
 {
  "fontes": {
   "boias:ilha-do-pai": {
-   "tentou": "2026-12-31T06:48-03:00",
+   "tentou": "2026-12-31T07:24-03:00",
    "ok": "2026-12-31T06:48-03:00",
-   "falhas": 0,
-   "erro": null
+   "falhas": 1,
+   "erro": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+   "fora_desde": "2026-12-31T07:24-03:00"
   },
   "boias:rj-4": {
-   "tentou": "2026-12-31T06:48-03:00",
+   "tentou": "2026-12-31T07:24-03:00",
    "ok": "2026-12-31T06:48-03:00",
-   "falhas": 0,
-   "erro": null
+   "falhas": 1,
+   "erro": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+   "fora_desde": "2026-12-31T07:24-03:00"
   },
   "noaa": {
-   "tentou": "2026-12-31T06:24-03:00",
-   "ok": "2026-12-31T06:24-03:00",
+   "tentou": "2026-12-31T07:24-03:00",
+   "ok": "2026-12-31T07:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "gfs": {
-   "tentou": "2026-12-31T06:24-03:00",
-   "ok": "2026-12-31T06:24-03:00",
+   "tentou": "2026-12-31T07:24-03:00",
+   "ok": "2026-12-31T07:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "ecmwf": {
-   "tentou": "2026-12-31T05:24-03:00",
-   "ok": "2026-12-31T05:24-03:00",
+   "tentou": "2026-12-31T07:24-03:00",
+   "ok": "2026-12-31T07:24-03:00",
    "falhas": 0,
    "erro": null
   },
@@ -43,20 +45,22 @@
    "erro": null
   },
   "estacao": {
-   "tentou": "2026-12-31T06:48-03:00",
+   "tentou": "2026-12-31T07:24-03:00",
    "ok": "2026-12-31T06:48-03:00",
-   "falhas": 0,
-   "erro": null
+   "falhas": 1,
+   "erro": "URLError: <urlopen error timed out>",
+   "fora_desde": "2026-12-31T07:24-03:00"
   },
   "previsao_inmet": {
-   "tentou": "2026-12-31T06:24-03:00",
+   "tentou": "2026-12-31T07:24-03:00",
    "ok": "2026-12-31T06:24-03:00",
-   "falhas": 0,
-   "erro": null
+   "falhas": 1,
+   "erro": "URLError: <urlopen error timed out>",
+   "fora_desde": "2026-12-31T07:24-03:00"
   },
   "metar": {
-   "tentou": "2026-12-31T06:48-03:00",
-   "ok": "2026-12-31T06:48-03:00",
+   "tentou": "2026-12-31T07:24-03:00",
+   "ok": "2026-12-31T07:24-03:00",
    "falhas": 0,
    "erro": null
   },
@@ -67,26 +71,27 @@
    "erro": null
   },
   "agua": {
-   "tentou": "2026-12-31T06:24-03:00",
+   "tentou": "2026-12-31T07:24-03:00",
    "erro": null,
    "falhas": 0,
-   "ok": "2026-12-31T06:24-03:00"
+   "ok": "2026-12-31T07:24-03:00"
   },
   "idap": {
-   "tentou": "2026-12-31T06:48-03:00",
-   "ok": "2026-12-31T06:48-03:00",
+   "tentou": "2026-12-31T07:24-03:00",
+   "ok": "2026-12-31T07:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "inmet": {
-   "tentou": "2026-12-31T06:48-03:00",
+   "tentou": "2026-12-31T07:24-03:00",
    "ok": "2026-12-31T06:48-03:00",
-   "falhas": 0,
-   "erro": null
+   "falhas": 1,
+   "erro": "URLError: <urlopen error timed out>",
+   "fora_desde": "2026-12-31T07:24-03:00"
   },
   "marinha": {
-   "tentou": "2026-12-31T06:24-03:00",
-   "ok": "2026-12-31T06:24-03:00",
+   "tentou": "2026-12-31T07:24-03:00",
+   "ok": "2026-12-31T07:24-03:00",
    "falhas": 0,
    "erro": null
   }
@@ -7463,12 +7468,12 @@
    "minima": 26.0
   },
   "metar": {
-   "hora": "2026-12-31T06:00-03:00",
+   "hora": "2026-12-31T07:00-03:00",
    "fonte": "METAR, aeroporto Santos Dumont",
-   "temp": 28,
+   "temp": 29,
    "vento": {
-    "kmh": 4,
-    "direcao": null
+    "kmh": 13,
+    "direcao": 330.0
    }
   },
   "open-meteo-tempo": {
