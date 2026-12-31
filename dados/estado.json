@@ -1,14 +1,14 @@
 {
  "fontes": {
   "boias:ilha-do-pai": {
-   "tentou": "2026-12-31T08:24-03:00",
-   "ok": "2026-12-31T08:24-03:00",
+   "tentou": "2026-12-31T08:48-03:00",
+   "ok": "2026-12-31T08:48-03:00",
    "falhas": 0,
    "erro": null
   },
   "boias:rj-4": {
-   "tentou": "2026-12-31T08:24-03:00",
-   "ok": "2026-12-31T08:24-03:00",
+   "tentou": "2026-12-31T08:48-03:00",
+   "ok": "2026-12-31T08:48-03:00",
    "falhas": 0,
    "erro": null
   },
@@ -43,20 +43,20 @@
    "erro": null
   },
   "estacao": {
-   "tentou": "2026-12-31T08:24-03:00",
-   "ok": "2026-12-31T08:24-03:00",
+   "tentou": "2026-12-31T08:48-03:00",
+   "ok": "2026-12-31T08:48-03:00",
    "falhas": 0,
    "erro": null
   },
   "previsao_inmet": {
-   "tentou": "2026-12-31T07:48-03:00",
-   "ok": "2026-12-31T07:48-03:00",
+   "tentou": "2026-12-31T08:48-03:00",
+   "ok": "2026-12-31T08:48-03:00",
    "falhas": 0,
    "erro": null
   },
   "metar": {
-   "tentou": "2026-12-31T08:24-03:00",
-   "ok": "2026-12-31T08:24-03:00",
+   "tentou": "2026-12-31T08:48-03:00",
+   "ok": "2026-12-31T08:48-03:00",
    "falhas": 0,
    "erro": null
   },
@@ -73,14 +73,14 @@
    "ok": "2026-12-31T08:24-03:00"
   },
   "idap": {
-   "tentou": "2026-12-31T08:24-03:00",
-   "ok": "2026-12-31T08:24-03:00",
+   "tentou": "2026-12-31T08:48-03:00",
+   "ok": "2026-12-31T08:48-03:00",
    "falhas": 0,
    "erro": null
   },
   "inmet": {
-   "tentou": "2026-12-31T08:24-03:00",
-   "ok": "2026-12-31T08:24-03:00",
+   "tentou": "2026-12-31T08:48-03:00",
+   "ok": "2026-12-31T08:48-03:00",
    "falhas": 0,
    "erro": null
   },
@@ -93,20 +93,20 @@
  },
  "cache": {
   "boias:ilha-do-pai": {
-   "altura": 0.8,
+   "altura": 0.79,
    "periodo": 9.85,
-   "direcao": 118.14,
+   "direcao": 117.56,
    "swell": {
-    "altura": 0.36,
-    "periodo": 10.24,
-    "direcao": 122.99
+    "altura": 0.33,
+    "periodo": 10.67,
+    "direcao": 134.6
    },
    "vaga": {
     "altura": 0.72,
     "periodo": 9.85,
-    "direcao": 130.65
+    "direcao": 135.25
    },
-   "hora": "2026-12-31T08:00-03:00",
+   "hora": "2026-12-31T08:30-03:00",
    "tipo": "medido",
    "fonte": "ilha-do-pai",
    "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -7406,7 +7406,22 @@
    },
    "chuva24": 0.0
   },
-  "idap": [],
+  "idap": [
+   {
+    "id": "idap-206674/2026",
+    "fonte": "Defesa Civil de Niterói",
+    "tipo": "umidade",
+    "nivel": null,
+    "gravidade": 1,
+    "inicio": "2026-12-31T08:45-03:00",
+    "fim": "2026-12-31T18:00-03:00",
+    "emitido": "2026-12-31T08:45-03:00",
+    "titulo": "Alerta de baixa umidade relativa do ar para esta quinta-feira (31/12). Consuma bastante agua e evite exposicao ao sol. Emergencia, 199.",
+    "texto": "Centro de Monitoramento e Operações da Defesa Civil de Niterói informa: Nesta quinta-feira (31/12), houve registro de baixa umidade relativa do ar (47,8%). A previsão é que essa condição permaneça, com valores próximos a 30%, no final da manhã e período da tarde.",
+    "orientacao": "A Defesa Civil alerta para os seguintes cuidados a serem tomados: evitar exercícios físicos ao ar livre até as 17 horas; umidificar o ambiente através de vaporizadores, toalhas molhadas, recipientes com água, etc; sempre que possível permanecer em locais protegidos do sol, em áreas vegetadas, etc; consumir bastante água.",
+    "url": null
+   }
+  ],
   "inmet": [
    {
     "id": "inmet-56934",
@@ -7443,38 +7458,38 @@
    "origem": "boletim do INEA"
   },
   "boias:rj-4": {
-   "altura": 0.68,
-   "periodo": 10.5,
-   "direcao": 113.185,
+   "altura": 0.69,
+   "periodo": 11.8,
+   "direcao": 141.485,
    "swell": null,
    "vaga": null,
-   "hora": "2026-12-31T07:21-03:00",
+   "hora": "2026-12-31T08:21-03:00",
    "tipo": "medido",
    "fonte": "rj-4",
    "fonte_txt": "boia RJ-4, perto de Copacabana (SiMCosta)",
-   "temp_agua": 22.58,
+   "temp_agua": null,
    "vento": {
-    "kmh": 14,
-    "direcao": 19.985
+    "kmh": 18,
+    "direcao": 21.985
    }
   }
  },
  "paineis": {
   "ilha-do-pai": {
-   "altura": 0.8,
+   "altura": 0.79,
    "periodo": 9.85,
-   "direcao": 118.14,
+   "direcao": 117.56,
    "swell": {
-    "altura": 0.36,
-    "periodo": 10.24,
-    "direcao": 122.99
+    "altura": 0.33,
+    "periodo": 10.67,
+    "direcao": 134.6
    },
    "vaga": {
     "altura": 0.72,
     "periodo": 9.85,
-    "direcao": 130.65
+    "direcao": 135.25
    },
-   "hora": "2026-12-31T08:00-03:00",
+   "hora": "2026-12-31T08:30-03:00",
    "tipo": "medido",
    "fonte": "ilha-do-pai",
    "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -7482,10 +7497,6 @@
    "vento": null,
    "chave": "ilha-do-pai",
    "serie": [
-    [
-     "2026-12-29T08:00-03:00",
-     1.06
-    ],
     [
      "2026-12-29T09:00-03:00",
      1.1
@@ -7684,26 +7695,22 @@
    "lugar": "Mar aberto em frente a Niterói, a uns 6 km da praia"
   },
   "rj-4": {
-   "altura": 0.68,
-   "periodo": 10.5,
-   "direcao": 113.185,
+   "altura": 0.69,
+   "periodo": 11.8,
+   "direcao": 141.485,
    "swell": null,
    "vaga": null,
-   "hora": "2026-12-31T07:21-03:00",
+   "hora": "2026-12-31T08:21-03:00",
    "tipo": "medido",
    "fonte": "rj-4",
    "fonte_txt": "boia RJ-4, perto de Copacabana (SiMCosta)",
-   "temp_agua": 22.58,
+   "temp_agua": null,
    "vento": {
-    "kmh": 14,
-    "direcao": 19.985
+    "kmh": 18,
+    "direcao": 21.985
    },
    "chave": "rj-4",
    "serie": [
-    [
-     "2026-12-29T08:00-03:00",
-     0.86
-    ],
     [
      "2026-12-29T09:00-03:00",
      0.81
@@ -7879,6 +7886,10 @@
     [
      "2026-12-31T07:00-03:00",
      0.65
+    ],
+    [
+     "2026-12-31T08:00-03:00",
+     0.64
     ]
    ],
    "curto": "Copacabana",
@@ -8301,6 +8312,21 @@
    "orientacao": "Contate a Defesa Civil (telefone: 199).",
    "url": "https://avisos.inmet.gov.br/56934",
    "rotulo": "Alerta máximo"
+  },
+  {
+   "id": "idap-206674/2026",
+   "fonte": "Defesa Civil de Niterói",
+   "tipo": "umidade",
+   "nivel": null,
+   "gravidade": 1,
+   "inicio": "2026-12-31T08:45-03:00",
+   "fim": "2026-12-31T18:00-03:00",
+   "emitido": "2026-12-31T08:45-03:00",
+   "titulo": "Alerta de baixa umidade relativa do ar para esta quinta-feira (31/12). Consuma bastante agua e evite exposicao ao sol. Emergencia, 199.",
+   "texto": "Centro de Monitoramento e Operações da Defesa Civil de Niterói informa: Nesta quinta-feira (31/12), houve registro de baixa umidade relativa do ar (47,8%). A previsão é que essa condição permaneça, com valores próximos a 30%, no final da manhã e período da tarde.",
+   "orientacao": "A Defesa Civil alerta para os seguintes cuidados a serem tomados: evitar exercícios físicos ao ar livre até as 17 horas; umidificar o ambiente através de vaporizadores, toalhas molhadas, recipientes com água, etc; sempre que possível permanecer em locais protegidos do sol, em áreas vegetadas, etc; consumir bastante água.",
+   "url": null,
+   "rotulo": "Atenção"
   }
  ],
  "estado_do_tempo": "evento"
