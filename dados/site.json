@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizado": "2026-12-31T08:48-03:00",
+ "atualizado": "2026-12-31T09:24-03:00",
  "veredito_publicado": false,
  "condicao": "calor",
  "textos": {
@@ -16,27 +16,27 @@
   },
   "surfista": {
    "titulo": "MAR PEQUENO",
-   "frase": "Vaga de vento de sudeste, 0,7 m e 10 s. Vento norte de 18 km/h, terral: alisa a onda. Calor extremo: evite das 10h às 16h."
+   "frase": "Vaga de vento de sudeste, 0,8 m e 10 s. Vento norte de 18 km/h, terral: alisa a onda. Calor extremo: evite das 10h às 16h."
   }
  },
  "nota": null,
  "mar": {
-  "altura": 0.79,
+  "altura": 0.82,
   "periodo": 9.85,
-  "direcao": 117.56,
+  "direcao": 114.83,
   "swell": {
-   "altura": 0.33,
+   "altura": 0.32,
    "periodo": 10.67,
-   "direcao": 134.6,
+   "direcao": 125.36,
    "rumo": "SE"
   },
   "vaga": {
-   "altura": 0.72,
+   "altura": 0.76,
    "periodo": 9.85,
-   "direcao": 135.25,
+   "direcao": 128.68,
    "rumo": "SE"
   },
-  "hora": "2026-12-31T08:30-03:00",
+  "hora": "2026-12-31T09:00-03:00",
   "tipo": "medido",
   "fonte": "ilha-do-pai",
   "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -44,8 +44,8 @@
   "reserva": false,
   "rumo": "SE",
   "tamanho": "pequeno",
-  "energia": 392,
-  "potencia": 3.0
+  "energia": 423,
+  "potencia": 3.2
  },
  "vento": {
   "kmh": 18,
@@ -58,7 +58,7 @@
  "tempo": {
   "temp": 32,
   "indice": 35,
-  "hora": "2026-12-31T08:00-03:00",
+  "hora": "2026-12-31T09:00-03:00",
   "fonte": "INMET, estação Niterói",
   "resumo": "Poucas nuvens"
  },
@@ -1528,6 +1528,21 @@
     "rotulo": "Alerta máximo"
    },
    {
+    "id": "idap-206676/2026",
+    "fonte": "Defesa Civil de Niterói",
+    "tipo": "calor",
+    "nivel": 3,
+    "gravidade": 2,
+    "inicio": "2026-12-31T09:12-03:00",
+    "fim": "2026-12-31T21:00-03:00",
+    "emitido": "2026-12-31T09:12-03:00",
+    "titulo": "Permanencia do Nivel 3 de calor nesta quinta-feira (31/12). Consuma bastante agua e evite exposicao ao sol. Em caso de emergencia, 199.",
+    "texto": "Centro de Monitoramento e Operações da Defesa Civil de Niterói informa: Devido aos registros de temperatura do ar elevados e umidade relativa nos últimos dias, permenece o Nível 3 de Calor na cidade de Niterói.",
+    "orientacao": "A Defesa Civil alerta para os seguintes cuidados a serem tomados: crianças, idosos e animais de estimação precisam de cuidado redobrado; mantenha-se em locais frescos; beba bastante água e evite ficar exposto ao sol nos horários mais quentes do dia; opte por refeições leves e alimentos ricos em água, como frutas, verduras e legumes; use roupas leves e claras, aplique protetor solar, utilize chapéu ou sombrinha e procure permanecer na sombra sempre que possível.",
+    "url": null,
+    "rotulo": "Alerta"
+   },
+   {
     "id": "idap-206674/2026",
     "fonte": "Defesa Civil de Niterói",
     "tipo": "umidade",
@@ -1541,37 +1556,52 @@
     "orientacao": "A Defesa Civil alerta para os seguintes cuidados a serem tomados: evitar exercícios físicos ao ar livre até as 17 horas; umidificar o ambiente através de vaporizadores, toalhas molhadas, recipientes com água, etc; sempre que possível permanecer em locais protegidos do sol, em áreas vegetadas, etc; consumir bastante água.",
     "url": null,
     "rotulo": "Atenção"
+   },
+   {
+    "id": "inmet-56942",
+    "fonte": "INMET",
+    "tipo": "chuva",
+    "nivel": null,
+    "gravidade": 1,
+    "inicio": "2027-01-01T00:00-03:00",
+    "fim": "2027-01-01T23:59-03:00",
+    "emitido": null,
+    "titulo": "Tempestade: perigo potencial",
+    "texto": "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos.",
+    "orientacao": "Em caso de rajadas de vento: (não se abrigue debaixo de árvores, pois há leve risco de queda e descargas elétricas e não estacione veículos próximos a torres de transmissão e placas de propaganda). Evite usar aparelhos eletrônicos ligados à tomada. Obtenha mais informações junto à Defesa Civil (telefone 199) e ao Corpo de Bombeiros (telefone 193).",
+    "url": "https://avisos.inmet.gov.br/56942",
+    "rotulo": "Atenção"
    }
   ],
   "sem_verificar": []
  },
  "fontes": {
   "boias:ilha-do-pai": {
-   "ok": "2026-12-31T08:48-03:00",
+   "ok": "2026-12-31T09:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "boias:rj-4": {
-   "ok": "2026-12-31T08:48-03:00",
+   "ok": "2026-12-31T09:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "noaa": {
-   "ok": "2026-12-31T08:24-03:00",
+   "ok": "2026-12-31T09:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "gfs": {
-   "ok": "2026-12-31T08:24-03:00",
+   "ok": "2026-12-31T09:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "ecmwf": {
-   "ok": "2026-12-31T07:24-03:00",
+   "ok": "2026-12-31T09:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1589,7 +1619,7 @@
    "erro": null
   },
   "estacao": {
-   "ok": "2026-12-31T08:48-03:00",
+   "ok": "2026-12-31T09:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1601,7 +1631,7 @@
    "erro": null
   },
   "metar": {
-   "ok": "2026-12-31T08:48-03:00",
+   "ok": "2026-12-31T09:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1613,25 +1643,25 @@
    "erro": null
   },
   "agua": {
-   "ok": "2026-12-31T08:24-03:00",
+   "ok": "2026-12-31T09:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "idap": {
-   "ok": "2026-12-31T08:48-03:00",
+   "ok": "2026-12-31T09:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "inmet": {
-   "ok": "2026-12-31T08:48-03:00",
+   "ok": "2026-12-31T09:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "marinha": {
-   "ok": "2026-12-31T08:24-03:00",
+   "ok": "2026-12-31T09:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1649,22 +1679,22 @@
  },
  "boias": [
   {
-   "altura": 0.79,
+   "altura": 0.82,
    "periodo": 9.85,
-   "direcao": 117.56,
+   "direcao": 114.83,
    "swell": {
-    "altura": 0.33,
+    "altura": 0.32,
     "periodo": 10.67,
-    "direcao": 134.6,
+    "direcao": 125.36,
     "rumo": "SE"
    },
    "vaga": {
-    "altura": 0.72,
+    "altura": 0.76,
     "periodo": 9.85,
-    "direcao": 135.25,
+    "direcao": 128.68,
     "rumo": "SE"
    },
-   "hora": "2026-12-31T08:30-03:00",
+   "hora": "2026-12-31T09:00-03:00",
    "tipo": "medido",
    "fonte": "ilha-do-pai",
    "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -1863,6 +1893,10 @@
     [
      "2026-12-31T08:00-03:00",
      0.8
+    ],
+    [
+     "2026-12-31T09:00-03:00",
+     0.82
     ]
    ],
    "curto": "Ilha do Pai",
