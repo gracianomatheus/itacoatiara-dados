@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizado": "2026-12-31T11:48-03:00",
+ "atualizado": "2026-12-31T11:57-03:00",
  "veredito_publicado": false,
  "condicao": "calor",
  "textos": {
@@ -1577,13 +1577,13 @@
  },
  "fontes": {
   "boias:ilha-do-pai": {
-   "ok": "2026-12-31T11:48-03:00",
+   "ok": "2026-12-31T11:57-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "boias:rj-4": {
-   "ok": "2026-12-31T11:48-03:00",
+   "ok": "2026-12-31T11:57-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1661,7 +1661,7 @@
    "erro": null
   },
   "marinha": {
-   "ok": "2026-12-31T11:24-03:00",
+   "ok": "2026-12-31T11:57-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
