@@ -1,28 +1,26 @@
 {
  "fontes": {
   "boias:ilha-do-pai": {
-   "tentou": "2026-12-31T18:19-03:00",
-   "ok": "2026-12-31T17:48-03:00",
-   "falhas": 1,
-   "erro": "URLError: <urlopen error [Errno 101] Network is unreachable>",
-   "fora_desde": "2026-12-31T18:19-03:00"
+   "tentou": "2026-12-31T18:26-03:00",
+   "ok": "2026-12-31T18:26-03:00",
+   "falhas": 0,
+   "erro": null
   },
   "boias:rj-4": {
-   "tentou": "2026-12-31T18:19-03:00",
-   "ok": "2026-12-31T17:48-03:00",
-   "falhas": 1,
-   "erro": "URLError: <urlopen error [Errno 101] Network is unreachable>",
-   "fora_desde": "2026-12-31T18:19-03:00"
+   "tentou": "2026-12-31T18:26-03:00",
+   "ok": "2026-12-31T18:26-03:00",
+   "falhas": 0,
+   "erro": null
   },
   "noaa": {
-   "tentou": "2026-12-31T17:24-03:00",
-   "ok": "2026-12-31T17:24-03:00",
+   "tentou": "2026-12-31T18:26-03:00",
+   "ok": "2026-12-31T18:26-03:00",
    "falhas": 0,
    "erro": null
   },
   "gfs": {
-   "tentou": "2026-12-31T17:24-03:00",
-   "ok": "2026-12-31T17:24-03:00",
+   "tentou": "2026-12-31T18:26-03:00",
+   "ok": "2026-12-31T18:26-03:00",
    "falhas": 0,
    "erro": null
   },
@@ -45,11 +43,10 @@
    "erro": null
   },
   "estacao": {
-   "tentou": "2026-12-31T18:19-03:00",
-   "ok": "2026-12-31T17:48-03:00",
-   "falhas": 1,
-   "erro": "URLError: <urlopen error timed out>",
-   "fora_desde": "2026-12-31T18:19-03:00"
+   "tentou": "2026-12-31T18:26-03:00",
+   "ok": "2026-12-31T18:26-03:00",
+   "falhas": 0,
+   "erro": null
   },
   "previsao_inmet": {
    "tentou": "2026-12-31T17:48-03:00",
@@ -70,10 +67,10 @@
    "erro": null
   },
   "agua": {
-   "tentou": "2026-12-31T17:24-03:00",
+   "tentou": "2026-12-31T18:26-03:00",
    "erro": null,
    "falhas": 0,
-   "ok": "2026-12-31T17:24-03:00"
+   "ok": "2026-12-31T18:26-03:00"
   },
   "idap": {
    "tentou": "2026-12-31T18:19-03:00",
@@ -82,11 +79,10 @@
    "erro": null
   },
   "inmet": {
-   "tentou": "2026-12-31T18:19-03:00",
-   "ok": "2026-12-31T17:48-03:00",
-   "falhas": 1,
-   "erro": "URLError: <urlopen error timed out>",
-   "fora_desde": "2026-12-31T18:19-03:00"
+   "tentou": "2026-12-31T18:26-03:00",
+   "ok": "2026-12-31T18:26-03:00",
+   "falhas": 0,
+   "erro": null
   },
   "marinha": {
    "tentou": "2026-12-31T18:19-03:00",
@@ -97,20 +93,20 @@
  },
  "cache": {
   "boias:ilha-do-pai": {
-   "altura": 0.71,
-   "periodo": 9.48,
-   "direcao": 123.65,
+   "altura": 0.78,
+   "periodo": 8.53,
+   "direcao": 125.61,
    "swell": {
-    "altura": 0.38,
-    "periodo": 11.64,
-    "direcao": 107.99
+    "altura": 0.42,
+    "periodo": 11.13,
+    "direcao": 120.2
    },
    "vaga": {
-    "altura": 0.61,
-    "periodo": 9.48,
-    "direcao": 143.69
+    "altura": 0.65,
+    "periodo": 8.53,
+    "direcao": 141.19
    },
-   "hora": "2026-12-31T17:30-03:00",
+   "hora": "2026-12-31T18:00-03:00",
    "tipo": "medido",
    "fonte": "ilha-do-pai",
    "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -7374,15 +7370,15 @@
    }
   },
   "estacao": {
-   "temp": 38,
-   "umidade": 30.0,
-   "indice": 40,
+   "temp": 36,
+   "umidade": 35.0,
+   "indice": 38,
    "chuva": 0.0,
-   "hora": "2026-12-31T17:00-03:00",
+   "hora": "2026-12-31T18:00-03:00",
    "fonte": "INMET, estação Niterói",
    "vento": {
-    "kmh": 7,
-    "direcao": 307.0
+    "kmh": 5,
+    "direcao": 337.0
    }
   },
   "previsao_inmet": {
@@ -7522,20 +7518,20 @@
  },
  "paineis": {
   "ilha-do-pai": {
-   "altura": 0.71,
-   "periodo": 9.48,
-   "direcao": 123.65,
+   "altura": 0.78,
+   "periodo": 8.53,
+   "direcao": 125.61,
    "swell": {
-    "altura": 0.38,
-    "periodo": 11.64,
-    "direcao": 107.99
+    "altura": 0.42,
+    "periodo": 11.13,
+    "direcao": 120.2
    },
    "vaga": {
-    "altura": 0.61,
-    "periodo": 9.48,
-    "direcao": 143.69
+    "altura": 0.65,
+    "periodo": 8.53,
+    "direcao": 141.19
    },
-   "hora": "2026-12-31T17:30-03:00",
+   "hora": "2026-12-31T18:00-03:00",
    "tipo": "medido",
    "fonte": "ilha-do-pai",
    "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -7734,6 +7730,10 @@
     [
      "2026-12-31T17:00-03:00",
      0.76
+    ],
+    [
+     "2026-12-31T18:00-03:00",
+     0.78
     ]
    ],
    "curto": "Ilha do Pai",
@@ -8072,6 +8072,10 @@
    "1798740000": [
     0.73,
     0
+   ],
+   "1798750800": [
+    0.78,
+    0
    ]
   },
   "previsto": {
@@ -8390,7 +8394,8 @@
   "2026-12-31T14:00-03:00": 0.0,
   "2026-12-31T15:00-03:00": 0.0,
   "2026-12-31T16:00-03:00": 0.0,
-  "2026-12-31T17:00-03:00": 0.0
+  "2026-12-31T17:00-03:00": 0.0,
+  "2026-12-31T18:00-03:00": 0.0
  },
  "avisos": [
   {
