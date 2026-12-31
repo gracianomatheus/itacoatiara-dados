@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizado": "2026-12-31T07:48-03:00",
+ "atualizado": "2026-12-31T08:24-03:00",
  "veredito_publicado": false,
  "condicao": "calor",
  "textos": {
@@ -21,22 +21,22 @@
  },
  "nota": null,
  "mar": {
-  "altura": 0.77,
+  "altura": 0.8,
   "periodo": 9.85,
-  "direcao": 113.72,
+  "direcao": 118.14,
   "swell": {
-   "altura": 0.31,
+   "altura": 0.36,
    "periodo": 10.24,
-   "direcao": 138.99,
+   "direcao": 122.99,
    "rumo": "SE"
   },
   "vaga": {
-   "altura": 0.7,
+   "altura": 0.72,
    "periodo": 9.85,
-   "direcao": 140.05,
+   "direcao": 130.65,
    "rumo": "SE"
   },
-  "hora": "2026-12-31T07:30-03:00",
+  "hora": "2026-12-31T08:00-03:00",
   "tipo": "medido",
   "fonte": "ilha-do-pai",
   "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -44,8 +44,8 @@
   "reserva": false,
   "rumo": "SE",
   "tamanho": "pequeno",
-  "energia": 373,
-  "potencia": 2.9
+  "energia": 402,
+  "potencia": 3.1
  },
  "vento": {
   "kmh": 14,
@@ -56,9 +56,9 @@
   "lado": "terral"
  },
  "tempo": {
-  "temp": 30,
-  "indice": 32,
-  "hora": "2026-12-31T07:00-03:00",
+  "temp": 32,
+  "indice": 35,
+  "hora": "2026-12-31T08:00-03:00",
   "fonte": "INMET, estação Niterói",
   "resumo": "Poucas nuvens"
  },
@@ -88,14 +88,6 @@
  "mare": {
   "fonte": "modelo Open-Meteo",
   "eventos": [
-   {
-    "t": "2026-12-30T06:30-03:00",
-    "tipo": "cheia"
-   },
-   {
-    "t": "2026-12-30T13:38-03:00",
-    "tipo": "baixa"
-   },
    {
     "t": "2026-12-30T18:30-03:00",
     "tipo": "cheia"
@@ -167,6 +159,14 @@
    {
     "t": "2027-01-04T07:03-03:00",
     "tipo": "baixa"
+   },
+   {
+    "t": "2027-01-04T12:18-03:00",
+    "tipo": "cheia"
+   },
+   {
+    "t": "2027-01-04T19:03-03:00",
+    "tipo": "baixa"
    }
   ]
  },
@@ -176,7 +176,7 @@
  },
  "previsao": {
   "fonte": "noaa",
-  "rodada": "2026-12-30T21:00-03:00",
+  "rodada": "2026-12-31T03:00-03:00",
   "ajuste": 1.42,
   "dias": [
    {
@@ -188,7 +188,7 @@
      "direcao": 166,
      "rumo": "S",
      "vento": 8,
-     "vento_dir": 3,
+     "vento_dir": 5,
      "vento_rumo": "N",
      "lado": "terral",
      "segundo": 1.0
@@ -197,10 +197,10 @@
      "hora": 15,
      "altura": 0.9,
      "periodo": 6,
-     "direcao": 149,
+     "direcao": 150,
      "rumo": "SE",
-     "vento": 21,
-     "vento_dir": 143,
+     "vento": 20,
+     "vento_dir": 136,
      "vento_rumo": "SE",
      "lado": "maral",
      "segundo": 1.0
@@ -217,21 +217,21 @@
      "periodo": 4,
      "direcao": 149,
      "rumo": "SE",
-     "vento": 7,
-     "vento_dir": 112,
-     "vento_rumo": "E",
-     "lado": "lateral",
+     "vento": 1,
+     "vento_dir": 153,
+     "vento_rumo": "SE",
+     "lado": "maral",
      "segundo": 0.9
     },
     "tarde": {
      "hora": 15,
      "altura": 0.9,
      "periodo": 6,
-     "direcao": 156,
+     "direcao": 153,
      "rumo": "SE",
-     "vento": 17,
-     "vento_dir": 164,
-     "vento_rumo": "S",
+     "vento": 19,
+     "vento_dir": 152,
+     "vento_rumo": "SE",
      "lado": "maral",
      "segundo": 0.9
     },
@@ -245,10 +245,10 @@
      "hora": 9,
      "altura": 1.3,
      "periodo": 10,
-     "direcao": 190,
+     "direcao": 191,
      "rumo": "S",
-     "vento": 8,
-     "vento_dir": 89,
+     "vento": 6,
+     "vento_dir": 101,
      "vento_rumo": "E",
      "lado": "lateral",
      "segundo": 1.3
@@ -259,8 +259,8 @@
      "periodo": 10,
      "direcao": 188,
      "rumo": "S",
-     "vento": 26,
-     "vento_dir": 124,
+     "vento": 27,
+     "vento_dir": 119,
      "vento_rumo": "SE",
      "lado": "maral",
      "segundo": null
@@ -277,22 +277,22 @@
      "periodo": 8,
      "direcao": 180,
      "rumo": "S",
-     "vento": 9,
-     "vento_dir": 88,
+     "vento": 7,
+     "vento_dir": 80,
      "vento_rumo": "E",
      "lado": "lateral",
      "segundo": 1.6
     },
     "tarde": {
      "hora": 15,
-     "altura": 2.0,
+     "altura": 1.9,
      "periodo": 13,
      "direcao": 183,
      "rumo": "S",
-     "vento": 31,
-     "vento_dir": 118,
-     "vento_rumo": "SE",
-     "lado": "maral",
+     "vento": 30,
+     "vento_dir": 110,
+     "vento_rumo": "E",
+     "lado": "lateral",
      "segundo": 2.1
     },
     "min": 1.4,
@@ -303,30 +303,30 @@
     "data": "2027-01-04",
     "manha": {
      "hora": 9,
-     "altura": 2.2,
-     "periodo": 14,
-     "direcao": 182,
+     "altura": 2.1,
+     "periodo": 8,
+     "direcao": 177,
      "rumo": "S",
-     "vento": 5,
-     "vento_dir": 69,
+     "vento": 3,
+     "vento_dir": 91,
      "vento_rumo": "E",
      "lado": "lateral",
      "segundo": 2.4
     },
     "tarde": {
      "hora": 15,
-     "altura": 2.2,
+     "altura": 2.1,
      "periodo": 14,
-     "direcao": 181,
+     "direcao": 178,
      "rumo": "S",
-     "vento": 30,
-     "vento_dir": 109,
+     "vento": 27,
+     "vento_dir": 110,
      "vento_rumo": "E",
      "lado": "lateral",
      "segundo": 2.3
     },
-    "min": 2.2,
-    "max": 2.2,
+    "min": 2.1,
+    "max": 2.1,
     "confianca": "baixa"
    },
    {
@@ -334,30 +334,30 @@
     "manha": {
      "hora": 9,
      "altura": 1.7,
-     "periodo": 6,
-     "direcao": 179,
+     "periodo": 8,
+     "direcao": 180,
      "rumo": "S",
-     "vento": 8,
-     "vento_dir": 36,
-     "vento_rumo": "NE",
-     "lado": "terral",
+     "vento": 5,
+     "vento_dir": 72,
+     "vento_rumo": "E",
+     "lado": "lateral",
      "segundo": 1.8
     },
     "tarde": {
      "hora": 15,
      "altura": 1.5,
      "periodo": 12,
-     "direcao": 180,
+     "direcao": 181,
      "rumo": "S",
      "vento": 17,
-     "vento_dir": 107,
-     "vento_rumo": "E",
-     "lado": "lateral",
+     "vento_dir": 124,
+     "vento_rumo": "SE",
+     "lado": "maral",
      "segundo": 1.6
     },
     "min": 1.5,
     "max": 1.7,
-    "confianca": "baixa"
+    "confianca": "media"
    },
    {
     "data": "2027-01-06",
@@ -367,102 +367,72 @@
      "periodo": 11,
      "direcao": 180,
      "rumo": "S",
-     "vento": 3,
-     "vento_dir": 344,
-     "vento_rumo": "N",
+     "vento": 16,
+     "vento_dir": 327,
+     "vento_rumo": "NW",
      "lado": "terral",
      "segundo": 1.2
     },
     "tarde": {
      "hora": 15,
-     "altura": 1.1,
+     "altura": 1.2,
      "periodo": 10,
      "direcao": 179,
      "rumo": "S",
-     "vento": 15,
-     "vento_dir": 165,
+     "vento": 13,
+     "vento_dir": 184,
      "vento_rumo": "S",
      "lado": "maral",
      "segundo": 1.2
     },
     "min": 1.1,
-    "max": 1.1,
+    "max": 1.2,
     "confianca": "media"
    },
    {
     "data": "2027-01-07",
     "manha": {
      "hora": 9,
-     "altura": 1.5,
+     "altura": 1.4,
      "periodo": 14,
-     "direcao": 181,
+     "direcao": 182,
      "rumo": "S",
-     "vento": 8,
-     "vento_dir": 328,
+     "vento": 6,
+     "vento_dir": 322,
      "vento_rumo": "NW",
      "lado": "terral",
      "segundo": 1.5
     },
     "tarde": {
      "hora": 15,
-     "altura": 1.7,
+     "altura": 1.6,
      "periodo": 13,
-     "direcao": 182,
+     "direcao": 181,
      "rumo": "S",
-     "vento": 16,
-     "vento_dir": 219,
-     "vento_rumo": "SW",
+     "vento": 18,
+     "vento_dir": 200,
+     "vento_rumo": "S",
      "lado": "maral",
      "segundo": 1.7
     },
-    "min": 1.5,
-    "max": 1.7,
-    "confianca": "media"
+    "min": 1.4,
+    "max": 1.6,
+    "confianca": "baixa"
    }
   ],
   "horas": [
-   {
-    "t": "2026-12-31T00:00-03:00",
-    "hora": 0,
-    "altura": 1.4,
-    "modelo": 1.4,
-    "periodo": 7,
-    "direcao": 104,
-    "rumo": "E",
-    "swell": {
-     "altura": 1.2,
-     "periodo": 6,
-     "direcao": 104,
-     "rumo": "E"
-    },
-    "vaga": {
-     "altura": 1.9,
-     "periodo": 7,
-     "direcao": 81,
-     "rumo": "E"
-    },
-    "vento": 9,
-    "vento_dir": 41,
-    "vento_rumo": "NE",
-    "lado": "terral",
-    "rajada": 11,
-    "temp": 26,
-    "chuva": 0.0,
-    "segundo": 1.4,
-    "confianca": "alta"
-   },
    {
     "t": "2026-12-31T03:00-03:00",
     "hora": 3,
     "altura": 1.2,
     "modelo": 1.2,
     "periodo": 6,
-    "direcao": 101,
+    "direcao": 102,
     "rumo": "E",
     "swell": {
      "altura": 1.1,
      "periodo": 6,
-     "direcao": 103,
+     "direcao": 104,
      "rumo": "E"
     },
     "vaga": {
@@ -472,10 +442,10 @@
      "rumo": "E"
     },
     "vento": 10,
-    "vento_dir": 26,
+    "vento_dir": 28,
     "vento_rumo": "NE",
     "lado": "terral",
-    "rajada": 10,
+    "rajada": 11,
     "temp": 25,
     "chuva": 0.0,
     "segundo": null,
@@ -490,19 +460,19 @@
     "direcao": 102,
     "rumo": "E",
     "swell": {
-     "altura": 0.9,
+     "altura": 1.0,
      "periodo": 6,
-     "direcao": 102,
+     "direcao": 103,
      "rumo": "E"
     },
     "vaga": {
      "altura": 0.1,
      "periodo": 1,
-     "direcao": 17,
+     "direcao": 22,
      "rumo": "N"
     },
     "vento": 13,
-    "vento_dir": 27,
+    "vento_dir": 31,
     "vento_rumo": "NE",
     "lado": "terral",
     "rajada": 17,
@@ -526,13 +496,13 @@
      "rumo": "E"
     },
     "vaga": {
-     "altura": 2.0,
+     "altura": 2.1,
      "periodo": 7,
-     "direcao": 72,
+     "direcao": 71,
      "rumo": "E"
     },
     "vento": 8,
-    "vento_dir": 3,
+    "vento_dir": 5,
     "vento_rumo": "N",
     "lado": "terral",
     "rajada": 9,
@@ -547,8 +517,8 @@
     "altura": 0.9,
     "modelo": 0.9,
     "periodo": 6,
-    "direcao": 162,
-    "rumo": "S",
+    "direcao": 150,
+    "rumo": "SE",
     "swell": {
      "altura": 0.8,
      "periodo": 6,
@@ -556,11 +526,11 @@
      "rumo": "E"
     },
     "vaga": null,
-    "vento": 9,
-    "vento_dir": 97,
+    "vento": 11,
+    "vento_dir": 89,
     "vento_rumo": "E",
     "lado": "lateral",
-    "rajada": 11,
+    "rajada": 12,
     "temp": 31,
     "chuva": 0.0,
     "segundo": 1.0,
@@ -570,9 +540,9 @@
     "t": "2026-12-31T15:00-03:00",
     "hora": 15,
     "altura": 0.9,
-    "modelo": 0.8,
+    "modelo": 0.9,
     "periodo": 6,
-    "direcao": 149,
+    "direcao": 150,
     "rumo": "SE",
     "swell": {
      "altura": 0.3,
@@ -583,15 +553,15 @@
     "vaga": {
      "altura": 0.8,
      "periodo": 6,
-     "direcao": 108,
+     "direcao": 106,
      "rumo": "E"
     },
-    "vento": 21,
-    "vento_dir": 143,
+    "vento": 20,
+    "vento_dir": 136,
     "vento_rumo": "SE",
     "lado": "maral",
-    "rajada": 25,
-    "temp": 28,
+    "rajada": 24,
+    "temp": 29,
     "chuva": 0.0,
     "segundo": 1.0,
     "confianca": "alta"
@@ -613,13 +583,13 @@
     "vaga": {
      "altura": 0.8,
      "periodo": 6,
-     "direcao": 110,
+     "direcao": 109,
      "rumo": "E"
     },
-    "vento": 12,
-    "vento_dir": 113,
-    "vento_rumo": "SE",
-    "lado": "maral",
+    "vento": 13,
+    "vento_dir": 107,
+    "vento_rumo": "E",
+    "lado": "lateral",
     "rajada": 17,
     "temp": 27,
     "chuva": 0.0,
@@ -630,22 +600,27 @@
     "t": "2026-12-31T21:00-03:00",
     "hora": 21,
     "altura": 0.9,
-    "modelo": 0.8,
+    "modelo": 0.9,
     "periodo": 6,
-    "direcao": 147,
+    "direcao": 146,
     "rumo": "SE",
     "swell": {
-     "altura": 0.7,
+     "altura": 0.8,
      "periodo": 6,
      "direcao": 109,
      "rumo": "E"
     },
-    "vaga": null,
-    "vento": 11,
-    "vento_dir": 225,
-    "vento_rumo": "SW",
+    "vaga": {
+     "altura": 1.2,
+     "periodo": 6,
+     "direcao": 89,
+     "rumo": "E"
+    },
+    "vento": 5,
+    "vento_dir": 149,
+    "vento_rumo": "SE",
     "lado": "maral",
-    "rajada": 13,
+    "rajada": 6,
     "temp": 26,
     "chuva": 0.0,
     "segundo": 1.0,
@@ -654,7 +629,7 @@
    {
     "t": "2027-01-01T00:00-03:00",
     "hora": 0,
-    "altura": 0.9,
+    "altura": 1.0,
     "modelo": 0.9,
     "periodo": 6,
     "direcao": 147,
@@ -662,7 +637,7 @@
     "swell": {
      "altura": 0.8,
      "periodo": 6,
-     "direcao": 107,
+     "direcao": 109,
      "rumo": "E"
     },
     "vaga": {
@@ -671,11 +646,11 @@
      "direcao": 241,
      "rumo": "SW"
     },
-    "vento": 17,
-    "vento_dir": 251,
-    "vento_rumo": "W",
-    "lado": "lateral",
-    "rajada": 28,
+    "vento": 18,
+    "vento_dir": 236,
+    "vento_rumo": "SW",
+    "lado": "maral",
+    "rajada": 33,
     "temp": 26,
     "chuva": 0.0,
     "segundo": 1.0,
@@ -685,9 +660,9 @@
     "t": "2027-01-01T03:00-03:00",
     "hora": 3,
     "altura": 1.0,
-    "modelo": 0.9,
+    "modelo": 1.0,
     "periodo": 6,
-    "direcao": 102,
+    "direcao": 104,
     "rumo": "E",
     "swell": {
      "altura": 0.8,
@@ -698,14 +673,14 @@
     "vaga": {
      "altura": 0.3,
      "periodo": 2,
-     "direcao": 251,
+     "direcao": 252,
      "rumo": "W"
     },
-    "vento": 7,
-    "vento_dir": 290,
-    "vento_rumo": "W",
-    "lado": "lateral",
-    "rajada": 8,
+    "vento": 10,
+    "vento_dir": 298,
+    "vento_rumo": "NW",
+    "lado": "terral",
+    "rajada": 12,
     "temp": 25,
     "chuva": 0.1,
     "segundo": 1.0,
@@ -727,15 +702,15 @@
     },
     "vaga": {
      "altura": 0.6,
-     "periodo": 4,
-     "direcao": 264,
+     "periodo": 3,
+     "direcao": 265,
      "rumo": "W"
     },
-    "vento": 5,
-    "vento_dir": 49,
-    "vento_rumo": "NE",
+    "vento": 4,
+    "vento_dir": 342,
+    "vento_rumo": "N",
     "lado": "terral",
-    "rajada": 6,
+    "rajada": 5,
     "temp": 25,
     "chuva": 0.2,
     "segundo": 0.9,
@@ -752,7 +727,7 @@
     "swell": {
      "altura": 0.6,
      "periodo": 6,
-     "direcao": 108,
+     "direcao": 107,
      "rumo": "E"
     },
     "vaga": {
@@ -761,11 +736,11 @@
      "direcao": 256,
      "rumo": "W"
     },
-    "vento": 7,
-    "vento_dir": 112,
-    "vento_rumo": "E",
-    "lado": "lateral",
-    "rajada": 7,
+    "vento": 1,
+    "vento_dir": 153,
+    "vento_rumo": "SE",
+    "lado": "maral",
+    "rajada": 1,
     "temp": 26,
     "chuva": 0.1,
     "segundo": 0.9,
@@ -780,22 +755,22 @@
     "direcao": 151,
     "rumo": "SE",
     "swell": {
-     "altura": 0.5,
+     "altura": 0.6,
      "periodo": 6,
-     "direcao": 110,
+     "direcao": 108,
      "rumo": "E"
     },
     "vaga": {
-     "altura": 0.3,
-     "periodo": 4,
-     "direcao": 233,
-     "rumo": "SW"
+     "altura": 0.2,
+     "periodo": 2,
+     "direcao": 165,
+     "rumo": "S"
     },
-    "vento": 11,
-    "vento_dir": 202,
+    "vento": 16,
+    "vento_dir": 163,
     "vento_rumo": "S",
     "lado": "maral",
-    "rajada": 13,
+    "rajada": 16,
     "temp": 26,
     "chuva": 0.0,
     "segundo": 0.9,
@@ -807,26 +782,26 @@
     "altura": 0.9,
     "modelo": 0.8,
     "periodo": 6,
-    "direcao": 156,
+    "direcao": 153,
     "rumo": "SE",
     "swell": {
      "altura": 0.5,
      "periodo": 6,
-     "direcao": 114,
-     "rumo": "SE"
+     "direcao": 109,
+     "rumo": "E"
     },
     "vaga": {
-     "altura": 0.3,
+     "altura": 0.4,
      "periodo": 2,
-     "direcao": 188,
-     "rumo": "S"
+     "direcao": 152,
+     "rumo": "SE"
     },
-    "vento": 17,
-    "vento_dir": 164,
-    "vento_rumo": "S",
+    "vento": 19,
+    "vento_dir": 152,
+    "vento_rumo": "SE",
     "lado": "maral",
-    "rajada": 18,
-    "temp": 27,
+    "rajada": 23,
+    "temp": 26,
     "chuva": 0.0,
     "segundo": 0.9,
     "confianca": "alta"
@@ -835,22 +810,22 @@
     "t": "2027-01-01T18:00-03:00",
     "hora": 18,
     "altura": 0.9,
-    "modelo": 0.9,
+    "modelo": 0.8,
     "periodo": 6,
-    "direcao": 164,
+    "direcao": 160,
     "rumo": "S",
     "swell": {
-     "altura": 0.5,
+     "altura": 0.6,
      "periodo": 6,
-     "direcao": 116,
+     "direcao": 119,
      "rumo": "SE"
     },
     "vaga": null,
-    "vento": 8,
-    "vento_dir": 144,
+    "vento": 9,
+    "vento_dir": 149,
     "vento_rumo": "SE",
     "lado": "maral",
-    "rajada": 10,
+    "rajada": 11,
     "temp": 26,
     "chuva": 0.0,
     "segundo": 1.0,
@@ -859,20 +834,25 @@
    {
     "t": "2027-01-01T21:00-03:00",
     "hora": 21,
-    "altura": 1.0,
+    "altura": 0.9,
     "modelo": 0.9,
     "periodo": 8,
-    "direcao": 192,
+    "direcao": 189,
     "rumo": "S",
     "swell": {
-     "altura": 0.7,
+     "altura": 0.6,
      "periodo": 8,
-     "direcao": 214,
+     "direcao": 215,
      "rumo": "SW"
     },
-    "vaga": null,
+    "vaga": {
+     "altura": 0.6,
+     "periodo": 6,
+     "direcao": 93,
+     "rumo": "E"
+    },
     "vento": 10,
-    "vento_dir": 107,
+    "vento_dir": 109,
     "vento_rumo": "E",
     "lado": "lateral",
     "rajada": 12,
@@ -887,26 +867,26 @@
     "altura": 1.0,
     "modelo": 1.0,
     "periodo": 8,
-    "direcao": 198,
+    "direcao": 197,
     "rumo": "S",
     "swell": {
-     "altura": 0.8,
+     "altura": 0.7,
      "periodo": 8,
-     "direcao": 212,
+     "direcao": 213,
      "rumo": "SW"
     },
     "vaga": {
-     "altura": 0.5,
+     "altura": 0.6,
      "periodo": 6,
-     "direcao": 79,
+     "direcao": 82,
      "rumo": "E"
     },
-    "vento": 11,
-    "vento_dir": 85,
+    "vento": 12,
+    "vento_dir": 82,
     "vento_rumo": "E",
     "lado": "lateral",
-    "rajada": 12,
-    "temp": 25,
+    "rajada": 14,
+    "temp": 24,
     "chuva": 0.0,
     "segundo": 1.1,
     "confianca": "alta"
@@ -922,20 +902,20 @@
     "swell": {
      "altura": 0.8,
      "periodo": 8,
-     "direcao": 211,
+     "direcao": 212,
      "rumo": "SW"
     },
     "vaga": {
-     "altura": 0.7,
-     "periodo": 7,
-     "direcao": 100,
+     "altura": 0.5,
+     "periodo": 3,
+     "direcao": 90,
      "rumo": "E"
     },
-    "vento": 8,
-    "vento_dir": 65,
+    "vento": 4,
+    "vento_dir": 37,
     "vento_rumo": "NE",
     "lado": "terral",
-    "rajada": 9,
+    "rajada": 5,
     "temp": 24,
     "chuva": 0.0,
     "segundo": 1.1,
@@ -946,11 +926,11 @@
     "hora": 6,
     "altura": 1.2,
     "modelo": 1.2,
-    "periodo": 10,
-    "direcao": 190,
+    "periodo": 7,
+    "direcao": 191,
     "rumo": "S",
     "swell": {
-     "altura": 0.8,
+     "altura": 0.7,
      "periodo": 10,
      "direcao": 194,
      "rumo": "S"
@@ -958,14 +938,14 @@
     "vaga": {
      "altura": 0.8,
      "periodo": 7,
-     "direcao": 100,
+     "direcao": 97,
      "rumo": "E"
     },
-    "vento": 9,
-    "vento_dir": 62,
+    "vento": 8,
+    "vento_dir": 52,
     "vento_rumo": "NE",
     "lado": "terral",
-    "rajada": 9,
+    "rajada": 8,
     "temp": 24,
     "chuva": 0.0,
     "segundo": 1.2,
@@ -977,7 +957,7 @@
     "altura": 1.3,
     "modelo": 1.2,
     "periodo": 10,
-    "direcao": 190,
+    "direcao": 191,
     "rumo": "S",
     "swell": {
      "altura": 1.1,
@@ -986,17 +966,17 @@
      "rumo": "S"
     },
     "vaga": {
-     "altura": 0.9,
-     "periodo": 7,
-     "direcao": 91,
+     "altura": 0.6,
+     "periodo": 4,
+     "direcao": 78,
      "rumo": "E"
     },
-    "vento": 8,
-    "vento_dir": 89,
+    "vento": 6,
+    "vento_dir": 101,
     "vento_rumo": "E",
     "lado": "lateral",
-    "rajada": 9,
-    "temp": 27,
+    "rajada": 7,
+    "temp": 26,
     "chuva": 0.0,
     "segundo": 1.3,
     "confianca": "alta"
@@ -1012,21 +992,21 @@
     "swell": {
      "altura": 1.2,
      "periodo": 10,
-     "direcao": 196,
+     "direcao": 197,
      "rumo": "S"
     },
     "vaga": {
      "altura": 0.4,
      "periodo": 2,
-     "direcao": 124,
+     "direcao": 123,
      "rumo": "SE"
     },
-    "vento": 24,
-    "vento_dir": 133,
+    "vento": 22,
+    "vento_dir": 130,
     "vento_rumo": "SE",
     "lado": "maral",
-    "rajada": 25,
-    "temp": 26,
+    "rajada": 24,
+    "temp": 27,
     "chuva": 0.0,
     "segundo": 1.5,
     "confianca": "alta"
@@ -1042,20 +1022,20 @@
     "swell": {
      "altura": 1.1,
      "periodo": 10,
-     "direcao": 194,
+     "direcao": 195,
      "rumo": "S"
     },
     "vaga": {
      "altura": 0.9,
-     "periodo": 7,
-     "direcao": 122,
+     "periodo": 3,
+     "direcao": 121,
      "rumo": "SE"
     },
-    "vento": 26,
-    "vento_dir": 124,
+    "vento": 27,
+    "vento_dir": 119,
     "vento_rumo": "SE",
     "lado": "maral",
-    "rajada": 36,
+    "rajada": 37,
     "temp": 26,
     "chuva": 0.0,
     "segundo": null,
@@ -1066,26 +1046,26 @@
     "hora": 18,
     "altura": 1.5,
     "modelo": 1.5,
-    "periodo": 10,
-    "direcao": 184,
+    "periodo": 9,
+    "direcao": 185,
     "rumo": "S",
     "swell": {
      "altura": 1.1,
-     "periodo": 10,
+     "periodo": 9,
      "direcao": 193,
      "rumo": "S"
     },
     "vaga": {
-     "altura": 1.0,
+     "altura": 1.1,
      "periodo": 4,
-     "direcao": 117,
+     "direcao": 115,
      "rumo": "SE"
     },
     "vento": 28,
-    "vento_dir": 108,
+    "vento_dir": 100,
     "vento_rumo": "E",
     "lado": "lateral",
-    "rajada": 40,
+    "rajada": 41,
     "temp": 26,
     "chuva": 0.0,
     "segundo": null,
@@ -1094,15 +1074,15 @@
    {
     "t": "2027-01-02T21:00-03:00",
     "hora": 21,
-    "altura": 1.5,
-    "modelo": 1.5,
+    "altura": 1.4,
+    "modelo": 1.4,
     "periodo": 9,
     "direcao": 186,
     "rumo": "S",
     "swell": {
      "altura": 1.1,
      "periodo": 9,
-     "direcao": 191,
+     "direcao": 192,
      "rumo": "S"
     },
     "vaga": {
@@ -1111,11 +1091,11 @@
      "direcao": 116,
      "rumo": "SE"
     },
-    "vento": 18,
-    "vento_dir": 87,
+    "vento": 16,
+    "vento_dir": 91,
     "vento_rumo": "E",
     "lado": "lateral",
-    "rajada": 33,
+    "rajada": 27,
     "temp": 25,
     "chuva": 0.0,
     "segundo": null,
@@ -1125,27 +1105,27 @@
     "t": "2027-01-03T00:00-03:00",
     "hora": 0,
     "altura": 1.4,
-    "modelo": 1.4,
+    "modelo": 1.3,
     "periodo": 9,
     "direcao": 184,
     "rumo": "S",
     "swell": {
      "altura": 1.2,
      "periodo": 9,
-     "direcao": 190,
+     "direcao": 191,
      "rumo": "S"
     },
     "vaga": {
-     "altura": 0.9,
+     "altura": 0.6,
      "periodo": 4,
-     "direcao": 95,
-     "rumo": "E"
+     "direcao": 118,
+     "rumo": "SE"
     },
-    "vento": 12,
-    "vento_dir": 68,
+    "vento": 13,
+    "vento_dir": 82,
     "vento_rumo": "E",
     "lado": "lateral",
-    "rajada": 23,
+    "rajada": 22,
     "temp": 24,
     "chuva": 0.0,
     "segundo": 1.5,
@@ -1160,22 +1140,22 @@
     "direcao": 182,
     "rumo": "S",
     "swell": {
-     "altura": 1.2,
+     "altura": 1.1,
      "periodo": 9,
-     "direcao": 189,
+     "direcao": 190,
      "rumo": "S"
     },
     "vaga": {
-     "altura": 0.7,
+     "altura": 0.8,
      "periodo": 4,
-     "direcao": 100,
+     "direcao": 94,
      "rumo": "E"
     },
-    "vento": 7,
-    "vento_dir": 71,
-    "vento_rumo": "E",
-    "lado": "lateral",
-    "rajada": 10,
+    "vento": 9,
+    "vento_dir": 43,
+    "vento_rumo": "NE",
+    "lado": "terral",
+    "rajada": 13,
     "temp": 24,
     "chuva": 0.0,
     "segundo": 1.5,
@@ -1192,20 +1172,20 @@
     "swell": {
      "altura": 1.1,
      "periodo": 9,
-     "direcao": 188,
+     "direcao": 189,
      "rumo": "S"
     },
     "vaga": {
-     "altura": 1.0,
-     "periodo": 8,
-     "direcao": 101,
+     "altura": 0.7,
+     "periodo": 4,
+     "direcao": 92,
      "rumo": "E"
     },
-    "vento": 12,
-    "vento_dir": 58,
-    "vento_rumo": "NE",
-    "lado": "terral",
-    "rajada": 16,
+    "vento": 11,
+    "vento_dir": 70,
+    "vento_rumo": "E",
+    "lado": "lateral",
+    "rajada": 14,
     "temp": 24,
     "chuva": 0.0,
     "segundo": 1.5,
@@ -1222,20 +1202,20 @@
     "swell": {
      "altura": 1.0,
      "periodo": 9,
-     "direcao": 187,
+     "direcao": 188,
      "rumo": "S"
     },
     "vaga": {
-     "altura": 1.0,
+     "altura": 1.1,
      "periodo": 8,
-     "direcao": 98,
+     "direcao": 97,
      "rumo": "E"
     },
-    "vento": 9,
-    "vento_dir": 88,
+    "vento": 7,
+    "vento_dir": 80,
     "vento_rumo": "E",
     "lado": "lateral",
-    "rajada": 11,
+    "rajada": 9,
     "temp": 26,
     "chuva": 0.0,
     "segundo": 1.6,
@@ -1250,19 +1230,19 @@
     "direcao": 183,
     "rumo": "S",
     "swell": {
-     "altura": 1.2,
+     "altura": 1.1,
      "periodo": 13,
      "direcao": 184,
      "rumo": "S"
     },
     "vaga": {
-     "altura": 0.7,
+     "altura": 0.9,
      "periodo": 8,
-     "direcao": 116,
+     "direcao": 118,
      "rumo": "SE"
     },
-    "vento": 26,
-    "vento_dir": 125,
+    "vento": 25,
+    "vento_dir": 126,
     "vento_rumo": "SE",
     "lado": "maral",
     "rajada": 26,
@@ -1274,7 +1254,7 @@
    {
     "t": "2027-01-03T15:00-03:00",
     "hora": 15,
-    "altura": 2.0,
+    "altura": 1.9,
     "modelo": 1.8,
     "periodo": 13,
     "direcao": 183,
@@ -1286,16 +1266,16 @@
      "rumo": "S"
     },
     "vaga": {
-     "altura": 1.3,
+     "altura": 1.2,
      "periodo": 4,
-     "direcao": 122,
+     "direcao": 121,
      "rumo": "SE"
     },
-    "vento": 31,
-    "vento_dir": 118,
-    "vento_rumo": "SE",
-    "lado": "maral",
-    "rajada": 41,
+    "vento": 30,
+    "vento_dir": 110,
+    "vento_rumo": "E",
+    "lado": "lateral",
+    "rajada": 40,
     "temp": 26,
     "chuva": 0.0,
     "segundo": 2.1,
@@ -1305,28 +1285,28 @@
     "t": "2027-01-03T18:00-03:00",
     "hora": 18,
     "altura": 2.0,
-    "modelo": 2.0,
+    "modelo": 1.9,
     "periodo": 13,
     "direcao": 181,
     "rumo": "S",
     "swell": {
-     "altura": 1.6,
+     "altura": 1.5,
      "periodo": 13,
      "direcao": 185,
      "rumo": "S"
     },
     "vaga": {
-     "altura": 1.3,
+     "altura": 1.4,
      "periodo": 4,
-     "direcao": 120,
+     "direcao": 118,
      "rumo": "SE"
     },
     "vento": 29,
-    "vento_dir": 97,
+    "vento_dir": 100,
     "vento_rumo": "E",
     "lado": "lateral",
-    "rajada": 42,
-    "temp": 25,
+    "rajada": 41,
+    "temp": 26,
     "chuva": 0.0,
     "segundo": 2.1,
     "confianca": "alta"
@@ -1337,26 +1317,26 @@
     "altura": 2.0,
     "modelo": 1.9,
     "periodo": 13,
-    "direcao": 181,
+    "direcao": 183,
     "rumo": "S",
     "swell": {
-     "altura": 1.7,
+     "altura": 1.6,
      "periodo": 13,
-     "direcao": 184,
+     "direcao": 185,
      "rumo": "S"
     },
     "vaga": {
-     "altura": 0.9,
+     "altura": 1.0,
      "periodo": 4,
-     "direcao": 123,
+     "direcao": 119,
      "rumo": "SE"
     },
-    "vento": 17,
-    "vento_dir": 87,
+    "vento": 20,
+    "vento_dir": 86,
     "vento_rumo": "E",
     "lado": "lateral",
-    "rajada": 31,
-    "temp": 24,
+    "rajada": 35,
+    "temp": 25,
     "chuva": 0.0,
     "segundo": 2.1,
     "confianca": "alta"
@@ -1372,19 +1352,19 @@
     "direcao": 102,
     "rumo": "E",
     "swell": {
-     "altura": 0.9,
+     "altura": 1.0,
      "periodo": 6,
-     "direcao": 102,
+     "direcao": 103,
      "rumo": "E"
     },
     "vaga": {
      "altura": 0.1,
      "periodo": 1,
-     "direcao": 17,
+     "direcao": 22,
      "rumo": "N"
     },
     "vento": 13,
-    "vento_dir": 27,
+    "vento_dir": 31,
     "vento_rumo": "NE",
     "lado": "terral",
     "rajada": 17,
@@ -1408,13 +1388,13 @@
      "rumo": "E"
     },
     "vaga": {
-     "altura": 2.0,
+     "altura": 2.1,
      "periodo": 7,
-     "direcao": 72,
+     "direcao": 71,
      "rumo": "E"
     },
     "vento": 8,
-    "vento_dir": 3,
+    "vento_dir": 5,
     "vento_rumo": "N",
     "lado": "terral",
     "rajada": 9,
@@ -1429,8 +1409,8 @@
     "altura": 0.9,
     "modelo": 0.9,
     "periodo": 6,
-    "direcao": 162,
-    "rumo": "S",
+    "direcao": 150,
+    "rumo": "SE",
     "swell": {
      "altura": 0.8,
      "periodo": 6,
@@ -1438,11 +1418,11 @@
      "rumo": "E"
     },
     "vaga": null,
-    "vento": 9,
-    "vento_dir": 97,
+    "vento": 11,
+    "vento_dir": 89,
     "vento_rumo": "E",
     "lado": "lateral",
-    "rajada": 11,
+    "rajada": 12,
     "temp": 31,
     "chuva": 0.0,
     "segundo": 1.0,
@@ -1452,9 +1432,9 @@
     "t": "2026-12-31T15:00-03:00",
     "hora": 15,
     "altura": 0.9,
-    "modelo": 0.8,
+    "modelo": 0.9,
     "periodo": 6,
-    "direcao": 149,
+    "direcao": 150,
     "rumo": "SE",
     "swell": {
      "altura": 0.3,
@@ -1465,15 +1445,15 @@
     "vaga": {
      "altura": 0.8,
      "periodo": 6,
-     "direcao": 108,
+     "direcao": 106,
      "rumo": "E"
     },
-    "vento": 21,
-    "vento_dir": 143,
+    "vento": 20,
+    "vento_dir": 136,
     "vento_rumo": "SE",
     "lado": "maral",
-    "rajada": 25,
-    "temp": 28,
+    "rajada": 24,
+    "temp": 29,
     "chuva": 0.0,
     "segundo": 1.0,
     "confianca": "alta"
@@ -1495,13 +1475,13 @@
     "vaga": {
      "altura": 0.8,
      "periodo": 6,
-     "direcao": 110,
+     "direcao": 109,
      "rumo": "E"
     },
-    "vento": 12,
-    "vento_dir": 113,
-    "vento_rumo": "SE",
-    "lado": "maral",
+    "vento": 13,
+    "vento_dir": 107,
+    "vento_rumo": "E",
+    "lado": "lateral",
     "rajada": 17,
     "temp": 27,
     "chuva": 0.0,
@@ -1511,7 +1491,7 @@
   ],
   "vento": {
    "fonte": "gfs",
-   "rodada": "2026-12-30T21:00-03:00"
+   "rodada": "2026-12-31T03:00-03:00"
   },
   "segundo": {
    "fonte": "ecmwf",
@@ -1552,25 +1532,25 @@
  },
  "fontes": {
   "boias:ilha-do-pai": {
-   "ok": "2026-12-31T07:48-03:00",
+   "ok": "2026-12-31T08:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "boias:rj-4": {
-   "ok": "2026-12-31T07:48-03:00",
+   "ok": "2026-12-31T08:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "noaa": {
-   "ok": "2026-12-31T07:24-03:00",
+   "ok": "2026-12-31T08:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "gfs": {
-   "ok": "2026-12-31T07:24-03:00",
+   "ok": "2026-12-31T08:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1582,19 +1562,19 @@
    "erro": null
   },
   "inpe": {
-   "ok": "2026-12-31T02:24-03:00",
+   "ok": "2026-12-31T08:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "open-meteo-mar": {
-   "ok": "2026-12-30T20:24-03:00",
+   "ok": "2026-12-31T08:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "estacao": {
-   "ok": "2026-12-31T07:48-03:00",
+   "ok": "2026-12-31T08:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1606,7 +1586,7 @@
    "erro": null
   },
   "metar": {
-   "ok": "2026-12-31T07:48-03:00",
+   "ok": "2026-12-31T08:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1618,25 +1598,25 @@
    "erro": null
   },
   "agua": {
-   "ok": "2026-12-31T07:24-03:00",
+   "ok": "2026-12-31T08:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "idap": {
-   "ok": "2026-12-31T07:48-03:00",
+   "ok": "2026-12-31T08:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "inmet": {
-   "ok": "2026-12-31T07:48-03:00",
+   "ok": "2026-12-31T08:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "marinha": {
-   "ok": "2026-12-31T07:24-03:00",
+   "ok": "2026-12-31T08:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1654,22 +1634,22 @@
  },
  "boias": [
   {
-   "altura": 0.77,
+   "altura": 0.8,
    "periodo": 9.85,
-   "direcao": 113.72,
+   "direcao": 118.14,
    "swell": {
-    "altura": 0.31,
+    "altura": 0.36,
     "periodo": 10.24,
-    "direcao": 138.99,
+    "direcao": 122.99,
     "rumo": "SE"
    },
    "vaga": {
-    "altura": 0.7,
+    "altura": 0.72,
     "periodo": 9.85,
-    "direcao": 140.05,
+    "direcao": 130.65,
     "rumo": "SE"
    },
-   "hora": "2026-12-31T07:30-03:00",
+   "hora": "2026-12-31T08:00-03:00",
    "tipo": "medido",
    "fonte": "ilha-do-pai",
    "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -1867,6 +1847,10 @@
     ],
     [
      "2026-12-31T07:00-03:00",
+     0.8
+    ],
+    [
+     "2026-12-31T08:00-03:00",
      0.8
     ]
    ],
