@@ -1,26 +1,26 @@
 {
  "fontes": {
   "boias:ilha-do-pai": {
-   "tentou": "2026-12-30T21:48-03:00",
-   "ok": "2026-12-30T21:48-03:00",
+   "tentou": "2026-12-30T22:24-03:00",
+   "ok": "2026-12-30T22:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "boias:rj-4": {
-   "tentou": "2026-12-30T21:48-03:00",
-   "ok": "2026-12-30T21:48-03:00",
+   "tentou": "2026-12-30T22:24-03:00",
+   "ok": "2026-12-30T22:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "noaa": {
-   "tentou": "2026-12-30T21:24-03:00",
-   "ok": "2026-12-30T21:24-03:00",
+   "tentou": "2026-12-30T22:24-03:00",
+   "ok": "2026-12-30T22:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "gfs": {
-   "tentou": "2026-12-30T21:24-03:00",
-   "ok": "2026-12-30T21:24-03:00",
+   "tentou": "2026-12-30T22:24-03:00",
+   "ok": "2026-12-30T22:24-03:00",
    "falhas": 0,
    "erro": null
   },
@@ -43,8 +43,8 @@
    "erro": null
   },
   "estacao": {
-   "tentou": "2026-12-30T21:48-03:00",
-   "ok": "2026-12-30T21:48-03:00",
+   "tentou": "2026-12-30T22:24-03:00",
+   "ok": "2026-12-30T22:24-03:00",
    "falhas": 0,
    "erro": null
   },
@@ -55,8 +55,8 @@
    "erro": null
   },
   "metar": {
-   "tentou": "2026-12-30T21:48-03:00",
-   "ok": "2026-12-30T21:48-03:00",
+   "tentou": "2026-12-30T22:24-03:00",
+   "ok": "2026-12-30T22:24-03:00",
    "falhas": 0,
    "erro": null
   },
@@ -67,46 +67,46 @@
    "erro": null
   },
   "agua": {
-   "tentou": "2026-12-30T21:24-03:00",
+   "tentou": "2026-12-30T22:24-03:00",
    "erro": null,
    "falhas": 0,
-   "ok": "2026-12-30T21:24-03:00"
+   "ok": "2026-12-30T22:24-03:00"
   },
   "idap": {
-   "tentou": "2026-12-30T21:48-03:00",
-   "ok": "2026-12-30T21:48-03:00",
+   "tentou": "2026-12-30T22:24-03:00",
+   "ok": "2026-12-30T22:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "inmet": {
-   "tentou": "2026-12-30T21:48-03:00",
-   "ok": "2026-12-30T21:48-03:00",
+   "tentou": "2026-12-30T22:24-03:00",
+   "ok": "2026-12-30T22:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "marinha": {
-   "tentou": "2026-12-30T21:48-03:00",
-   "ok": "2026-12-30T21:48-03:00",
+   "tentou": "2026-12-30T22:24-03:00",
+   "ok": "2026-12-30T22:24-03:00",
    "falhas": 0,
    "erro": null
   }
  },
  "cache": {
   "boias:ilha-do-pai": {
-   "altura": 0.99,
+   "altura": 0.98,
    "periodo": 5.02,
-   "direcao": 124.42,
+   "direcao": 123.36,
    "swell": {
-    "altura": 0.31,
+    "altura": 0.34,
     "periodo": 11.13,
-    "direcao": 127.75
+    "direcao": 128.2
    },
    "vaga": {
-    "altura": 0.94,
+    "altura": 0.92,
     "periodo": 5.02,
-    "direcao": 109.05
+    "direcao": 114.46
    },
-   "hora": "2026-12-30T21:30-03:00",
+   "hora": "2026-12-30T22:00-03:00",
    "tipo": "medido",
    "fonte": "ilha-do-pai",
    "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -7475,14 +7475,14 @@
   },
   "estacao": {
    "temp": 32,
-   "umidade": 48.0,
-   "indice": 35,
+   "umidade": 49.0,
+   "indice": 34,
    "chuva": 0.0,
-   "hora": "2026-12-30T21:00-03:00",
+   "hora": "2026-12-30T22:00-03:00",
    "fonte": "INMET, estação Niterói",
    "vento": {
     "kmh": 9,
-    "direcao": 286.0
+    "direcao": 279.0
    }
   },
   "previsao_inmet": {
@@ -7491,12 +7491,12 @@
    "minima": 25.0
   },
   "metar": {
-   "hora": "2026-12-30T21:00-03:00",
+   "hora": "2026-12-30T22:00-03:00",
    "fonte": "METAR, aeroporto Santos Dumont",
    "temp": 31,
    "vento": {
     "kmh": 6,
-    "direcao": null
+    "direcao": 170.0
    }
   },
   "open-meteo-tempo": {
@@ -7511,20 +7511,6 @@
    "chuva24": 0.0
   },
   "idap": [
-   {
-    "id": "idap-206547/2026",
-    "fonte": "Defesa Civil de Niterói",
-    "tipo": "umidade",
-    "nivel": null,
-    "gravidade": 2,
-    "inicio": "2026-12-30T09:56-03:00",
-    "fim": "2026-12-30T16:50-03:00",
-    "emitido": "2026-12-30T09:58-03:00",
-    "titulo": "Alerta de baixa umidade relativa do ar para esta quarta-feira (30/12). Consuma bastante agua e evite exposicao ao sol. Emergencia, 199.",
-    "texto": "Nesta quarta-feira (30/12), houve registro de baixa umidade relativa do ar (44%). A previsão é que essa condição permaneça, com valores próximos a 30%, no final da manhã e período da tarde.",
-    "orientacao": "* Evitar exercícios físicos ao ar livre até as 17 horas;\n* Umidificar o ambiente através de vaporizadores, toalhas molhadas, recipientes com água, etc;\n* Sempre que possível permanecer em locais protegidos do sol, em áreas vegetadas, etc;\n* Consumir bastante água.",
-    "url": null
-   },
    {
     "id": "idap-206571/2026",
     "fonte": "Defesa Civil de Niterói",
@@ -7608,20 +7594,20 @@
  },
  "paineis": {
   "ilha-do-pai": {
-   "altura": 0.99,
+   "altura": 0.98,
    "periodo": 5.02,
-   "direcao": 124.42,
+   "direcao": 123.36,
    "swell": {
-    "altura": 0.31,
+    "altura": 0.34,
     "periodo": 11.13,
-    "direcao": 127.75
+    "direcao": 128.2
    },
    "vaga": {
-    "altura": 0.94,
+    "altura": 0.92,
     "periodo": 5.02,
-    "direcao": 109.05
+    "direcao": 114.46
    },
-   "hora": "2026-12-30T21:30-03:00",
+   "hora": "2026-12-30T22:00-03:00",
    "tipo": "medido",
    "fonte": "ilha-do-pai",
    "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -7819,6 +7805,10 @@
     ],
     [
      "2026-12-30T21:00-03:00",
+     0.98
+    ],
+    [
+     "2026-12-30T22:00-03:00",
      0.98
     ]
    ],
@@ -8357,7 +8347,8 @@
   "2026-12-30T18:00-03:00": 0.0,
   "2026-12-30T19:00-03:00": 0.0,
   "2026-12-30T20:00-03:00": 0.0,
-  "2026-12-30T21:00-03:00": 0.0
+  "2026-12-30T21:00-03:00": 0.0,
+  "2026-12-30T22:00-03:00": 0.0
  },
  "avisos": [
   {
