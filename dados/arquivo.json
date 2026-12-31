@@ -1,5 +1,17 @@
 [
  {
+  "id": "idap-206693/2026",
+  "fonte": "Defesa Civil de Niterói",
+  "tipo": "calor",
+  "gravidade": 2,
+  "rotulo": "Alerta",
+  "inicio": "2026-12-31T12:20-03:00",
+  "fim": "2027-01-01T00:00-03:00",
+  "titulo": "Permanencia do Nivel 3 de calor nesta quinta-feira (31/12). Hidrate-se, use roupas leves e aplique protetor solar. Emergencia, 199.",
+  "texto": "Centro de Monitoramento e Operações da Defesa Civil de Niterói informa: Devido aos registros de temperatura do ar elevados e umidade relativa nos últimos dias, permenece o Nível 3 de Calor na cidade de Niterói.",
+  "url": null
+ },
+ {
   "id": "idap-206676/2026",
   "fonte": "Defesa Civil de Niterói",
   "tipo": "calor",

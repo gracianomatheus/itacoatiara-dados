@@ -1,26 +1,28 @@
 {
  "fontes": {
   "boias:ilha-do-pai": {
-   "tentou": "2026-12-31T11:57-03:00",
+   "tentou": "2026-12-31T12:24-03:00",
    "ok": "2026-12-31T11:57-03:00",
-   "falhas": 0,
-   "erro": null
+   "falhas": 1,
+   "erro": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+   "fora_desde": "2026-12-31T12:24-03:00"
   },
   "boias:rj-4": {
-   "tentou": "2026-12-31T11:57-03:00",
+   "tentou": "2026-12-31T12:24-03:00",
    "ok": "2026-12-31T11:57-03:00",
-   "falhas": 0,
-   "erro": null
+   "falhas": 1,
+   "erro": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+   "fora_desde": "2026-12-31T12:24-03:00"
   },
   "noaa": {
-   "tentou": "2026-12-31T11:24-03:00",
-   "ok": "2026-12-31T11:24-03:00",
+   "tentou": "2026-12-31T12:24-03:00",
+   "ok": "2026-12-31T12:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "gfs": {
-   "tentou": "2026-12-31T11:24-03:00",
-   "ok": "2026-12-31T11:24-03:00",
+   "tentou": "2026-12-31T12:24-03:00",
+   "ok": "2026-12-31T12:24-03:00",
    "falhas": 0,
    "erro": null
   },
@@ -43,10 +45,11 @@
    "erro": null
   },
   "estacao": {
-   "tentou": "2026-12-31T11:48-03:00",
+   "tentou": "2026-12-31T12:24-03:00",
    "ok": "2026-12-31T11:48-03:00",
-   "falhas": 0,
-   "erro": null
+   "falhas": 1,
+   "erro": "URLError: <urlopen error timed out>",
+   "fora_desde": "2026-12-31T12:24-03:00"
   },
   "previsao_inmet": {
    "tentou": "2026-12-31T11:48-03:00",
@@ -55,8 +58,8 @@
    "erro": null
   },
   "metar": {
-   "tentou": "2026-12-31T11:48-03:00",
-   "ok": "2026-12-31T11:48-03:00",
+   "tentou": "2026-12-31T12:24-03:00",
+   "ok": "2026-12-31T12:24-03:00",
    "falhas": 0,
    "erro": null
   },
@@ -67,26 +70,27 @@
    "erro": null
   },
   "agua": {
-   "tentou": "2026-12-31T11:24-03:00",
+   "tentou": "2026-12-31T12:24-03:00",
    "erro": null,
    "falhas": 0,
-   "ok": "2026-12-31T11:24-03:00"
+   "ok": "2026-12-31T12:24-03:00"
   },
   "idap": {
-   "tentou": "2026-12-31T11:48-03:00",
-   "ok": "2026-12-31T11:48-03:00",
+   "tentou": "2026-12-31T12:24-03:00",
+   "ok": "2026-12-31T12:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "inmet": {
-   "tentou": "2026-12-31T11:48-03:00",
+   "tentou": "2026-12-31T12:24-03:00",
    "ok": "2026-12-31T11:48-03:00",
-   "falhas": 0,
-   "erro": null
+   "falhas": 1,
+   "erro": "URLError: <urlopen error timed out>",
+   "fora_desde": "2026-12-31T12:24-03:00"
   },
   "marinha": {
-   "tentou": "2026-12-31T11:57-03:00",
-   "ok": "2026-12-31T11:57-03:00",
+   "tentou": "2026-12-31T12:24-03:00",
+   "ok": "2026-12-31T12:24-03:00",
    "falhas": 0,
    "erro": null
   }
@@ -7387,12 +7391,12 @@
    "minima": 26.0
   },
   "metar": {
-   "hora": "2026-12-31T11:00-03:00",
+   "hora": "2026-12-31T12:00-03:00",
    "fonte": "METAR, aeroporto Santos Dumont",
-   "temp": 35,
+   "temp": 36,
    "vento": {
-    "kmh": 7,
-    "direcao": 350.0
+    "kmh": 9,
+    "direcao": 340.0
    }
   },
   "open-meteo-tempo": {
@@ -7431,6 +7435,20 @@
     "fim": "2026-12-31T21:00-03:00",
     "emitido": "2026-12-31T09:12-03:00",
     "titulo": "Permanencia do Nivel 3 de calor nesta quinta-feira (31/12). Consuma bastante agua e evite exposicao ao sol. Em caso de emergencia, 199.",
+    "texto": "Centro de Monitoramento e Operações da Defesa Civil de Niterói informa: Devido aos registros de temperatura do ar elevados e umidade relativa nos últimos dias, permenece o Nível 3 de Calor na cidade de Niterói.",
+    "orientacao": "A Defesa Civil alerta para os seguintes cuidados a serem tomados: crianças, idosos e animais de estimação precisam de cuidado redobrado; mantenha-se em locais frescos; beba bastante água e evite ficar exposto ao sol nos horários mais quentes do dia; opte por refeições leves e alimentos ricos em água, como frutas, verduras e legumes; use roupas leves e claras, aplique protetor solar, utilize chapéu ou sombrinha e procure permanecer na sombra sempre que possível.",
+    "url": null
+   },
+   {
+    "id": "idap-206693/2026",
+    "fonte": "Defesa Civil de Niterói",
+    "tipo": "calor",
+    "nivel": 3,
+    "gravidade": 2,
+    "inicio": "2026-12-31T12:20-03:00",
+    "fim": "2027-01-01T00:00-03:00",
+    "emitido": "2026-12-31T12:20-03:00",
+    "titulo": "Permanencia do Nivel 3 de calor nesta quinta-feira (31/12). Hidrate-se, use roupas leves e aplique protetor solar. Emergencia, 199.",
     "texto": "Centro de Monitoramento e Operações da Defesa Civil de Niterói informa: Devido aos registros de temperatura do ar elevados e umidade relativa nos últimos dias, permenece o Nível 3 de Calor na cidade de Niterói.",
     "orientacao": "A Defesa Civil alerta para os seguintes cuidados a serem tomados: crianças, idosos e animais de estimação precisam de cuidado redobrado; mantenha-se em locais frescos; beba bastante água e evite ficar exposto ao sol nos horários mais quentes do dia; opte por refeições leves e alimentos ricos em água, como frutas, verduras e legumes; use roupas leves e claras, aplique protetor solar, utilize chapéu ou sombrinha e procure permanecer na sombra sempre que possível.",
     "url": null
@@ -8349,15 +8367,15 @@
    "rotulo": "Alerta máximo"
   },
   {
-   "id": "idap-206676/2026",
+   "id": "idap-206693/2026",
    "fonte": "Defesa Civil de Niterói",
    "tipo": "calor",
    "nivel": 3,
    "gravidade": 2,
-   "inicio": "2026-12-31T09:12-03:00",
-   "fim": "2026-12-31T21:00-03:00",
-   "emitido": "2026-12-31T09:12-03:00",
-   "titulo": "Permanencia do Nivel 3 de calor nesta quinta-feira (31/12). Consuma bastante agua e evite exposicao ao sol. Em caso de emergencia, 199.",
+   "inicio": "2026-12-31T12:20-03:00",
+   "fim": "2027-01-01T00:00-03:00",
+   "emitido": "2026-12-31T12:20-03:00",
+   "titulo": "Permanencia do Nivel 3 de calor nesta quinta-feira (31/12). Hidrate-se, use roupas leves e aplique protetor solar. Emergencia, 199.",
    "texto": "Centro de Monitoramento e Operações da Defesa Civil de Niterói informa: Devido aos registros de temperatura do ar elevados e umidade relativa nos últimos dias, permenece o Nível 3 de Calor na cidade de Niterói.",
    "orientacao": "A Defesa Civil alerta para os seguintes cuidados a serem tomados: crianças, idosos e animais de estimação precisam de cuidado redobrado; mantenha-se em locais frescos; beba bastante água e evite ficar exposto ao sol nos horários mais quentes do dia; opte por refeições leves e alimentos ricos em água, como frutas, verduras e legumes; use roupas leves e claras, aplique protetor solar, utilize chapéu ou sombrinha e procure permanecer na sombra sempre que possível.",
    "url": null,

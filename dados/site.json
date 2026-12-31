@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizado": "2026-12-31T11:57-03:00",
+ "atualizado": "2026-12-31T12:24-03:00",
  "veredito_publicado": false,
  "condicao": "calor",
  "textos": {
@@ -1528,15 +1528,15 @@
     "rotulo": "Alerta máximo"
    },
    {
-    "id": "idap-206676/2026",
+    "id": "idap-206693/2026",
     "fonte": "Defesa Civil de Niterói",
     "tipo": "calor",
     "nivel": 3,
     "gravidade": 2,
-    "inicio": "2026-12-31T09:12-03:00",
-    "fim": "2026-12-31T21:00-03:00",
-    "emitido": "2026-12-31T09:12-03:00",
-    "titulo": "Permanencia do Nivel 3 de calor nesta quinta-feira (31/12). Consuma bastante agua e evite exposicao ao sol. Em caso de emergencia, 199.",
+    "inicio": "2026-12-31T12:20-03:00",
+    "fim": "2027-01-01T00:00-03:00",
+    "emitido": "2026-12-31T12:20-03:00",
+    "titulo": "Permanencia do Nivel 3 de calor nesta quinta-feira (31/12). Hidrate-se, use roupas leves e aplique protetor solar. Emergencia, 199.",
     "texto": "Centro de Monitoramento e Operações da Defesa Civil de Niterói informa: Devido aos registros de temperatura do ar elevados e umidade relativa nos últimos dias, permenece o Nível 3 de Calor na cidade de Niterói.",
     "orientacao": "A Defesa Civil alerta para os seguintes cuidados a serem tomados: crianças, idosos e animais de estimação precisam de cuidado redobrado; mantenha-se em locais frescos; beba bastante água e evite ficar exposto ao sol nos horários mais quentes do dia; opte por refeições leves e alimentos ricos em água, como frutas, verduras e legumes; use roupas leves e claras, aplique protetor solar, utilize chapéu ou sombrinha e procure permanecer na sombra sempre que possível.",
     "url": null,
@@ -1578,24 +1578,24 @@
  "fontes": {
   "boias:ilha-do-pai": {
    "ok": "2026-12-31T11:57-03:00",
-   "falhas": 0,
-   "fora_desde": null,
-   "erro": null
+   "falhas": 1,
+   "fora_desde": "2026-12-31T12:24-03:00",
+   "erro": "URLError: <urlopen error [Errno 101] Network is unreachable>"
   },
   "boias:rj-4": {
    "ok": "2026-12-31T11:57-03:00",
-   "falhas": 0,
-   "fora_desde": null,
-   "erro": null
+   "falhas": 1,
+   "fora_desde": "2026-12-31T12:24-03:00",
+   "erro": "URLError: <urlopen error [Errno 101] Network is unreachable>"
   },
   "noaa": {
-   "ok": "2026-12-31T11:24-03:00",
+   "ok": "2026-12-31T12:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "gfs": {
-   "ok": "2026-12-31T11:24-03:00",
+   "ok": "2026-12-31T12:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1620,9 +1620,9 @@
   },
   "estacao": {
    "ok": "2026-12-31T11:48-03:00",
-   "falhas": 0,
-   "fora_desde": null,
-   "erro": null
+   "falhas": 1,
+   "fora_desde": "2026-12-31T12:24-03:00",
+   "erro": "URLError: <urlopen error timed out>"
   },
   "previsao_inmet": {
    "ok": "2026-12-31T11:48-03:00",
@@ -1631,7 +1631,7 @@
    "erro": null
   },
   "metar": {
-   "ok": "2026-12-31T11:48-03:00",
+   "ok": "2026-12-31T12:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1643,25 +1643,25 @@
    "erro": null
   },
   "agua": {
-   "ok": "2026-12-31T11:24-03:00",
+   "ok": "2026-12-31T12:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "idap": {
-   "ok": "2026-12-31T11:48-03:00",
+   "ok": "2026-12-31T12:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "inmet": {
    "ok": "2026-12-31T11:48-03:00",
-   "falhas": 0,
-   "fora_desde": null,
-   "erro": null
+   "falhas": 1,
+   "fora_desde": "2026-12-31T12:24-03:00",
+   "erro": "URLError: <urlopen error timed out>"
   },
   "marinha": {
-   "ok": "2026-12-31T11:57-03:00",
+   "ok": "2026-12-31T12:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
