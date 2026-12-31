@@ -1,16 +1,18 @@
 {
  "fontes": {
   "boias:ilha-do-pai": {
-   "tentou": "2026-12-31T17:48-03:00",
+   "tentou": "2026-12-31T18:19-03:00",
    "ok": "2026-12-31T17:48-03:00",
-   "falhas": 0,
-   "erro": null
+   "falhas": 1,
+   "erro": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+   "fora_desde": "2026-12-31T18:19-03:00"
   },
   "boias:rj-4": {
-   "tentou": "2026-12-31T17:48-03:00",
+   "tentou": "2026-12-31T18:19-03:00",
    "ok": "2026-12-31T17:48-03:00",
-   "falhas": 0,
-   "erro": null
+   "falhas": 1,
+   "erro": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+   "fora_desde": "2026-12-31T18:19-03:00"
   },
   "noaa": {
    "tentou": "2026-12-31T17:24-03:00",
@@ -43,10 +45,11 @@
    "erro": null
   },
   "estacao": {
-   "tentou": "2026-12-31T17:48-03:00",
+   "tentou": "2026-12-31T18:19-03:00",
    "ok": "2026-12-31T17:48-03:00",
-   "falhas": 0,
-   "erro": null
+   "falhas": 1,
+   "erro": "URLError: <urlopen error timed out>",
+   "fora_desde": "2026-12-31T18:19-03:00"
   },
   "previsao_inmet": {
    "tentou": "2026-12-31T17:48-03:00",
@@ -55,8 +58,8 @@
    "erro": null
   },
   "metar": {
-   "tentou": "2026-12-31T17:48-03:00",
-   "ok": "2026-12-31T17:48-03:00",
+   "tentou": "2026-12-31T18:19-03:00",
+   "ok": "2026-12-31T18:19-03:00",
    "falhas": 0,
    "erro": null
   },
@@ -73,20 +76,21 @@
    "ok": "2026-12-31T17:24-03:00"
   },
   "idap": {
-   "tentou": "2026-12-31T17:48-03:00",
-   "ok": "2026-12-31T17:48-03:00",
+   "tentou": "2026-12-31T18:19-03:00",
+   "ok": "2026-12-31T18:19-03:00",
    "falhas": 0,
    "erro": null
   },
   "inmet": {
-   "tentou": "2026-12-31T17:48-03:00",
+   "tentou": "2026-12-31T18:19-03:00",
    "ok": "2026-12-31T17:48-03:00",
-   "falhas": 0,
-   "erro": null
+   "falhas": 1,
+   "erro": "URLError: <urlopen error timed out>",
+   "fora_desde": "2026-12-31T18:19-03:00"
   },
   "marinha": {
-   "tentou": "2026-12-31T17:24-03:00",
-   "ok": "2026-12-31T17:24-03:00",
+   "tentou": "2026-12-31T18:19-03:00",
+   "ok": "2026-12-31T18:19-03:00",
    "falhas": 0,
    "erro": null
   }
@@ -7387,12 +7391,12 @@
    "minima": 26.0
   },
   "metar": {
-   "hora": "2026-12-31T17:00-03:00",
+   "hora": "2026-12-31T18:00-03:00",
    "fonte": "METAR, aeroporto Santos Dumont",
-   "temp": 33,
+   "temp": 32,
    "vento": {
     "kmh": 19,
-    "direcao": 170.0
+    "direcao": 180.0
    }
   },
   "open-meteo-tempo": {
@@ -8418,21 +8422,6 @@
    "orientacao": "A Defesa Civil alerta para os seguintes cuidados a serem tomados: crianças, idosos e animais de estimação precisam de cuidado redobrado; mantenha-se em locais frescos; beba bastante água e evite ficar exposto ao sol nos horários mais quentes do dia; opte por refeições leves e alimentos ricos em água, como frutas, verduras e legumes; use roupas leves e claras, aplique protetor solar, utilize chapéu ou sombrinha e procure permanecer na sombra sempre que possível.",
    "url": null,
    "rotulo": "Alerta"
-  },
-  {
-   "id": "idap-206674/2026",
-   "fonte": "Defesa Civil de Niterói",
-   "tipo": "umidade",
-   "nivel": null,
-   "gravidade": 1,
-   "inicio": "2026-12-31T08:45-03:00",
-   "fim": "2026-12-31T18:00-03:00",
-   "emitido": "2026-12-31T08:45-03:00",
-   "titulo": "Alerta de baixa umidade relativa do ar para esta quinta-feira (31/12). Consuma bastante agua e evite exposicao ao sol. Emergencia, 199.",
-   "texto": "Centro de Monitoramento e Operações da Defesa Civil de Niterói informa: Nesta quinta-feira (31/12), houve registro de baixa umidade relativa do ar (47,8%). A previsão é que essa condição permaneça, com valores próximos a 30%, no final da manhã e período da tarde.",
-   "orientacao": "A Defesa Civil alerta para os seguintes cuidados a serem tomados: evitar exercícios físicos ao ar livre até as 17 horas; umidificar o ambiente através de vaporizadores, toalhas molhadas, recipientes com água, etc; sempre que possível permanecer em locais protegidos do sol, em áreas vegetadas, etc; consumir bastante água.",
-   "url": null,
-   "rotulo": "Atenção"
   },
   {
    "id": "inmet-56942",

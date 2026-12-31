@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizado": "2026-12-31T17:48-03:00",
+ "atualizado": "2026-12-31T18:19-03:00",
  "veredito_publicado": false,
  "condicao": "calor",
  "textos": {
@@ -1458,21 +1458,6 @@
     "rotulo": "Alerta"
    },
    {
-    "id": "idap-206674/2026",
-    "fonte": "Defesa Civil de Niterói",
-    "tipo": "umidade",
-    "nivel": null,
-    "gravidade": 1,
-    "inicio": "2026-12-31T08:45-03:00",
-    "fim": "2026-12-31T18:00-03:00",
-    "emitido": "2026-12-31T08:45-03:00",
-    "titulo": "Alerta de baixa umidade relativa do ar para esta quinta-feira (31/12). Consuma bastante agua e evite exposicao ao sol. Emergencia, 199.",
-    "texto": "Centro de Monitoramento e Operações da Defesa Civil de Niterói informa: Nesta quinta-feira (31/12), houve registro de baixa umidade relativa do ar (47,8%). A previsão é que essa condição permaneça, com valores próximos a 30%, no final da manhã e período da tarde.",
-    "orientacao": "A Defesa Civil alerta para os seguintes cuidados a serem tomados: evitar exercícios físicos ao ar livre até as 17 horas; umidificar o ambiente através de vaporizadores, toalhas molhadas, recipientes com água, etc; sempre que possível permanecer em locais protegidos do sol, em áreas vegetadas, etc; consumir bastante água.",
-    "url": null,
-    "rotulo": "Atenção"
-   },
-   {
     "id": "inmet-56942",
     "fonte": "INMET",
     "tipo": "chuva",
@@ -1493,15 +1478,15 @@
  "fontes": {
   "boias:ilha-do-pai": {
    "ok": "2026-12-31T17:48-03:00",
-   "falhas": 0,
-   "fora_desde": null,
-   "erro": null
+   "falhas": 1,
+   "fora_desde": "2026-12-31T18:19-03:00",
+   "erro": "URLError: <urlopen error [Errno 101] Network is unreachable>"
   },
   "boias:rj-4": {
    "ok": "2026-12-31T17:48-03:00",
-   "falhas": 0,
-   "fora_desde": null,
-   "erro": null
+   "falhas": 1,
+   "fora_desde": "2026-12-31T18:19-03:00",
+   "erro": "URLError: <urlopen error [Errno 101] Network is unreachable>"
   },
   "noaa": {
    "ok": "2026-12-31T17:24-03:00",
@@ -1535,9 +1520,9 @@
   },
   "estacao": {
    "ok": "2026-12-31T17:48-03:00",
-   "falhas": 0,
-   "fora_desde": null,
-   "erro": null
+   "falhas": 1,
+   "fora_desde": "2026-12-31T18:19-03:00",
+   "erro": "URLError: <urlopen error timed out>"
   },
   "previsao_inmet": {
    "ok": "2026-12-31T17:48-03:00",
@@ -1546,7 +1531,7 @@
    "erro": null
   },
   "metar": {
-   "ok": "2026-12-31T17:48-03:00",
+   "ok": "2026-12-31T18:19-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1564,19 +1549,19 @@
    "erro": null
   },
   "idap": {
-   "ok": "2026-12-31T17:48-03:00",
+   "ok": "2026-12-31T18:19-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "inmet": {
    "ok": "2026-12-31T17:48-03:00",
-   "falhas": 0,
-   "fora_desde": null,
-   "erro": null
+   "falhas": 1,
+   "fora_desde": "2026-12-31T18:19-03:00",
+   "erro": "URLError: <urlopen error timed out>"
   },
   "marinha": {
-   "ok": "2026-12-31T17:24-03:00",
+   "ok": "2026-12-31T18:19-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
