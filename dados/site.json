@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizado": "2027-01-01T14:46-03:00",
+ "atualizado": "2027-01-01T15:00-03:00",
  "veredito_publicado": false,
  "condicao": "calor",
  "textos": {
@@ -21,22 +21,22 @@
  },
  "nota": null,
  "mar": {
-  "altura": 0.85,
+  "altura": 0.83,
   "periodo": 6.56,
-  "direcao": 125.52,
+  "direcao": 122.16,
   "swell": {
    "altura": 0.42,
    "periodo": 11.13,
-   "direcao": 137.65,
+   "direcao": 129.08,
    "rumo": "SE"
   },
   "vaga": {
-   "altura": 0.74,
+   "altura": 0.72,
    "periodo": 6.56,
-   "direcao": 103.5,
+   "direcao": 100.38,
    "rumo": "E"
   },
-  "hora": "2027-01-01T14:30-03:00",
+  "hora": "2027-01-01T14:50-03:00",
   "tipo": "medido",
   "fonte": "ilha-do-pai",
   "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -44,8 +44,8 @@
   "reserva": false,
   "rumo": "SE",
   "tamanho": "pequeno",
-  "energia": 454,
-  "potencia": 2.3
+  "energia": 433,
+  "potencia": 2.2
  },
  "vento": {
   "kmh": 9,
@@ -1462,13 +1462,13 @@
  },
  "fontes": {
   "boias:ilha-do-pai": {
-   "ok": "2027-01-01T14:46-03:00",
+   "ok": "2027-01-01T15:00-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "boias:rj-4": {
-   "ok": "2027-01-01T14:46-03:00",
+   "ok": "2027-01-01T15:00-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1504,7 +1504,7 @@
    "erro": null
   },
   "estacao": {
-   "ok": "2027-01-01T14:46-03:00",
+   "ok": "2027-01-01T15:00-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1516,7 +1516,7 @@
    "erro": null
   },
   "metar": {
-   "ok": "2027-01-01T14:46-03:00",
+   "ok": "2027-01-01T15:00-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1534,19 +1534,19 @@
    "erro": null
   },
   "idap": {
-   "ok": "2027-01-01T14:46-03:00",
+   "ok": "2027-01-01T15:00-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "inmet": {
-   "ok": "2027-01-01T14:46-03:00",
+   "ok": "2027-01-01T15:00-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "marinha": {
-   "ok": "2027-01-01T14:24-03:00",
+   "ok": "2027-01-01T15:00-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1564,22 +1564,22 @@
  },
  "boias": [
   {
-   "altura": 0.85,
+   "altura": 0.83,
    "periodo": 6.56,
-   "direcao": 125.52,
+   "direcao": 122.16,
    "swell": {
     "altura": 0.42,
     "periodo": 11.13,
-    "direcao": 137.65,
+    "direcao": 129.08,
     "rumo": "SE"
    },
    "vaga": {
-    "altura": 0.74,
+    "altura": 0.72,
     "periodo": 6.56,
-    "direcao": 103.5,
+    "direcao": 100.38,
     "rumo": "E"
    },
-   "hora": "2027-01-01T14:30-03:00",
+   "hora": "2027-01-01T14:50-03:00",
    "tipo": "medido",
    "fonte": "ilha-do-pai",
    "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -1778,6 +1778,10 @@
     [
      "2027-01-01T14:00-03:00",
      0.91
+    ],
+    [
+     "2027-01-01T15:00-03:00",
+     0.83
     ]
    ],
    "curto": "Ilha do Pai",
@@ -1785,10 +1789,6 @@
    "lugar": "Mar aberto em frente a Niterói, a uns 6 km da praia",
    "rumo": "SE",
    "previsto": [
-    [
-     "2026-12-30T15:00-03:00",
-     1.24
-    ],
     [
      "2026-12-30T18:00-03:00",
      1.49
