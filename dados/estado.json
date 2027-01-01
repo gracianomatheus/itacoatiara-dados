@@ -1,26 +1,26 @@
 {
  "fontes": {
   "boias:ilha-do-pai": {
-   "tentou": "2027-01-01T05:48-03:00",
-   "ok": "2027-01-01T05:48-03:00",
+   "tentou": "2027-01-01T06:24-03:00",
+   "ok": "2027-01-01T06:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "boias:rj-4": {
-   "tentou": "2027-01-01T05:48-03:00",
-   "ok": "2027-01-01T05:48-03:00",
+   "tentou": "2027-01-01T06:24-03:00",
+   "ok": "2027-01-01T06:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "noaa": {
-   "tentou": "2027-01-01T05:24-03:00",
-   "ok": "2027-01-01T05:24-03:00",
+   "tentou": "2027-01-01T06:24-03:00",
+   "ok": "2027-01-01T06:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "gfs": {
-   "tentou": "2027-01-01T05:24-03:00",
-   "ok": "2027-01-01T05:24-03:00",
+   "tentou": "2027-01-01T06:24-03:00",
+   "ok": "2027-01-01T06:24-03:00",
    "falhas": 0,
    "erro": null
   },
@@ -43,8 +43,8 @@
    "erro": null
   },
   "estacao": {
-   "tentou": "2027-01-01T05:48-03:00",
-   "ok": "2027-01-01T05:48-03:00",
+   "tentou": "2027-01-01T06:24-03:00",
+   "ok": "2027-01-01T06:24-03:00",
    "falhas": 0,
    "erro": null
   },
@@ -55,8 +55,8 @@
    "erro": null
   },
   "metar": {
-   "tentou": "2027-01-01T05:48-03:00",
-   "ok": "2027-01-01T05:48-03:00",
+   "tentou": "2027-01-01T06:24-03:00",
+   "ok": "2027-01-01T06:24-03:00",
    "falhas": 0,
    "erro": null
   },
@@ -67,47 +67,47 @@
    "erro": null
   },
   "agua": {
-   "tentou": "2027-01-01T05:24-03:00",
+   "tentou": "2027-01-01T06:24-03:00",
    "erro": null,
    "falhas": 0,
-   "ok": "2027-01-01T05:24-03:00"
+   "ok": "2027-01-01T06:24-03:00"
   },
   "idap": {
-   "tentou": "2027-01-01T05:48-03:00",
-   "ok": "2027-01-01T05:48-03:00",
+   "tentou": "2027-01-01T06:24-03:00",
+   "ok": "2027-01-01T06:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "inmet": {
-   "tentou": "2027-01-01T05:48-03:00",
-   "ok": "2027-01-01T05:48-03:00",
+   "tentou": "2027-01-01T06:24-03:00",
+   "ok": "2027-01-01T06:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "marinha": {
-   "tentou": "2027-01-01T05:48-03:00",
+   "tentou": "2027-01-01T06:24-03:00",
    "ok": "2026-12-31T20:24-03:00",
-   "falhas": 19,
+   "falhas": 20,
    "erro": "FonteFalhou: pagina da Marinha sem nenhum aviso: o formato pode ter mudado",
    "fora_desde": "2026-12-31T21:24-03:00"
   }
  },
  "cache": {
   "boias:ilha-do-pai": {
-   "altura": 0.95,
-   "periodo": 9.85,
-   "direcao": 123.54,
+   "altura": 0.94,
+   "periodo": 6.4,
+   "direcao": 121.4,
    "swell": {
-    "altura": 0.44,
-    "periodo": 10.24,
-    "direcao": 142.51
+    "altura": 0.45,
+    "periodo": 12.19,
+    "direcao": 133.04
    },
    "vaga": {
-    "altura": 0.85,
-    "periodo": 9.85,
-    "direcao": 139.48
+    "altura": 0.82,
+    "periodo": 6.4,
+    "direcao": 121.87
    },
-   "hora": "2027-01-01T05:30-03:00",
+   "hora": "2027-01-01T06:00-03:00",
    "tipo": "medido",
    "fonte": "ilha-do-pai",
    "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -7343,15 +7343,15 @@
    }
   },
   "estacao": {
-   "temp": 29,
-   "umidade": 73.0,
-   "indice": 33,
+   "temp": 28,
+   "umidade": 77.0,
+   "indice": 32,
    "chuva": 0.0,
-   "hora": "2027-01-01T05:00-03:00",
+   "hora": "2027-01-01T06:00-03:00",
    "fonte": "INMET, estação Niterói",
    "vento": {
-    "kmh": 4,
-    "direcao": 233.0
+    "kmh": 5,
+    "direcao": 254.0
    }
   },
   "previsao_inmet": {
@@ -7360,12 +7360,12 @@
    "minima": 26.0
   },
   "metar": {
-   "hora": "2027-01-01T05:00-03:00",
+   "hora": "2027-01-01T06:00-03:00",
    "fonte": "METAR, aeroporto Santos Dumont",
    "temp": 28,
    "vento": {
-    "kmh": 4,
-    "direcao": null
+    "kmh": 13,
+    "direcao": 60.0
    }
   },
   "open-meteo-tempo": {
@@ -7448,20 +7448,20 @@
  },
  "paineis": {
   "ilha-do-pai": {
-   "altura": 0.95,
-   "periodo": 9.85,
-   "direcao": 123.54,
+   "altura": 0.94,
+   "periodo": 6.4,
+   "direcao": 121.4,
    "swell": {
-    "altura": 0.44,
-    "periodo": 10.24,
-    "direcao": 142.51
+    "altura": 0.45,
+    "periodo": 12.19,
+    "direcao": 133.04
    },
    "vaga": {
-    "altura": 0.85,
-    "periodo": 9.85,
-    "direcao": 139.48
+    "altura": 0.82,
+    "periodo": 6.4,
+    "direcao": 121.87
    },
-   "hora": "2027-01-01T05:30-03:00",
+   "hora": "2027-01-01T06:00-03:00",
    "tipo": "medido",
    "fonte": "ilha-do-pai",
    "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -7660,6 +7660,10 @@
     [
      "2027-01-01T05:00-03:00",
      0.87
+    ],
+    [
+     "2027-01-01T06:00-03:00",
+     0.94
     ]
    ],
    "curto": "Ilha do Pai",
@@ -8013,6 +8017,10 @@
    ],
    "1798783200": [
     0.88,
+    0
+   ],
+   "1798794000": [
+    0.94,
     0
    ]
   },
@@ -8376,7 +8384,8 @@
   "2027-01-01T02:00-03:00": 0.0,
   "2027-01-01T03:00-03:00": 0.0,
   "2027-01-01T04:00-03:00": 0.0,
-  "2027-01-01T05:00-03:00": 0.0
+  "2027-01-01T05:00-03:00": 0.0,
+  "2027-01-01T06:00-03:00": 0.0
  },
  "avisos": [
   {
