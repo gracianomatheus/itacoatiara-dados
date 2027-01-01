@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizado": "2027-01-01T16:24-03:00",
+ "atualizado": "2027-01-01T16:48-03:00",
  "veredito_publicado": false,
  "condicao": "calor",
  "textos": {
@@ -23,20 +23,20 @@
  "mar": {
   "altura": 0.82,
   "periodo": 6.74,
-  "direcao": 124.49,
+  "direcao": 121.53,
   "swell": {
    "altura": 0.42,
    "periodo": 11.13,
-   "direcao": 143.48,
+   "direcao": 130.11,
    "rumo": "SE"
   },
   "vaga": {
-   "altura": 0.71,
+   "altura": 0.7,
    "periodo": 6.74,
-   "direcao": 109.99,
+   "direcao": 110.49,
    "rumo": "E"
   },
-  "hora": "2027-01-01T16:10-03:00",
+  "hora": "2027-01-01T16:20-03:00",
   "tipo": "medido",
   "fonte": "ilha-do-pai",
   "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -1462,13 +1462,13 @@
  },
  "fontes": {
   "boias:ilha-do-pai": {
-   "ok": "2027-01-01T16:24-03:00",
+   "ok": "2027-01-01T16:48-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "boias:rj-4": {
-   "ok": "2027-01-01T16:24-03:00",
+   "ok": "2027-01-01T16:48-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1504,7 +1504,7 @@
    "erro": null
   },
   "estacao": {
-   "ok": "2027-01-01T16:24-03:00",
+   "ok": "2027-01-01T16:48-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1516,7 +1516,7 @@
    "erro": null
   },
   "metar": {
-   "ok": "2027-01-01T16:24-03:00",
+   "ok": "2027-01-01T16:48-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1528,19 +1528,19 @@
    "erro": null
   },
   "agua": {
-   "ok": "2027-01-01T15:48-03:00",
+   "ok": "2027-01-01T16:48-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "idap": {
-   "ok": "2027-01-01T16:24-03:00",
+   "ok": "2027-01-01T16:48-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "inmet": {
-   "ok": "2027-01-01T16:24-03:00",
+   "ok": "2027-01-01T16:48-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1566,20 +1566,20 @@
   {
    "altura": 0.82,
    "periodo": 6.74,
-   "direcao": 124.49,
+   "direcao": 121.53,
    "swell": {
     "altura": 0.42,
     "periodo": 11.13,
-    "direcao": 143.48,
+    "direcao": 130.11,
     "rumo": "SE"
    },
    "vaga": {
-    "altura": 0.71,
+    "altura": 0.7,
     "periodo": 6.74,
-    "direcao": 109.99,
+    "direcao": 110.49,
     "rumo": "E"
    },
-   "hora": "2027-01-01T16:10-03:00",
+   "hora": "2027-01-01T16:20-03:00",
    "tipo": "medido",
    "fonte": "ilha-do-pai",
    "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -1587,10 +1587,6 @@
    "vento": null,
    "chave": "ilha-do-pai",
    "serie": [
-    [
-     "2026-12-30T16:00-03:00",
-     1.1
-    ],
     [
      "2026-12-30T17:00-03:00",
      1.15
@@ -1852,6 +1848,10 @@
     [
      "2027-01-01T15:00-03:00",
      0.87
+    ],
+    [
+     "2027-01-01T18:00-03:00",
+     0.87
     ]
    ]
   },
@@ -1874,10 +1874,6 @@
    },
    "chave": "rj-4",
    "serie": [
-    [
-     "2026-12-30T16:00-03:00",
-     0.87
-    ],
     [
      "2026-12-30T18:00-03:00",
      0.87

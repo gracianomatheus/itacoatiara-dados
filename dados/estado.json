@@ -1,14 +1,14 @@
 {
  "fontes": {
   "boias:ilha-do-pai": {
-   "tentou": "2027-01-01T16:24-03:00",
-   "ok": "2027-01-01T16:24-03:00",
+   "tentou": "2027-01-01T16:48-03:00",
+   "ok": "2027-01-01T16:48-03:00",
    "falhas": 0,
    "erro": null
   },
   "boias:rj-4": {
-   "tentou": "2027-01-01T16:24-03:00",
-   "ok": "2027-01-01T16:24-03:00",
+   "tentou": "2027-01-01T16:48-03:00",
+   "ok": "2027-01-01T16:48-03:00",
    "falhas": 0,
    "erro": null
   },
@@ -43,8 +43,8 @@
    "erro": null
   },
   "estacao": {
-   "tentou": "2027-01-01T16:24-03:00",
-   "ok": "2027-01-01T16:24-03:00",
+   "tentou": "2027-01-01T16:48-03:00",
+   "ok": "2027-01-01T16:48-03:00",
    "falhas": 0,
    "erro": null
   },
@@ -55,8 +55,8 @@
    "erro": null
   },
   "metar": {
-   "tentou": "2027-01-01T16:24-03:00",
-   "ok": "2027-01-01T16:24-03:00",
+   "tentou": "2027-01-01T16:48-03:00",
+   "ok": "2027-01-01T16:48-03:00",
    "falhas": 0,
    "erro": null
   },
@@ -67,20 +67,20 @@
    "erro": null
   },
   "agua": {
-   "tentou": "2027-01-01T15:48-03:00",
+   "tentou": "2027-01-01T16:48-03:00",
    "erro": null,
    "falhas": 0,
-   "ok": "2027-01-01T15:48-03:00"
+   "ok": "2027-01-01T16:48-03:00"
   },
   "idap": {
-   "tentou": "2027-01-01T16:24-03:00",
-   "ok": "2027-01-01T16:24-03:00",
+   "tentou": "2027-01-01T16:48-03:00",
+   "ok": "2027-01-01T16:48-03:00",
    "falhas": 0,
    "erro": null
   },
   "inmet": {
-   "tentou": "2027-01-01T16:24-03:00",
-   "ok": "2027-01-01T16:24-03:00",
+   "tentou": "2027-01-01T16:48-03:00",
+   "ok": "2027-01-01T16:48-03:00",
    "falhas": 0,
    "erro": null
   },
@@ -95,18 +95,18 @@
   "boias:ilha-do-pai": {
    "altura": 0.82,
    "periodo": 6.74,
-   "direcao": 124.49,
+   "direcao": 121.53,
    "swell": {
     "altura": 0.42,
     "periodo": 11.13,
-    "direcao": 143.48
+    "direcao": 130.11
    },
    "vaga": {
-    "altura": 0.71,
+    "altura": 0.7,
     "periodo": 6.74,
-    "direcao": 109.99
+    "direcao": 110.49
    },
-   "hora": "2027-01-01T16:10-03:00",
+   "hora": "2027-01-01T16:20-03:00",
    "tipo": "medido",
    "fonte": "ilha-do-pai",
    "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -7466,18 +7466,18 @@
   "ilha-do-pai": {
    "altura": 0.82,
    "periodo": 6.74,
-   "direcao": 124.49,
+   "direcao": 121.53,
    "swell": {
     "altura": 0.42,
     "periodo": 11.13,
-    "direcao": 143.48
+    "direcao": 130.11
    },
    "vaga": {
-    "altura": 0.71,
+    "altura": 0.7,
     "periodo": 6.74,
-    "direcao": 109.99
+    "direcao": 110.49
    },
-   "hora": "2027-01-01T16:10-03:00",
+   "hora": "2027-01-01T16:20-03:00",
    "tipo": "medido",
    "fonte": "ilha-do-pai",
    "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -7485,10 +7485,6 @@
    "vento": null,
    "chave": "ilha-do-pai",
    "serie": [
-    [
-     "2026-12-30T16:00-03:00",
-     1.1
-    ],
     [
      "2026-12-30T17:00-03:00",
      1.15
@@ -7703,10 +7699,6 @@
    },
    "chave": "rj-4",
    "serie": [
-    [
-     "2026-12-30T16:00-03:00",
-     0.87
-    ],
     [
      "2026-12-30T18:00-03:00",
      0.87
