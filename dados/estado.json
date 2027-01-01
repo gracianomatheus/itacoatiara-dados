@@ -1,32 +1,32 @@
 {
  "fontes": {
   "boias:ilha-do-pai": {
-   "tentou": "2026-12-31T20:48-03:00",
-   "ok": "2026-12-31T20:48-03:00",
+   "tentou": "2026-12-31T21:24-03:00",
+   "ok": "2026-12-31T21:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "boias:rj-4": {
-   "tentou": "2026-12-31T20:48-03:00",
-   "ok": "2026-12-31T20:48-03:00",
+   "tentou": "2026-12-31T21:24-03:00",
+   "ok": "2026-12-31T21:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "noaa": {
-   "tentou": "2026-12-31T20:24-03:00",
-   "ok": "2026-12-31T20:24-03:00",
+   "tentou": "2026-12-31T21:24-03:00",
+   "ok": "2026-12-31T21:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "gfs": {
-   "tentou": "2026-12-31T20:24-03:00",
-   "ok": "2026-12-31T20:24-03:00",
+   "tentou": "2026-12-31T21:24-03:00",
+   "ok": "2026-12-31T21:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "ecmwf": {
-   "tentou": "2026-12-31T19:24-03:00",
-   "ok": "2026-12-31T19:24-03:00",
+   "tentou": "2026-12-31T21:24-03:00",
+   "ok": "2026-12-31T21:24-03:00",
    "falhas": 0,
    "erro": null
   },
@@ -43,8 +43,8 @@
    "erro": null
   },
   "estacao": {
-   "tentou": "2026-12-31T20:48-03:00",
-   "ok": "2026-12-31T20:48-03:00",
+   "tentou": "2026-12-31T21:24-03:00",
+   "ok": "2026-12-31T21:24-03:00",
    "falhas": 0,
    "erro": null
   },
@@ -55,8 +55,8 @@
    "erro": null
   },
   "metar": {
-   "tentou": "2026-12-31T20:48-03:00",
-   "ok": "2026-12-31T20:48-03:00",
+   "tentou": "2026-12-31T21:24-03:00",
+   "ok": "2026-12-31T21:24-03:00",
    "falhas": 0,
    "erro": null
   },
@@ -67,46 +67,47 @@
    "erro": null
   },
   "agua": {
-   "tentou": "2026-12-31T20:24-03:00",
+   "tentou": "2026-12-31T21:24-03:00",
    "erro": null,
    "falhas": 0,
-   "ok": "2026-12-31T20:24-03:00"
+   "ok": "2026-12-31T21:24-03:00"
   },
   "idap": {
-   "tentou": "2026-12-31T20:48-03:00",
-   "ok": "2026-12-31T20:48-03:00",
+   "tentou": "2026-12-31T21:24-03:00",
+   "ok": "2026-12-31T21:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "inmet": {
-   "tentou": "2026-12-31T20:48-03:00",
-   "ok": "2026-12-31T20:48-03:00",
+   "tentou": "2026-12-31T21:24-03:00",
+   "ok": "2026-12-31T21:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "marinha": {
-   "tentou": "2026-12-31T20:24-03:00",
+   "tentou": "2026-12-31T21:24-03:00",
    "ok": "2026-12-31T20:24-03:00",
-   "falhas": 0,
-   "erro": null
+   "falhas": 1,
+   "erro": "FonteFalhou: pagina da Marinha sem nenhum aviso: o formato pode ter mudado",
+   "fora_desde": "2026-12-31T21:24-03:00"
   }
  },
  "cache": {
   "boias:ilha-do-pai": {
-   "altura": 0.81,
+   "altura": 0.79,
    "periodo": 9.48,
-   "direcao": 127.43,
+   "direcao": 124.73,
    "swell": {
-    "altura": 0.44,
-    "periodo": 11.13,
-    "direcao": 137.2
+    "altura": 0.38,
+    "periodo": 11.64,
+    "direcao": 120.59
    },
    "vaga": {
-    "altura": 0.68,
+    "altura": 0.69,
     "periodo": 9.48,
-    "direcao": 122.86
+    "direcao": 132.94
    },
-   "hora": "2026-12-31T20:30-03:00",
+   "hora": "2026-12-31T21:00-03:00",
    "tipo": "medido",
    "fonte": "ilha-do-pai",
    "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -7322,15 +7323,15 @@
    }
   },
   "estacao": {
-   "temp": 34,
-   "umidade": 39.0,
-   "indice": 35,
+   "temp": 32,
+   "umidade": 52.0,
+   "indice": 34,
    "chuva": 0.0,
-   "hora": "2026-12-31T20:00-03:00",
+   "hora": "2026-12-31T21:00-03:00",
    "fonte": "INMET, estação Niterói",
    "vento": {
-    "kmh": 4,
-    "direcao": 253.0
+    "kmh": 3,
+    "direcao": 333.0
    }
   },
   "previsao_inmet": {
@@ -7339,12 +7340,12 @@
    "minima": 26.0
   },
   "metar": {
-   "hora": "2026-12-31T20:00-03:00",
+   "hora": "2026-12-31T21:00-03:00",
    "fonte": "METAR, aeroporto Santos Dumont",
-   "temp": 29,
+   "temp": 30,
    "vento": {
-    "kmh": 7,
-    "direcao": 170.0
+    "kmh": 6,
+    "direcao": null
    }
   },
   "open-meteo-tempo": {
@@ -7359,34 +7360,6 @@
    "chuva24": 0.0
   },
   "idap": [
-   {
-    "id": "idap-206674/2026",
-    "fonte": "Defesa Civil de Niterói",
-    "tipo": "umidade",
-    "nivel": null,
-    "gravidade": 1,
-    "inicio": "2026-12-31T08:45-03:00",
-    "fim": "2026-12-31T18:00-03:00",
-    "emitido": "2026-12-31T08:45-03:00",
-    "titulo": "Alerta de baixa umidade relativa do ar para esta quinta-feira (31/12). Consuma bastante agua e evite exposicao ao sol. Emergencia, 199.",
-    "texto": "Centro de Monitoramento e Operações da Defesa Civil de Niterói informa: Nesta quinta-feira (31/12), houve registro de baixa umidade relativa do ar (47,8%). A previsão é que essa condição permaneça, com valores próximos a 30%, no final da manhã e período da tarde.",
-    "orientacao": "A Defesa Civil alerta para os seguintes cuidados a serem tomados: evitar exercícios físicos ao ar livre até as 17 horas; umidificar o ambiente através de vaporizadores, toalhas molhadas, recipientes com água, etc; sempre que possível permanecer em locais protegidos do sol, em áreas vegetadas, etc; consumir bastante água.",
-    "url": null
-   },
-   {
-    "id": "idap-206676/2026",
-    "fonte": "Defesa Civil de Niterói",
-    "tipo": "calor",
-    "nivel": 3,
-    "gravidade": 2,
-    "inicio": "2026-12-31T09:12-03:00",
-    "fim": "2026-12-31T21:00-03:00",
-    "emitido": "2026-12-31T09:12-03:00",
-    "titulo": "Permanencia do Nivel 3 de calor nesta quinta-feira (31/12). Consuma bastante agua e evite exposicao ao sol. Em caso de emergencia, 199.",
-    "texto": "Centro de Monitoramento e Operações da Defesa Civil de Niterói informa: Devido aos registros de temperatura do ar elevados e umidade relativa nos últimos dias, permenece o Nível 3 de Calor na cidade de Niterói.",
-    "orientacao": "A Defesa Civil alerta para os seguintes cuidados a serem tomados: crianças, idosos e animais de estimação precisam de cuidado redobrado; mantenha-se em locais frescos; beba bastante água e evite ficar exposto ao sol nos horários mais quentes do dia; opte por refeições leves e alimentos ricos em água, como frutas, verduras e legumes; use roupas leves e claras, aplique protetor solar, utilize chapéu ou sombrinha e procure permanecer na sombra sempre que possível.",
-    "url": null
-   },
    {
     "id": "idap-206693/2026",
     "fonte": "Defesa Civil de Niterói",
@@ -7452,38 +7425,38 @@
    "origem": "boletim do INEA"
   },
   "boias:rj-4": {
-   "altura": 0.61,
-   "periodo": 11.1,
-   "direcao": 125.785,
+   "altura": 0.66,
+   "periodo": 11.8,
+   "direcao": 128.285,
    "swell": null,
    "vaga": null,
-   "hora": "2026-12-31T20:21-03:00",
+   "hora": "2026-12-31T20:51-03:00",
    "tipo": "medido",
    "fonte": "rj-4",
    "fonte_txt": "boia RJ-4, perto de Copacabana (SiMCosta)",
-   "temp_agua": 24.39,
+   "temp_agua": 24.59,
    "vento": {
-    "kmh": 9,
-    "direcao": 252.985
+    "kmh": 8,
+    "direcao": 222.985
    }
   }
  },
  "paineis": {
   "ilha-do-pai": {
-   "altura": 0.81,
+   "altura": 0.79,
    "periodo": 9.48,
-   "direcao": 127.43,
+   "direcao": 124.73,
    "swell": {
-    "altura": 0.44,
-    "periodo": 11.13,
-    "direcao": 137.2
+    "altura": 0.38,
+    "periodo": 11.64,
+    "direcao": 120.59
    },
    "vaga": {
-    "altura": 0.68,
+    "altura": 0.69,
     "periodo": 9.48,
-    "direcao": 122.86
+    "direcao": 132.94
    },
-   "hora": "2026-12-31T20:30-03:00",
+   "hora": "2026-12-31T21:00-03:00",
    "tipo": "medido",
    "fonte": "ilha-do-pai",
    "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -7682,6 +7655,10 @@
     [
      "2026-12-31T20:00-03:00",
      0.77
+    ],
+    [
+     "2026-12-31T21:00-03:00",
+     0.79
     ]
    ],
    "curto": "Ilha do Pai",
@@ -7689,19 +7666,19 @@
    "lugar": "Mar aberto em frente a Niterói, a uns 6 km da praia"
   },
   "rj-4": {
-   "altura": 0.61,
-   "periodo": 11.1,
-   "direcao": 125.785,
+   "altura": 0.66,
+   "periodo": 11.8,
+   "direcao": 128.285,
    "swell": null,
    "vaga": null,
-   "hora": "2026-12-31T20:21-03:00",
+   "hora": "2026-12-31T20:51-03:00",
    "tipo": "medido",
    "fonte": "rj-4",
    "fonte_txt": "boia RJ-4, perto de Copacabana (SiMCosta)",
-   "temp_agua": 24.39,
+   "temp_agua": 24.59,
    "vento": {
-    "kmh": 9,
-    "direcao": 252.985
+    "kmh": 8,
+    "direcao": 222.985
    },
    "chave": "rj-4",
    "serie": [
@@ -7888,6 +7865,10 @@
     [
      "2026-12-31T20:00-03:00",
      0.62
+    ],
+    [
+     "2026-12-31T21:00-03:00",
+     0.66
     ]
    ],
    "curto": "Copacabana",
@@ -8023,6 +8004,10 @@
    ],
    "1798750800": [
     0.78,
+    0
+   ],
+   "1798761600": [
+    0.79,
     0
    ]
   },
@@ -8357,7 +8342,8 @@
   "2026-12-31T17:00-03:00": 0.0,
   "2026-12-31T18:00-03:00": 0.0,
   "2026-12-31T19:00-03:00": 0.0,
-  "2026-12-31T20:00-03:00": 0.0
+  "2026-12-31T20:00-03:00": 0.0,
+  "2026-12-31T21:00-03:00": 0.0
  },
  "avisos": [
   {
