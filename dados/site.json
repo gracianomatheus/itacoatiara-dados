@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizado": "2027-01-01T11:48-03:00",
+ "atualizado": "2027-01-01T12:24-03:00",
  "veredito_publicado": false,
  "condicao": "calor",
  "textos": {
@@ -16,27 +16,27 @@
   },
   "surfista": {
    "titulo": "MAR PEQUENO",
-   "frase": "Vaga de vento de leste, 0,8 m e 6 s. Vento sul de 10 km/h, do mar: mexe a onda. Calor extremo: evite das 10h às 16h."
+   "frase": "Vaga de vento de sudeste, 0,8 m e 10 s. Vento sul de 10 km/h, do mar: mexe a onda. Calor extremo: evite das 10h às 16h."
   }
  },
  "nota": null,
  "mar": {
   "altura": 0.89,
-  "periodo": 6.24,
-  "direcao": 119.44,
+  "periodo": 9.85,
+  "direcao": 120.34,
   "swell": {
-   "altura": 0.42,
-   "periodo": 11.64,
-   "direcao": 136.87,
+   "altura": 0.4,
+   "periodo": 11.13,
+   "direcao": 122.25,
    "rumo": "SE"
   },
   "vaga": {
    "altura": 0.79,
-   "periodo": 6.24,
-   "direcao": 108.68,
-   "rumo": "E"
+   "periodo": 9.85,
+   "direcao": 129.11,
+   "rumo": "SE"
   },
-  "hora": "2027-01-01T11:30-03:00",
+  "hora": "2027-01-01T12:00-03:00",
   "tipo": "medido",
   "fonte": "ilha-do-pai",
   "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -45,7 +45,7 @@
   "rumo": "SE",
   "tamanho": "pequeno",
   "energia": 498,
-  "potencia": 2.4
+  "potencia": 3.8
  },
  "vento": {
   "kmh": 10,
@@ -57,10 +57,10 @@
  },
  "tempo": {
   "temp": 34,
-  "indice": 39,
-  "hora": "2027-01-01T11:00-03:00",
+  "indice": 40,
+  "hora": "2027-01-01T12:00-03:00",
   "fonte": "INMET, estação Niterói",
-  "resumo": "Poucas nuvens"
+  "resumo": "Muitas nuvens com pancadas de chuva e trovoadas isoladas"
  },
  "chuva24": {
   "mm": 0.0,
@@ -1547,25 +1547,25 @@
  },
  "fontes": {
   "boias:ilha-do-pai": {
-   "ok": "2027-01-01T11:48-03:00",
+   "ok": "2027-01-01T12:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "boias:rj-4": {
-   "ok": "2027-01-01T11:48-03:00",
+   "ok": "2027-01-01T12:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "noaa": {
-   "ok": "2027-01-01T11:24-03:00",
+   "ok": "2027-01-01T12:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "gfs": {
-   "ok": "2027-01-01T11:24-03:00",
+   "ok": "2027-01-01T12:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1589,19 +1589,19 @@
    "erro": null
   },
   "estacao": {
-   "ok": "2027-01-01T11:48-03:00",
+   "ok": "2027-01-01T12:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "previsao_inmet": {
-   "ok": "2027-01-01T11:24-03:00",
+   "ok": "2027-01-01T12:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "metar": {
-   "ok": "2027-01-01T11:48-03:00",
+   "ok": "2027-01-01T12:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1619,19 +1619,19 @@
    "erro": null
   },
   "idap": {
-   "ok": "2027-01-01T11:48-03:00",
+   "ok": "2027-01-01T12:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "inmet": {
-   "ok": "2027-01-01T11:48-03:00",
+   "ok": "2027-01-01T12:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "marinha": {
-   "ok": "2027-01-01T11:24-03:00",
+   "ok": "2027-01-01T12:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1650,21 +1650,21 @@
  "boias": [
   {
    "altura": 0.89,
-   "periodo": 6.24,
-   "direcao": 119.44,
+   "periodo": 9.85,
+   "direcao": 120.34,
    "swell": {
-    "altura": 0.42,
-    "periodo": 11.64,
-    "direcao": 136.87,
+    "altura": 0.4,
+    "periodo": 11.13,
+    "direcao": 122.25,
     "rumo": "SE"
    },
    "vaga": {
     "altura": 0.79,
-    "periodo": 6.24,
-    "direcao": 108.68,
-    "rumo": "E"
+    "periodo": 9.85,
+    "direcao": 129.11,
+    "rumo": "SE"
    },
-   "hora": "2027-01-01T11:30-03:00",
+   "hora": "2027-01-01T12:00-03:00",
    "tipo": "medido",
    "fonte": "ilha-do-pai",
    "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -1863,6 +1863,10 @@
     [
      "2027-01-01T11:00-03:00",
      0.92
+    ],
+    [
+     "2027-01-01T12:00-03:00",
+     0.89
     ]
    ],
    "curto": "Ilha do Pai",
