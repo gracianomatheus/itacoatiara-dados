@@ -1,26 +1,26 @@
 {
  "fontes": {
   "boias:ilha-do-pai": {
-   "tentou": "2026-12-31T23:48-03:00",
-   "ok": "2026-12-31T23:48-03:00",
+   "tentou": "2027-01-01T00:24-03:00",
+   "ok": "2027-01-01T00:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "boias:rj-4": {
-   "tentou": "2026-12-31T23:48-03:00",
-   "ok": "2026-12-31T23:48-03:00",
+   "tentou": "2027-01-01T00:24-03:00",
+   "ok": "2027-01-01T00:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "noaa": {
-   "tentou": "2026-12-31T23:24-03:00",
-   "ok": "2026-12-31T23:24-03:00",
+   "tentou": "2027-01-01T00:24-03:00",
+   "ok": "2027-01-01T00:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "gfs": {
-   "tentou": "2026-12-31T23:24-03:00",
-   "ok": "2026-12-31T23:24-03:00",
+   "tentou": "2027-01-01T00:24-03:00",
+   "ok": "2027-01-01T00:24-03:00",
    "falhas": 0,
    "erro": null
   },
@@ -43,8 +43,8 @@
    "erro": null
   },
   "estacao": {
-   "tentou": "2026-12-31T23:48-03:00",
-   "ok": "2026-12-31T23:48-03:00",
+   "tentou": "2027-01-01T00:24-03:00",
+   "ok": "2027-01-01T00:24-03:00",
    "falhas": 0,
    "erro": null
   },
@@ -55,8 +55,8 @@
    "erro": null
   },
   "metar": {
-   "tentou": "2026-12-31T23:48-03:00",
-   "ok": "2026-12-31T23:48-03:00",
+   "tentou": "2027-01-01T00:24-03:00",
+   "ok": "2027-01-01T00:24-03:00",
    "falhas": 0,
    "erro": null
   },
@@ -67,47 +67,47 @@
    "erro": null
   },
   "agua": {
-   "tentou": "2026-12-31T23:24-03:00",
+   "tentou": "2027-01-01T00:24-03:00",
    "erro": null,
    "falhas": 0,
-   "ok": "2026-12-31T23:24-03:00"
+   "ok": "2027-01-01T00:24-03:00"
   },
   "idap": {
-   "tentou": "2026-12-31T23:48-03:00",
-   "ok": "2026-12-31T23:48-03:00",
+   "tentou": "2027-01-01T00:24-03:00",
+   "ok": "2027-01-01T00:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "inmet": {
-   "tentou": "2026-12-31T23:48-03:00",
-   "ok": "2026-12-31T23:48-03:00",
+   "tentou": "2027-01-01T00:24-03:00",
+   "ok": "2027-01-01T00:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "marinha": {
-   "tentou": "2026-12-31T23:48-03:00",
+   "tentou": "2027-01-01T00:24-03:00",
    "ok": "2026-12-31T20:24-03:00",
-   "falhas": 7,
+   "falhas": 8,
    "erro": "FonteFalhou: pagina da Marinha sem nenhum aviso: o formato pode ter mudado",
    "fora_desde": "2026-12-31T21:24-03:00"
   }
  },
  "cache": {
   "boias:ilha-do-pai": {
-   "altura": 0.87,
-   "periodo": 6.56,
-   "direcao": 126.95,
+   "altura": 0.91,
+   "periodo": 9.85,
+   "direcao": 133.06,
    "swell": {
-    "altura": 0.45,
-    "periodo": 11.64,
-    "direcao": 139.09
+    "altura": 0.52,
+    "periodo": 11.13,
+    "direcao": 143.15
    },
    "vaga": {
-    "altura": 0.75,
-    "periodo": 6.56,
-    "direcao": 127.35
+    "altura": 0.76,
+    "periodo": 9.85,
+    "direcao": 133.11
    },
-   "hora": "2026-12-31T23:30-03:00",
+   "hora": "2027-01-01T00:00-03:00",
    "tipo": "medido",
    "fonte": "ilha-do-pai",
    "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -7323,15 +7323,15 @@
    }
   },
   "estacao": {
-   "temp": 31,
+   "temp": 30,
    "umidade": 63.0,
-   "indice": 35,
+   "indice": 34,
    "chuva": 0.0,
-   "hora": "2026-12-31T23:00-03:00",
+   "hora": "2027-01-01T00:00-03:00",
    "fonte": "INMET, estação Niterói",
    "vento": {
     "kmh": 2,
-    "direcao": 132.0
+    "direcao": 160.0
    }
   },
   "previsao_inmet": {
@@ -7340,12 +7340,12 @@
    "minima": 26.0
   },
   "metar": {
-   "hora": "2026-12-31T23:00-03:00",
+   "hora": "2027-01-01T00:00-03:00",
    "fonte": "METAR, aeroporto Santos Dumont",
-   "temp": 26,
+   "temp": 27,
    "vento": {
-    "kmh": 11,
-    "direcao": 160.0
+    "kmh": 15,
+    "direcao": 150.0
    }
   },
   "open-meteo-tempo": {
@@ -7359,37 +7359,8 @@
    },
    "chuva24": 0.0
   },
-  "idap": [
-   {
-    "id": "idap-206693/2026",
-    "fonte": "Defesa Civil de Niterói",
-    "tipo": "calor",
-    "nivel": 3,
-    "gravidade": 2,
-    "inicio": "2026-12-31T12:20-03:00",
-    "fim": "2027-01-01T00:00-03:00",
-    "emitido": "2026-12-31T12:20-03:00",
-    "titulo": "Permanencia do Nivel 3 de calor nesta quinta-feira (31/12). Hidrate-se, use roupas leves e aplique protetor solar. Emergencia, 199.",
-    "texto": "Centro de Monitoramento e Operações da Defesa Civil de Niterói informa: Devido aos registros de temperatura do ar elevados e umidade relativa nos últimos dias, permenece o Nível 3 de Calor na cidade de Niterói.",
-    "orientacao": "A Defesa Civil alerta para os seguintes cuidados a serem tomados: crianças, idosos e animais de estimação precisam de cuidado redobrado; mantenha-se em locais frescos; beba bastante água e evite ficar exposto ao sol nos horários mais quentes do dia; opte por refeições leves e alimentos ricos em água, como frutas, verduras e legumes; use roupas leves e claras, aplique protetor solar, utilize chapéu ou sombrinha e procure permanecer na sombra sempre que possível.",
-    "url": null
-   }
-  ],
+  "idap": [],
   "inmet": [
-   {
-    "id": "inmet-56934",
-    "fonte": "INMET",
-    "tipo": "calor",
-    "nivel": null,
-    "gravidade": 3,
-    "inicio": "2026-12-27T08:45-03:00",
-    "fim": "2027-01-02T23:59-03:00",
-    "emitido": null,
-    "titulo": "Onda de Calor: grande perigo",
-    "texto": "Risco à saúde. Temperatura 5ºC acima da média por período maior do que 5 dias.",
-    "orientacao": "Contate a Defesa Civil (telefone: 199).",
-    "url": "https://avisos.inmet.gov.br/56934"
-   },
    {
     "id": "inmet-56942",
     "fonte": "INMET",
@@ -7403,6 +7374,20 @@
     "texto": "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos.",
     "orientacao": "Em caso de rajadas de vento: (não se abrigue debaixo de árvores, pois há leve risco de queda e descargas elétricas e não estacione veículos próximos a torres de transmissão e placas de propaganda).  Evite usar aparelhos eletrônicos ligados à tomada.  Obtenha mais informações junto à Defesa Civil (telefone 199) e ao Corpo de Bombeiros (telefone 193).",
     "url": "https://avisos.inmet.gov.br/56942"
+   },
+   {
+    "id": "inmet-56934",
+    "fonte": "INMET",
+    "tipo": "calor",
+    "nivel": null,
+    "gravidade": 3,
+    "inicio": "2026-12-27T08:45-03:00",
+    "fim": "2027-01-02T23:59-03:00",
+    "emitido": null,
+    "titulo": "Onda de Calor: grande perigo",
+    "texto": "Risco à saúde. Temperatura 5ºC acima da média por período maior do que 5 dias.",
+    "orientacao": "Contate a Defesa Civil (telefone: 199).",
+    "url": "https://avisos.inmet.gov.br/56934"
    }
   ],
   "marinha": [],
@@ -7443,20 +7428,20 @@
  },
  "paineis": {
   "ilha-do-pai": {
-   "altura": 0.87,
-   "periodo": 6.56,
-   "direcao": 126.95,
+   "altura": 0.91,
+   "periodo": 9.85,
+   "direcao": 133.06,
    "swell": {
-    "altura": 0.45,
-    "periodo": 11.64,
-    "direcao": 139.09
+    "altura": 0.52,
+    "periodo": 11.13,
+    "direcao": 143.15
    },
    "vaga": {
-    "altura": 0.75,
-    "periodo": 6.56,
-    "direcao": 127.35
+    "altura": 0.76,
+    "periodo": 9.85,
+    "direcao": 133.11
    },
-   "hora": "2026-12-31T23:30-03:00",
+   "hora": "2027-01-01T00:00-03:00",
    "tipo": "medido",
    "fonte": "ilha-do-pai",
    "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -7655,6 +7640,10 @@
     [
      "2026-12-31T23:00-03:00",
      0.89
+    ],
+    [
+     "2027-01-01T00:00-03:00",
+     0.91
     ]
    ],
    "curto": "Ilha do Pai",
@@ -8001,6 +7990,10 @@
    "1798761600": [
     0.79,
     0
+   ],
+   "1798772400": [
+    0.91,
+    0
    ]
   },
   "previsto": {
@@ -8337,7 +8330,8 @@
   "2026-12-31T20:00-03:00": 0.0,
   "2026-12-31T21:00-03:00": 0.0,
   "2026-12-31T22:00-03:00": 0.0,
-  "2026-12-31T23:00-03:00": 0.0
+  "2026-12-31T23:00-03:00": 0.0,
+  "2027-01-01T00:00-03:00": 0.0
  },
  "avisos": [
   {
@@ -8354,21 +8348,6 @@
    "orientacao": "Contate a Defesa Civil (telefone: 199).",
    "url": "https://avisos.inmet.gov.br/56934",
    "rotulo": "Alerta máximo"
-  },
-  {
-   "id": "idap-206693/2026",
-   "fonte": "Defesa Civil de Niterói",
-   "tipo": "calor",
-   "nivel": 3,
-   "gravidade": 2,
-   "inicio": "2026-12-31T12:20-03:00",
-   "fim": "2027-01-01T00:00-03:00",
-   "emitido": "2026-12-31T12:20-03:00",
-   "titulo": "Permanencia do Nivel 3 de calor nesta quinta-feira (31/12). Hidrate-se, use roupas leves e aplique protetor solar. Emergencia, 199.",
-   "texto": "Centro de Monitoramento e Operações da Defesa Civil de Niterói informa: Devido aos registros de temperatura do ar elevados e umidade relativa nos últimos dias, permenece o Nível 3 de Calor na cidade de Niterói.",
-   "orientacao": "A Defesa Civil alerta para os seguintes cuidados a serem tomados: crianças, idosos e animais de estimação precisam de cuidado redobrado; mantenha-se em locais frescos; beba bastante água e evite ficar exposto ao sol nos horários mais quentes do dia; opte por refeições leves e alimentos ricos em água, como frutas, verduras e legumes; use roupas leves e claras, aplique protetor solar, utilize chapéu ou sombrinha e procure permanecer na sombra sempre que possível.",
-   "url": null,
-   "rotulo": "Alerta"
   },
   {
    "id": "inmet-56942",

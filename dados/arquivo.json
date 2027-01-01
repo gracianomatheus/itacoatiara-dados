@@ -1,5 +1,17 @@
 [
  {
+  "id": "inmet-56942",
+  "fonte": "INMET",
+  "tipo": "chuva",
+  "gravidade": 1,
+  "rotulo": "Atenção",
+  "inicio": "2027-01-01T00:00-03:00",
+  "fim": "2027-01-01T23:59-03:00",
+  "titulo": "Tempestade: perigo potencial",
+  "texto": "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos.",
+  "url": "https://avisos.inmet.gov.br/56942"
+ },
+ {
   "id": "idap-206693/2026",
   "fonte": "Defesa Civil de Niterói",
   "tipo": "calor",
