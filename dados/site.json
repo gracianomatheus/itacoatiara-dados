@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizado": "2027-01-01T02:48-03:00",
+ "atualizado": "2027-01-01T03:24-03:00",
  "veredito_publicado": false,
  "condicao": "calor",
  "textos": {
@@ -16,27 +16,27 @@
   },
   "surfista": {
    "titulo": "MAR PEQUENO",
-   "frase": "Vaga de vento de sudeste, 0,8 m e 6 s. Vento sudoeste de 21 km/h, do mar: mexe a onda. Calor extremo: evite das 10h às 16h."
+   "frase": "Vaga de vento de sudeste, 0,8 m e 10 s. Vento sudoeste de 21 km/h, do mar: mexe a onda. Calor extremo: evite das 10h às 16h."
   }
  },
  "nota": null,
  "mar": {
-  "altura": 0.98,
-  "periodo": 6.1,
-  "direcao": 122.4,
+  "altura": 0.88,
+  "periodo": 9.85,
+  "direcao": 120.46,
   "swell": {
-   "altura": 0.57,
+   "altura": 0.43,
    "periodo": 11.13,
-   "direcao": 133.3,
+   "direcao": 133.28,
    "rumo": "SE"
   },
   "vaga": {
-   "altura": 0.8,
-   "periodo": 6.1,
-   "direcao": 118.23,
+   "altura": 0.77,
+   "periodo": 9.85,
+   "direcao": 135.09,
    "rumo": "SE"
   },
-  "hora": "2027-01-01T02:30-03:00",
+  "hora": "2027-01-01T03:00-03:00",
   "tipo": "medido",
   "fonte": "ilha-do-pai",
   "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -44,8 +44,8 @@
   "reserva": false,
   "rumo": "SE",
   "tamanho": "pequeno",
-  "energia": 604,
-  "potencia": 2.9
+  "energia": 487,
+  "potencia": 3.7
  },
  "vento": {
   "kmh": 21,
@@ -58,7 +58,7 @@
  "tempo": {
   "temp": 29,
   "indice": 32,
-  "hora": "2027-01-01T02:00-03:00",
+  "hora": "2027-01-01T03:00-03:00",
   "fonte": "INMET, estação Niterói",
   "resumo": "Muitas nuvens"
  },
@@ -1579,31 +1579,31 @@
  },
  "fontes": {
   "boias:ilha-do-pai": {
-   "ok": "2027-01-01T02:48-03:00",
+   "ok": "2027-01-01T03:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "boias:rj-4": {
-   "ok": "2027-01-01T02:48-03:00",
+   "ok": "2027-01-01T03:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "noaa": {
-   "ok": "2027-01-01T02:24-03:00",
+   "ok": "2027-01-01T03:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "gfs": {
-   "ok": "2027-01-01T02:24-03:00",
+   "ok": "2027-01-01T03:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "ecmwf": {
-   "ok": "2027-01-01T01:24-03:00",
+   "ok": "2027-01-01T03:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1621,7 +1621,7 @@
    "erro": null
   },
   "estacao": {
-   "ok": "2027-01-01T02:48-03:00",
+   "ok": "2027-01-01T03:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1633,7 +1633,7 @@
    "erro": null
   },
   "metar": {
-   "ok": "2027-01-01T02:48-03:00",
+   "ok": "2027-01-01T03:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1645,26 +1645,26 @@
    "erro": null
   },
   "agua": {
-   "ok": "2027-01-01T02:24-03:00",
+   "ok": "2027-01-01T03:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "idap": {
-   "ok": "2027-01-01T02:48-03:00",
+   "ok": "2027-01-01T03:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "inmet": {
-   "ok": "2027-01-01T02:48-03:00",
+   "ok": "2027-01-01T03:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "marinha": {
    "ok": "2026-12-31T20:24-03:00",
-   "falhas": 13,
+   "falhas": 14,
    "fora_desde": "2026-12-31T21:24-03:00",
    "erro": "FonteFalhou: pagina da Marinha sem nenhum aviso: o formato pode ter mudado"
   }
@@ -1681,22 +1681,22 @@
  },
  "boias": [
   {
-   "altura": 0.98,
-   "periodo": 6.1,
-   "direcao": 122.4,
+   "altura": 0.88,
+   "periodo": 9.85,
+   "direcao": 120.46,
    "swell": {
-    "altura": 0.57,
+    "altura": 0.43,
     "periodo": 11.13,
-    "direcao": 133.3,
+    "direcao": 133.28,
     "rumo": "SE"
    },
    "vaga": {
-    "altura": 0.8,
-    "periodo": 6.1,
-    "direcao": 118.23,
+    "altura": 0.77,
+    "periodo": 9.85,
+    "direcao": 135.09,
     "rumo": "SE"
    },
-   "hora": "2027-01-01T02:30-03:00",
+   "hora": "2027-01-01T03:00-03:00",
    "tipo": "medido",
    "fonte": "ilha-do-pai",
    "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -1894,6 +1894,10 @@
     ],
     [
      "2027-01-01T02:00-03:00",
+     0.88
+    ],
+    [
+     "2027-01-01T03:00-03:00",
      0.88
     ]
    ],
