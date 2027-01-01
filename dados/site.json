@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizado": "2027-01-01T18:48-03:00",
+ "atualizado": "2027-01-01T19:24-03:00",
  "veredito_publicado": false,
  "condicao": "calor",
  "textos": {
@@ -40,22 +40,22 @@
  },
  "nota": null,
  "mar": {
-  "altura": 0.96,
+  "altura": 0.97,
   "periodo": 7.11,
-  "direcao": 149.17,
+  "direcao": 157.46,
   "swell": {
-   "altura": 0.39,
-   "periodo": 10.67,
-   "direcao": 134.0,
+   "altura": 0.38,
+   "periodo": 11.13,
+   "direcao": 118.39,
    "rumo": "SE"
   },
   "vaga": {
-   "altura": 0.88,
+   "altura": 0.89,
    "periodo": 7.11,
-   "direcao": 207.79,
+   "direcao": 208.96,
    "rumo": "SW"
   },
-  "hora": "2027-01-01T18:40-03:00",
+  "hora": "2027-01-01T19:00-03:00",
   "tipo": "medido",
   "fonte": "ilha-do-pai",
   "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -63,8 +63,8 @@
   "reserva": false,
   "rumo": "SE",
   "tamanho": "pequeno",
-  "energia": 579,
-  "potencia": 3.2
+  "energia": 591,
+  "potencia": 3.3
  },
  "vento": {
   "kmh": 13,
@@ -75,9 +75,9 @@
   "lado": "maral"
  },
  "tempo": {
-  "temp": 31,
-  "indice": 34,
-  "hora": "2027-01-01T18:00-03:00",
+  "temp": 30,
+  "indice": 33,
+  "hora": "2027-01-01T19:00-03:00",
   "fonte": "INMET, estação Niterói",
   "resumo": "Muitas nuvens com chuva isolada"
  },
@@ -1481,31 +1481,31 @@
  },
  "fontes": {
   "boias:ilha-do-pai": {
-   "ok": "2027-01-01T18:48-03:00",
+   "ok": "2027-01-01T19:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "boias:rj-4": {
-   "ok": "2027-01-01T18:48-03:00",
+   "ok": "2027-01-01T19:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "noaa": {
-   "ok": "2027-01-01T18:24-03:00",
+   "ok": "2027-01-01T19:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "gfs": {
-   "ok": "2027-01-01T18:24-03:00",
+   "ok": "2027-01-01T19:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "ecmwf": {
-   "ok": "2027-01-01T17:24-03:00",
+   "ok": "2027-01-01T19:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1523,19 +1523,19 @@
    "erro": null
   },
   "estacao": {
-   "ok": "2027-01-01T18:48-03:00",
+   "ok": "2027-01-01T19:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "previsao_inmet": {
-   "ok": "2027-01-01T18:24-03:00",
+   "ok": "2027-01-01T19:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "metar": {
-   "ok": "2027-01-01T18:48-03:00",
+   "ok": "2027-01-01T19:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1553,19 +1553,19 @@
    "erro": null
   },
   "idap": {
-   "ok": "2027-01-01T18:48-03:00",
+   "ok": "2027-01-01T19:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "inmet": {
-   "ok": "2027-01-01T18:48-03:00",
+   "ok": "2027-01-01T19:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "marinha": {
-   "ok": "2027-01-01T18:24-03:00",
+   "ok": "2027-01-01T19:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1583,22 +1583,22 @@
  },
  "boias": [
   {
-   "altura": 0.96,
+   "altura": 0.97,
    "periodo": 7.11,
-   "direcao": 149.17,
+   "direcao": 157.46,
    "swell": {
-    "altura": 0.39,
-    "periodo": 10.67,
-    "direcao": 134.0,
+    "altura": 0.38,
+    "periodo": 11.13,
+    "direcao": 118.39,
     "rumo": "SE"
    },
    "vaga": {
-    "altura": 0.88,
+    "altura": 0.89,
     "periodo": 7.11,
-    "direcao": 207.79,
+    "direcao": 208.96,
     "rumo": "SW"
    },
-   "hora": "2027-01-01T18:40-03:00",
+   "hora": "2027-01-01T19:00-03:00",
    "tipo": "medido",
    "fonte": "ilha-do-pai",
    "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -1800,7 +1800,7 @@
     ],
     [
      "2027-01-01T19:00-03:00",
-     0.96
+     0.97
     ]
    ],
    "curto": "Ilha do Pai",
