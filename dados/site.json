@@ -1,42 +1,42 @@
 {
  "versao": 1,
- "atualizado": "2027-01-01T08:48-03:00",
+ "atualizado": "2027-01-01T09:24-03:00",
  "veredito_publicado": false,
- "condicao": "chuva",
+ "condicao": "calor",
  "textos": {
   "morador": {
-   "titulo": "DIA DE CHUVA",
-   "frase": "Há aviso oficial de chuva. Resolva a rua cedo e saia da água se trovejar."
+   "titulo": "CALOR EXTREMO",
+   "frase": "Evite a areia e o sol das 10h às 16h. Beba água mesmo sem sede e cuide de crianças, idosos e animais."
   },
   "visitante": {
    "pergunta": "Como está a praia hoje?",
-   "grande": "CHUVA",
-   "sub": "AVISO OFICIAL",
-   "frase": "Há aviso oficial de chuva. Se já estiver na praia, saia da água ao primeiro trovão."
+   "grande": "CALOR",
+   "sub": "EXTREMO",
+   "frase": "Venha antes das 10h ou depois das 16h. Traga água, chapéu e protetor, e deixe a trilha para outro dia."
   },
   "surfista": {
    "titulo": "MAR PEQUENO",
-   "frase": "Vaga de vento de sudeste, 0,8 m e 10 s. Vento norte de 11 km/h, terral: alisa a onda."
+   "frase": "Vaga de vento de sudeste, 0,8 m e 10 s. Vento norte de 11 km/h, terral: alisa a onda. Calor extremo: evite das 10h às 16h."
   }
  },
  "nota": null,
  "mar": {
-  "altura": 0.88,
+  "altura": 0.9,
   "periodo": 9.85,
-  "direcao": 115.31,
+  "direcao": 122.87,
   "swell": {
-   "altura": 0.38,
-   "periodo": 10.24,
-   "direcao": 131.23,
+   "altura": 0.42,
+   "periodo": 10.67,
+   "direcao": 137.46,
    "rumo": "SE"
   },
   "vaga": {
    "altura": 0.79,
    "periodo": 9.85,
-   "direcao": 136.15,
+   "direcao": 148.61,
    "rumo": "SE"
   },
-  "hora": "2027-01-01T08:30-03:00",
+  "hora": "2027-01-01T09:00-03:00",
   "tipo": "medido",
   "fonte": "ilha-do-pai",
   "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -44,8 +44,8 @@
   "reserva": false,
   "rumo": "SE",
   "tamanho": "pequeno",
-  "energia": 487,
-  "potencia": 3.7
+  "energia": 509,
+  "potencia": 3.9
  },
  "vento": {
   "kmh": 11,
@@ -58,7 +58,7 @@
  "tempo": {
   "temp": 32,
   "indice": 38,
-  "hora": "2027-01-01T08:00-03:00",
+  "hora": "2027-01-01T09:00-03:00",
   "fonte": "INMET, estação Niterói",
   "resumo": "Muitas nuvens"
  },
@@ -1513,6 +1513,21 @@
  "avisos": {
   "lista": [
    {
+    "id": "idap-206798/2027",
+    "fonte": "Defesa Civil de Niterói",
+    "tipo": "calor",
+    "nivel": 3,
+    "gravidade": 2,
+    "inicio": "2027-01-01T08:58-03:00",
+    "fim": "2027-01-01T20:00-03:00",
+    "emitido": "2027-01-01T08:58-03:00",
+    "titulo": "Permanencia do Nivel 3 de calor nesta sexta-feira (01/01). Hidrate-se, use roupas leves e aplique protetor solar. Emergencia, 199",
+    "texto": "Defsa civil de Niterói informa: Permanencia do Nível 3 de calor nesta sexta-feira (01/01) devido aos registros de temperatura e umidade. Hidrate-se, use roupas leves e aplique protetor solar. Em caso de emergencia, 199.",
+    "orientacao": "-Evitar exercícios físicos ao ar livre entre às 10 e 17 horas; -Umidificar ambientes fechados através de vaporizadores, toalhas molhadas, recipientes com água, etc; -Sempre que possível permanecer em locais protegidos do sol, em áreas vegetadas, etc; -Consumir bastante água.",
+    "url": null,
+    "rotulo": "Alerta"
+   },
+   {
     "id": "inmet-56942",
     "fonte": "INMET",
     "tipo": "chuva",
@@ -1528,37 +1543,35 @@
     "rotulo": "Atenção"
    }
   ],
-  "sem_verificar": [
-   "Marinha"
-  ]
+  "sem_verificar": []
  },
  "fontes": {
   "boias:ilha-do-pai": {
-   "ok": "2027-01-01T08:48-03:00",
+   "ok": "2027-01-01T09:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "boias:rj-4": {
-   "ok": "2027-01-01T08:48-03:00",
+   "ok": "2027-01-01T09:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "noaa": {
-   "ok": "2027-01-01T08:24-03:00",
+   "ok": "2027-01-01T09:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "gfs": {
-   "ok": "2027-01-01T08:24-03:00",
+   "ok": "2027-01-01T09:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "ecmwf": {
-   "ok": "2027-01-01T07:24-03:00",
+   "ok": "2027-01-01T09:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1576,19 +1589,19 @@
    "erro": null
   },
   "estacao": {
-   "ok": "2027-01-01T08:24-03:00",
+   "ok": "2027-01-01T09:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "previsao_inmet": {
-   "ok": "2027-01-01T08:24-03:00",
+   "ok": "2027-01-01T09:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "metar": {
-   "ok": "2027-01-01T08:24-03:00",
+   "ok": "2027-01-01T09:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1606,22 +1619,22 @@
    "erro": null
   },
   "idap": {
-   "ok": "2027-01-01T08:48-03:00",
+   "ok": "2027-01-01T09:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "inmet": {
-   "ok": "2027-01-01T08:48-03:00",
+   "ok": "2027-01-01T09:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "marinha": {
-   "ok": "2026-12-31T20:24-03:00",
-   "falhas": 26,
-   "fora_desde": "2026-12-31T21:24-03:00",
-   "erro": "FonteFalhou: pagina da Marinha sem nenhum aviso: o formato pode ter mudado"
+   "ok": "2027-01-01T09:24-03:00",
+   "falhas": 0,
+   "fora_desde": null,
+   "erro": null
   }
  },
  "gatilho": {
@@ -1636,22 +1649,22 @@
  },
  "boias": [
   {
-   "altura": 0.88,
+   "altura": 0.9,
    "periodo": 9.85,
-   "direcao": 115.31,
+   "direcao": 122.87,
    "swell": {
-    "altura": 0.38,
-    "periodo": 10.24,
-    "direcao": 131.23,
+    "altura": 0.42,
+    "periodo": 10.67,
+    "direcao": 137.46,
     "rumo": "SE"
    },
    "vaga": {
     "altura": 0.79,
     "periodo": 9.85,
-    "direcao": 136.15,
+    "direcao": 148.61,
     "rumo": "SE"
    },
-   "hora": "2027-01-01T08:30-03:00",
+   "hora": "2027-01-01T09:00-03:00",
    "tipo": "medido",
    "fonte": "ilha-do-pai",
    "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -1850,6 +1863,10 @@
     [
      "2027-01-01T08:00-03:00",
      0.92
+    ],
+    [
+     "2027-01-01T09:00-03:00",
+     0.9
     ]
    ],
    "curto": "Ilha do Pai",

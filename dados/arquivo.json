@@ -1,5 +1,17 @@
 [
  {
+  "id": "idap-206798/2027",
+  "fonte": "Defesa Civil de Niterói",
+  "tipo": "calor",
+  "gravidade": 2,
+  "rotulo": "Alerta",
+  "inicio": "2027-01-01T08:58-03:00",
+  "fim": "2027-01-01T20:00-03:00",
+  "titulo": "Permanencia do Nivel 3 de calor nesta sexta-feira (01/01). Hidrate-se, use roupas leves e aplique protetor solar. Emergencia, 199",
+  "texto": "Defsa civil de Niterói informa: Permanencia do Nível 3 de calor nesta sexta-feira (01/01) devido aos registros de temperatura e umidade. Hidrate-se, use roupas leves e aplique protetor solar. Em caso de emergencia, 199.",
+  "url": null
+ },
+ {
   "id": "inmet-56942",
   "fonte": "INMET",
   "tipo": "chuva",
