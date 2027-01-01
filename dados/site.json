@@ -1,42 +1,42 @@
 {
  "versao": 1,
- "atualizado": "2027-01-01T07:24-03:00",
+ "atualizado": "2027-01-01T07:48-03:00",
  "veredito_publicado": false,
- "condicao": "calor",
+ "condicao": "chuva",
  "textos": {
   "morador": {
-   "titulo": "CALOR EXTREMO",
-   "frase": "Evite a areia e o sol das 10h às 16h. Beba água mesmo sem sede e cuide de crianças, idosos e animais."
+   "titulo": "DIA DE CHUVA",
+   "frase": "Há aviso oficial de chuva. Resolva a rua cedo e saia da água se trovejar."
   },
   "visitante": {
    "pergunta": "Como está a praia hoje?",
-   "grande": "CALOR",
-   "sub": "EXTREMO",
-   "frase": "Venha antes das 10h ou depois das 16h. Traga água, chapéu e protetor, e deixe a trilha para outro dia."
+   "grande": "CHUVA",
+   "sub": "AVISO OFICIAL",
+   "frase": "Há aviso oficial de chuva. Se já estiver na praia, saia da água ao primeiro trovão."
   },
   "surfista": {
    "titulo": "MAR PEQUENO",
-   "frase": "Vaga de vento de sudeste, 0,8 m e 10 s. Vento leste de 9 km/h, de lado. Calor extremo: evite das 10h às 16h."
+   "frase": "Vaga de vento de sudeste, 0,8 m e 10 s. Vento leste de 4 km/h, de lado."
   }
  },
  "nota": null,
  "mar": {
-  "altura": 0.91,
+  "altura": 0.89,
   "periodo": 9.85,
-  "direcao": 120.59,
+  "direcao": 119.64,
   "swell": {
-   "altura": 0.41,
-   "periodo": 10.24,
-   "direcao": 129.04,
+   "altura": 0.39,
+   "periodo": 11.64,
+   "direcao": 133.38,
    "rumo": "SE"
   },
   "vaga": {
-   "altura": 0.81,
+   "altura": 0.79,
    "periodo": 9.85,
-   "direcao": 126.73,
+   "direcao": 148.28,
    "rumo": "SE"
   },
-  "hora": "2027-01-01T07:00-03:00",
+  "hora": "2027-01-01T07:30-03:00",
   "tipo": "medido",
   "fonte": "ilha-do-pai",
   "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -44,13 +44,13 @@
   "reserva": false,
   "rumo": "SE",
   "tamanho": "pequeno",
-  "energia": 520,
-  "potencia": 4.0
+  "energia": 498,
+  "potencia": 3.8
  },
  "vento": {
-  "kmh": 9,
-  "direcao": 109.985,
-  "hora": "2027-01-01T06:21-03:00",
+  "kmh": 4,
+  "direcao": 75.985,
+  "hora": "2027-01-01T07:21-03:00",
   "fonte": "boia RJ-4, perto de Copacabana (SiMCosta)",
   "rumo": "E",
   "lado": "lateral"
@@ -1543,21 +1543,6 @@
  "avisos": {
   "lista": [
    {
-    "id": "inmet-56934",
-    "fonte": "INMET",
-    "tipo": "calor",
-    "nivel": null,
-    "gravidade": 3,
-    "inicio": "2026-12-27T08:45-03:00",
-    "fim": "2027-01-02T23:59-03:00",
-    "emitido": null,
-    "titulo": "Onda de Calor: grande perigo",
-    "texto": "Risco à saúde. Temperatura 5ºC acima da média por período maior do que 5 dias.",
-    "orientacao": "Contate a Defesa Civil (telefone: 199).",
-    "url": "https://avisos.inmet.gov.br/56934",
-    "rotulo": "Alerta máximo"
-   },
-   {
     "id": "inmet-56942",
     "fonte": "INMET",
     "tipo": "chuva",
@@ -1579,13 +1564,13 @@
  },
  "fontes": {
   "boias:ilha-do-pai": {
-   "ok": "2027-01-01T07:24-03:00",
+   "ok": "2027-01-01T07:48-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "boias:rj-4": {
-   "ok": "2027-01-01T07:24-03:00",
+   "ok": "2027-01-01T07:48-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1621,7 +1606,7 @@
    "erro": null
   },
   "estacao": {
-   "ok": "2027-01-01T07:24-03:00",
+   "ok": "2027-01-01T07:48-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1633,7 +1618,7 @@
    "erro": null
   },
   "metar": {
-   "ok": "2027-01-01T07:24-03:00",
+   "ok": "2027-01-01T07:48-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1651,20 +1636,20 @@
    "erro": null
   },
   "idap": {
-   "ok": "2027-01-01T07:24-03:00",
+   "ok": "2027-01-01T07:48-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "inmet": {
-   "ok": "2027-01-01T07:24-03:00",
+   "ok": "2027-01-01T07:48-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "marinha": {
    "ok": "2026-12-31T20:24-03:00",
-   "falhas": 23,
+   "falhas": 24,
    "fora_desde": "2026-12-31T21:24-03:00",
    "erro": "FonteFalhou: pagina da Marinha sem nenhum aviso: o formato pode ter mudado"
   }
@@ -1676,27 +1661,27 @@
   "mostrando": "ilha-do-pai"
  },
  "temp_agua": {
-  "valor": 22.8,
+  "valor": 22.68,
   "fonte": "boia RJ-4, perto de Copacabana (SiMCosta)"
  },
  "boias": [
   {
-   "altura": 0.91,
+   "altura": 0.89,
    "periodo": 9.85,
-   "direcao": 120.59,
+   "direcao": 119.64,
    "swell": {
-    "altura": 0.41,
-    "periodo": 10.24,
-    "direcao": 129.04,
+    "altura": 0.39,
+    "periodo": 11.64,
+    "direcao": 133.38,
     "rumo": "SE"
    },
    "vaga": {
-    "altura": 0.81,
+    "altura": 0.79,
     "periodo": 9.85,
-    "direcao": 126.73,
+    "direcao": 148.28,
     "rumo": "SE"
    },
-   "hora": "2027-01-01T07:00-03:00",
+   "hora": "2027-01-01T07:30-03:00",
    "tipo": "medido",
    "fonte": "ilha-do-pai",
    "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -1704,10 +1689,6 @@
    "vento": null,
    "chave": "ilha-do-pai",
    "serie": [
-    [
-     "2026-12-30T07:00-03:00",
-     0.89
-    ],
     [
      "2026-12-30T08:00-03:00",
      0.87
@@ -1961,32 +1942,32 @@
     [
      "2027-01-01T06:00-03:00",
      0.92
+    ],
+    [
+     "2027-01-01T09:00-03:00",
+     0.89
     ]
    ]
   },
   {
-   "altura": 0.7,
-   "periodo": 11.1,
-   "direcao": 127.585,
+   "altura": 0.64,
+   "periodo": 10.0,
+   "direcao": 113.585,
    "swell": null,
    "vaga": null,
-   "hora": "2027-01-01T06:21-03:00",
+   "hora": "2027-01-01T07:21-03:00",
    "tipo": "medido",
    "fonte": "rj-4",
    "fonte_txt": "boia RJ-4, perto de Copacabana (SiMCosta)",
-   "temp_agua": 22.8,
+   "temp_agua": 22.68,
    "vento": {
-    "kmh": 9,
-    "direcao": 109.985,
+    "kmh": 4,
+    "direcao": 75.985,
     "rumo": "E",
     "lado": "lateral"
    },
    "chave": "rj-4",
    "serie": [
-    [
-     "2026-12-30T07:00-03:00",
-     0.73
-    ],
     [
      "2026-12-30T08:00-03:00",
      0.69
@@ -2166,6 +2147,10 @@
     [
      "2027-01-01T06:00-03:00",
      0.72
+    ],
+    [
+     "2027-01-01T07:00-03:00",
+     0.69
     ]
    ],
    "curto": "Copacabana",
