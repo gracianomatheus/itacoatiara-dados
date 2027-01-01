@@ -168,6 +168,14 @@ def boia_pronta(b):
     return dict(r(b), swell=r(b.get("swell")), vaga=r(b.get("vaga")), vento=vento_pronto(b.get("vento")))
 
 
+def sem_calor(d, agora, ligado):
+    """No dia de calor extremo, o site so mostra a tela vermelha das 9h30 as 17h. Fora disso usa esta condicao: a do mar, sem o calor."""
+    x = dict(d, avisos=[a for a in d["avisos"] if a["tipo"] != "calor"])
+    k = condicao(x, agora)
+    k = "dia-bom" if k == "itacoaradise" else k                            # com aviso em vigor nao e dia de Itacoaradise
+    return dict(condicao=k, textos=textos(k, x, ligado, agora))
+
+
 def site(d, agora, ligado):
     k = condicao(d, agora)
     m = d["mar"]
@@ -179,6 +187,6 @@ def site(d, agora, ligado):
                 m[p] = dict(m[p], rumo=None if m[p].get("direcao") is None else rumo(m[p]["direcao"]))
         m.pop("vento", None)
     faixa = [a for a in d["avisos"] if hora(a["inicio"]) <= agora]
-    return dict(versao=1, atualizado=hora(agora).isoformat(timespec="minutes"), veredito_publicado=ligado, condicao=k, textos=textos(k, d, ligado, agora),
+    return dict(versao=1, atualizado=hora(agora).isoformat(timespec="minutes"), veredito_publicado=ligado, condicao=k, textos=textos(k, d, ligado, agora), sem_calor=sem_calor(d, agora, ligado) if k == "calor" else None,
                 nota=nota(d) if ligado else None, mar=m, vento=d["vento"], tempo=d["tempo"], chuva24=d["chuva24"], agua=d["agua"], mare=d["mare"], sol=d["sol"],
                 previsao=d["previsao"], avisos=dict(lista=d["avisos"], sem_verificar=d["sem_verificar"]), fontes=d["fontes"])

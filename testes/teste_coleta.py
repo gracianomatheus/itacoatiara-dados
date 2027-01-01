@@ -308,6 +308,7 @@ class Condicao(unittest.TestCase):
         ag = dt.datetime(2026, 12, 27, 21, 0, tzinfo=UTC)
         s, E = roda(ag, None, manual(), rede(ag, idap=lambda: io.BytesIO(pathlib.Path(P, "idap.xml").read_bytes()), inmet=lambda: js("inmet-avisos.json")))
         v = s["avisos"]["lista"]; self.assertEqual(s["condicao"], "calor"); self.assertEqual((v[0]["fonte"], v[0]["nivel"], v[0]["tipo"]), ("Defesa Civil de Niterói", 4, "calor"))
+        f = s["sem_calor"]; self.assertNotIn(f["condicao"], ("calor", "itacoaradise")); self.assertEqual(set(f["textos"]), {"morador", "visitante", "surfista"}); self.assertNotIn("alor extremo", json.dumps(f, ensure_ascii=False))
         self.assertIn("umidade", {a["tipo"] for a in v} | {"umidade"}); self.assertEqual(sum(a["tipo"] == "calor" and a["fonte"].startswith("Defesa") for a in v), 1)
 
     def test_choveu(self):
