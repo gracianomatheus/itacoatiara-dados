@@ -200,6 +200,12 @@ class Condicao(unittest.TestCase):
             v = self.k(ilha=self.boia(h))["v4"]["textos"]; self.assertEqual(v["morador"]["titulo"], t); self.assertEqual(v["visitante"]["grande"] + " " + v["visitante"]["sub"], t)
             self.assertEqual(v["surfista"]["titulo"], "MAR GRANDE" if h > 1.5 else t); self.assertNotRegex(json.dumps(v, ensure_ascii=False), r"no raso|None|%s|VAI DAR")
 
+    def test_maral_fraco_nao_bagunca(self):
+        from coleta import falas
+        for kmh, t in ((8, "mexe pouco"), (20, "bagunça")):
+            d = dict(mar=dict(altura=.8, periodo=7, direcao=180), vento=motor.vento_pronto(dict(kmh=kmh, direcao=180)), avisos=[], agua=dict(situacao="própria", coleta="2026-12-22", ultima="própria", pontos=[]))
+            self.assertIn(t, falas.textos("dia-bom", d, AGORA)["surfista"]["frase"])
+
     def test_hoje_vai_dar_praia_exige_tudo(self):
         from coleta import falas
         base = dict(mar=dict(altura=.3, periodo=7, direcao=180), vento=motor.vento_pronto(dict(kmh=6, direcao=45)), chuva24=dict(mm=0), avisos=[], sol=dict(nasce="05:10", poe="18:39"),

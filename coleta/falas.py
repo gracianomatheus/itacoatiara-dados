@@ -91,7 +91,7 @@ def textos(k, d, agora):
         else:
             fr.append(ond + ".")
         if v.get("rumo"):
-            fr.append("Vento %s de %d km/h, %s." % (CARD[v["rumo"]], v["kmh"], dict(terral="da terra para o mar (terral): deixa a onda lisa", maral="do mar para a terra (maral): bagunça a onda", lateral="de lado para a praia")[v["lado"]]))
+            fr.append("Vento %s de %d km/h, %s." % (CARD[v["rumo"]], v["kmh"], dict(terral="da terra para o mar (terral): deixa a onda lisa", maral="do mar para a terra (maral)" + (": bagunça a onda" if v["kmh"] >= 12 else ", mas fraco: mexe pouco na onda"), lateral="de lado para a praia")[v["lado"]]))
     exp = "Hoje é só para quem tem muita experiência."
     if k == "temporal":
         S = ("TEMPORAL", "Fora da água: raio atinge quem está no mar e na areia.")
