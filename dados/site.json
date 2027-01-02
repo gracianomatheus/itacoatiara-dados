@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizado": "2027-01-01T20:48-03:00",
+ "atualizado": "2027-01-01T21:24-03:00",
  "veredito_publicado": false,
  "condicao": "chuva",
  "textos": {
@@ -22,22 +22,22 @@
  "sem_calor": null,
  "nota": null,
  "mar": {
-  "altura": 1.07,
-  "periodo": 6.92,
-  "direcao": 170.27,
+  "altura": 1.05,
+  "periodo": 7.31,
+  "direcao": 168.01,
   "swell": {
-   "altura": 0.42,
-   "periodo": 11.13,
-   "direcao": 131.45,
+   "altura": 0.41,
+   "periodo": 10.67,
+   "direcao": 142.2,
    "rumo": "SE"
   },
   "vaga": {
-   "altura": 0.98,
-   "periodo": 6.92,
-   "direcao": 200.61,
+   "altura": 0.96,
+   "periodo": 7.31,
+   "direcao": 195.85,
    "rumo": "S"
   },
-  "hora": "2027-01-01T20:30-03:00",
+  "hora": "2027-01-01T21:00-03:00",
   "tipo": "medido",
   "fonte": "ilha-do-pai",
   "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -45,7 +45,7 @@
   "reserva": false,
   "rumo": "S",
   "tamanho": "com onda",
-  "energia": 720,
+  "energia": 693,
   "potencia": 3.9
  },
  "vento": {
@@ -59,7 +59,7 @@
  "tempo": {
   "temp": 29,
   "indice": 32,
-  "hora": "2027-01-01T20:00-03:00",
+  "hora": "2027-01-01T21:00-03:00",
   "fonte": "INMET, estação Niterói",
   "resumo": "Muitas nuvens com chuva isolada"
  },
@@ -1312,31 +1312,31 @@
  },
  "fontes": {
   "boias:ilha-do-pai": {
-   "ok": "2027-01-01T20:48-03:00",
+   "ok": "2027-01-01T21:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "boias:rj-4": {
-   "ok": "2027-01-01T20:48-03:00",
+   "ok": "2027-01-01T21:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "noaa": {
-   "ok": "2027-01-01T20:24-03:00",
+   "ok": "2027-01-01T21:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "gfs": {
-   "ok": "2027-01-01T20:24-03:00",
+   "ok": "2027-01-01T21:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "ecmwf": {
-   "ok": "2027-01-01T19:24-03:00",
+   "ok": "2027-01-01T21:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1354,19 +1354,19 @@
    "erro": null
   },
   "estacao": {
-   "ok": "2027-01-01T20:24-03:00",
+   "ok": "2027-01-01T21:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "previsao_inmet": {
-   "ok": "2027-01-01T20:24-03:00",
+   "ok": "2027-01-01T21:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "metar": {
-   "ok": "2027-01-01T20:24-03:00",
+   "ok": "2027-01-01T21:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1384,19 +1384,19 @@
    "erro": null
   },
   "idap": {
-   "ok": "2027-01-01T20:48-03:00",
+   "ok": "2027-01-01T21:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "inmet": {
-   "ok": "2027-01-01T20:48-03:00",
+   "ok": "2027-01-01T21:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "marinha": {
-   "ok": "2027-01-01T20:24-03:00",
+   "ok": "2027-01-01T21:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1414,22 +1414,22 @@
  },
  "boias": [
   {
-   "altura": 1.07,
-   "periodo": 6.92,
-   "direcao": 170.27,
+   "altura": 1.05,
+   "periodo": 7.31,
+   "direcao": 168.01,
    "swell": {
-    "altura": 0.42,
-    "periodo": 11.13,
-    "direcao": 131.45,
+    "altura": 0.41,
+    "periodo": 10.67,
+    "direcao": 142.2,
     "rumo": "SE"
    },
    "vaga": {
-    "altura": 0.98,
-    "periodo": 6.92,
-    "direcao": 200.61,
+    "altura": 0.96,
+    "periodo": 7.31,
+    "direcao": 195.85,
     "rumo": "S"
    },
-   "hora": "2027-01-01T20:30-03:00",
+   "hora": "2027-01-01T21:00-03:00",
    "tipo": "medido",
    "fonte": "ilha-do-pai",
    "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -1628,6 +1628,10 @@
     [
      "2027-01-01T20:00-03:00",
      1.09
+    ],
+    [
+     "2027-01-01T21:00-03:00",
+     1.05
     ]
    ],
    "curto": "Ilha do Pai",
@@ -1635,10 +1639,6 @@
    "lugar": "Mar aberto em frente a Niterói, a uns 6 km da praia",
    "rumo": "S",
    "previsto": [
-    [
-     "2026-12-30T21:00-03:00",
-     1.47
-    ],
     [
      "2026-12-31T00:00-03:00",
      1.41
