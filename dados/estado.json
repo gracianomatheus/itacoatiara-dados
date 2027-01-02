@@ -1,14 +1,14 @@
 {
  "fontes": {
   "boias:ilha-do-pai": {
-   "tentou": "2027-01-02T07:24-03:00",
-   "ok": "2027-01-02T07:24-03:00",
+   "tentou": "2027-01-02T07:38-03:00",
+   "ok": "2027-01-02T07:38-03:00",
    "falhas": 0,
    "erro": null
   },
   "boias:rj-4": {
-   "tentou": "2027-01-02T07:24-03:00",
-   "ok": "2027-01-02T07:24-03:00",
+   "tentou": "2027-01-02T07:38-03:00",
+   "ok": "2027-01-02T07:38-03:00",
    "falhas": 0,
    "erro": null
   },
@@ -31,9 +31,9 @@
    "erro": null
   },
   "inpe": {
-   "tentou": "2027-01-02T07:24-03:00",
+   "tentou": "2027-01-02T07:38-03:00",
    "ok": "2027-01-01T20:24-03:00",
-   "falhas": 11,
+   "falhas": 12,
    "erro": "FonteFalhou: previsao do INPE velha",
    "fora_desde": "2027-01-02T02:24-03:00"
   },
@@ -94,20 +94,20 @@
  },
  "cache": {
   "boias:ilha-do-pai": {
-   "altura": 1.35,
+   "altura": 1.28,
    "periodo": 9.85,
-   "direcao": 165.12,
+   "direcao": 138.96,
    "swell": {
-    "altura": 0.77,
+    "altura": 0.68,
     "periodo": 10.24,
-    "direcao": 182.05
+    "direcao": 149.79
    },
    "vaga": {
-    "altura": 1.11,
+    "altura": 1.09,
     "periodo": 9.85,
-    "direcao": 182.38
+    "direcao": 167.24
    },
-   "hora": "2027-01-02T06:50-03:00",
+   "hora": "2027-01-02T07:20-03:00",
    "tipo": "medido",
    "fonte": "ilha-do-pai",
    "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -7485,38 +7485,38 @@
    "origem": "boletim do INEA"
   },
   "boias:rj-4": {
-   "altura": 1.09,
-   "periodo": 10.0,
-   "direcao": 173.385,
+   "altura": 1.1,
+   "periodo": 11.1,
+   "direcao": 170.785,
    "swell": null,
    "vaga": null,
-   "hora": "2027-01-02T06:21-03:00",
+   "hora": "2027-01-02T06:51-03:00",
    "tipo": "medido",
    "fonte": "rj-4",
    "fonte_txt": "boia RJ-4, perto de Copacabana (SiMCosta)",
-   "temp_agua": 24.8,
+   "temp_agua": 24.9,
    "vento": {
     "kmh": 8,
-    "direcao": 74.985
+    "direcao": 63.985
    }
   }
  },
  "paineis": {
   "ilha-do-pai": {
-   "altura": 1.35,
+   "altura": 1.28,
    "periodo": 9.85,
-   "direcao": 165.12,
+   "direcao": 138.96,
    "swell": {
-    "altura": 0.77,
+    "altura": 0.68,
     "periodo": 10.24,
-    "direcao": 182.05
+    "direcao": 149.79
    },
    "vaga": {
-    "altura": 1.11,
+    "altura": 1.09,
     "periodo": 9.85,
-    "direcao": 182.38
+    "direcao": 167.24
    },
-   "hora": "2027-01-02T06:50-03:00",
+   "hora": "2027-01-02T07:20-03:00",
    "tipo": "medido",
    "fonte": "ilha-do-pai",
    "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -7524,10 +7524,6 @@
    "vento": null,
    "chave": "ilha-do-pai",
    "serie": [
-    [
-     "2026-12-31T07:00-03:00",
-     0.8
-    ],
     [
      "2026-12-31T08:00-03:00",
      0.8
@@ -7726,26 +7722,22 @@
    "lugar": "Mar aberto em frente a Niterói, a uns 6 km da praia"
   },
   "rj-4": {
-   "altura": 1.09,
-   "periodo": 10.0,
-   "direcao": 173.385,
+   "altura": 1.1,
+   "periodo": 11.1,
+   "direcao": 170.785,
    "swell": null,
    "vaga": null,
-   "hora": "2027-01-02T06:21-03:00",
+   "hora": "2027-01-02T06:51-03:00",
    "tipo": "medido",
    "fonte": "rj-4",
    "fonte_txt": "boia RJ-4, perto de Copacabana (SiMCosta)",
-   "temp_agua": 24.8,
+   "temp_agua": 24.9,
    "vento": {
     "kmh": 8,
-    "direcao": 74.985
+    "direcao": 63.985
    },
    "chave": "rj-4",
    "serie": [
-    [
-     "2026-12-31T07:00-03:00",
-     0.65
-    ],
     [
      "2026-12-31T08:00-03:00",
      0.64
@@ -7925,6 +7917,10 @@
     [
      "2027-01-02T06:00-03:00",
      0.97
+    ],
+    [
+     "2027-01-02T07:00-03:00",
+     1.1
     ]
    ],
    "curto": "Copacabana",
