@@ -1,22 +1,22 @@
 {
  "versao": 1,
- "atualizado": "2027-01-02T09:24-03:00",
+ "atualizado": "2027-01-02T09:48-03:00",
  "veredito_publicado": false,
  "condicao": "calor",
  "textos": {
   "morador": {
    "titulo": "CALOR EXTREMO",
-   "frase": "Evite a areia e o sol das 10h às 16h. Beba água mesmo sem sede e cuide de crianças, idosos e animais. O mar está grande, com ondas de 1,5 m."
+   "frase": "Evite a areia e o sol das 10h às 16h. Beba água mesmo sem sede e cuide de crianças, idosos e animais. O mar está grande, com ondas de 1,6 m."
   },
   "visitante": {
    "pergunta": "Como está a praia hoje?",
    "grande": "CALOR",
    "sub": "EXTREMO",
-   "frase": "Venha antes das 10h ou depois das 16h. Traga água, chapéu e protetor, e deixe a trilha para outro dia. O mar está grande, com ondas de 1,5 m."
+   "frase": "Venha antes das 10h ou depois das 16h. Traga água, chapéu e protetor, e deixe a trilha para outro dia. O mar está grande, com ondas de 1,6 m."
   },
   "surfista": {
    "titulo": "MAR GRANDE",
-   "frase": "Vaga de vento de sul, 1,3 m e 10 s. Vento sudeste de 11 km/h, do mar: mexe a onda. Calor extremo: evite das 10h às 16h."
+   "frase": "Vaga de vento de sul, 1,3 m e 10 s. Vento sudeste de 13 km/h, do mar: mexe a onda. Calor extremo: evite das 10h às 16h."
   }
  },
  "sem_calor": {
@@ -24,17 +24,17 @@
   "textos": {
    "morador": {
     "titulo": "MAR GRANDE",
-    "frase": "Ondas de 1,5 m. Banho não: a praia principal quebra com força na beira. É dia de assistir ao surfe."
+    "frase": "Ondas de 1,6 m. Banho não: a praia principal quebra com força na beira. É dia de assistir ao surfe."
    },
    "visitante": {
     "pergunta": "Como está a praia hoje?",
     "grande": "MAR",
     "sub": "GRANDE",
-    "frase": "Mar grande: ondas de 1,5 m, perigosas para banho. Venha pela vista e pelo surfe."
+    "frase": "Mar grande: ondas de 1,6 m, perigosas para banho. Venha pela vista e pelo surfe."
    },
    "surfista": {
     "titulo": "MAR GRANDE",
-    "frase": "Vaga de vento de sul, 1,3 m e 10 s. Vento sudeste de 11 km/h, do mar: mexe a onda."
+    "frase": "Vaga de vento de sul, 1,3 m e 10 s. Vento sudeste de 13 km/h, do mar: mexe a onda."
    }
   }
  },
@@ -43,17 +43,17 @@
   "textos": {
    "morador": {
     "titulo": "CALOR EXTREMO",
-    "frase": "Evite a areia e o sol das 10h às 16h. Beba água mesmo sem sede e cuide de crianças, idosos e animais. O mar está grande, com ondas de 1,5 m."
+    "frase": "Evite a areia e o sol das 10h às 16h. Beba água mesmo sem sede e cuide de crianças, idosos e animais. O mar está grande, com ondas de 1,6 m."
    },
    "visitante": {
     "pergunta": "Como está a praia hoje?",
     "grande": "CALOR",
     "sub": "EXTREMO",
-    "frase": "Deixe para vir depois das 16h. Traga água, chapéu e protetor, e faça a trilha outro dia. O mar está grande, com ondas de 1,5 m."
+    "frase": "Deixe para vir depois das 16h. Traga água, chapéu e protetor, e faça a trilha outro dia. O mar está grande, com ondas de 1,6 m."
    },
    "surfista": {
     "titulo": "MAR GRANDE",
-    "frase": "Ondas de 1,3 m, formadas pelo vento, vindas do sul, a cada 10 segundos. Vento sudeste de 11 km/h, do mar para a terra (maral), mas fraco: mexe pouco na onda. Calor extremo: evite das 10h às 16h."
+    "frase": "Ondas de 1,3 m, formadas pelo vento, vindas do sul, a cada 10 segundos. Vento sudeste de 13 km/h, do mar para a terra (maral): bagunça a onda. Calor extremo: evite das 10h às 16h."
    }
   },
   "reserva": {
@@ -61,39 +61,39 @@
    "textos": {
     "morador": {
      "titulo": "NEM SE ATREVA!",
-     "frase": "Ondas de 1,5 m. Não entre no mar: a onda quebra com força na beira. É dia de assistir ao surfe."
+     "frase": "Ondas de 1,6 m. Não entre no mar: a onda quebra com força na beira. É dia de assistir ao surfe."
     },
     "visitante": {
      "pergunta": "Como está a praia hoje?",
      "grande": "NEM",
      "sub": "SE ATREVA!",
-     "frase": "Ondas de 1,5 m. É perigoso entrar no mar. Venha pela vista e para ver o surfe."
+     "frase": "Ondas de 1,6 m. É perigoso entrar no mar. Venha pela vista e para ver o surfe."
     },
     "surfista": {
      "titulo": "MAR GRANDE",
-     "frase": "Ondas de 1,3 m, formadas pelo vento, vindas do sul, a cada 10 segundos. Vento sudeste de 11 km/h, do mar para a terra (maral), mas fraco: mexe pouco na onda."
+     "frase": "Ondas de 1,3 m, formadas pelo vento, vindas do sul, a cada 10 segundos. Vento sudeste de 13 km/h, do mar para a terra (maral): bagunça a onda."
     }
    }
   }
  },
  "nota": null,
  "mar": {
-  "altura": 1.53,
+  "altura": 1.55,
   "periodo": 9.85,
-  "direcao": 164.07,
+  "direcao": 166.32,
   "swell": {
-   "altura": 0.84,
+   "altura": 0.8,
    "periodo": 10.24,
-   "direcao": 178.08,
+   "direcao": 184.52,
    "rumo": "S"
   },
   "vaga": {
-   "altura": 1.28,
+   "altura": 1.33,
    "periodo": 9.85,
-   "direcao": 182.6,
+   "direcao": 188.74,
    "rumo": "S"
   },
-  "hora": "2027-01-02T09:10-03:00",
+  "hora": "2027-01-02T09:20-03:00",
   "tipo": "medido",
   "fonte": "ilha-do-pai",
   "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -101,13 +101,13 @@
   "reserva": false,
   "rumo": "S",
   "tamanho": "grande",
-  "energia": 1471,
-  "potencia": 11.3
+  "energia": 1510,
+  "potencia": 11.6
  },
  "vento": {
-  "kmh": 11,
-  "direcao": 114.985,
-  "hora": "2027-01-02T08:21-03:00",
+  "kmh": 13,
+  "direcao": 126.985,
+  "hora": "2027-01-02T09:21-03:00",
   "fonte": "boia RJ-4, perto de Copacabana (SiMCosta)",
   "rumo": "SE",
   "lado": "maral"
@@ -1604,13 +1604,13 @@
  },
  "fontes": {
   "boias:ilha-do-pai": {
-   "ok": "2027-01-02T09:24-03:00",
+   "ok": "2027-01-02T09:48-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "boias:rj-4": {
-   "ok": "2027-01-02T09:24-03:00",
+   "ok": "2027-01-02T09:48-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1635,7 +1635,7 @@
   },
   "inpe": {
    "ok": "2027-01-01T20:24-03:00",
-   "falhas": 16,
+   "falhas": 17,
    "fora_desde": "2027-01-02T02:24-03:00",
    "erro": "FonteFalhou: previsao do INPE velha"
   },
@@ -1646,19 +1646,19 @@
    "erro": null
   },
   "estacao": {
-   "ok": "2027-01-02T09:24-03:00",
+   "ok": "2027-01-02T09:48-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "previsao_inmet": {
-   "ok": "2027-01-02T08:24-03:00",
+   "ok": "2027-01-02T09:48-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "metar": {
-   "ok": "2027-01-02T09:24-03:00",
+   "ok": "2027-01-02T09:48-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1676,13 +1676,13 @@
    "erro": null
   },
   "idap": {
-   "ok": "2027-01-02T09:24-03:00",
+   "ok": "2027-01-02T09:48-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "inmet": {
-   "ok": "2027-01-02T09:24-03:00",
+   "ok": "2027-01-02T09:48-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1701,27 +1701,27 @@
   "mostrando": "ilha-do-pai"
  },
  "temp_agua": {
-  "valor": 25.07,
+  "valor": 26.82,
   "fonte": "boia RJ-4, perto de Copacabana (SiMCosta)"
  },
  "boias": [
   {
-   "altura": 1.53,
+   "altura": 1.55,
    "periodo": 9.85,
-   "direcao": 164.07,
+   "direcao": 166.32,
    "swell": {
-    "altura": 0.84,
+    "altura": 0.8,
     "periodo": 10.24,
-    "direcao": 178.08,
+    "direcao": 184.52,
     "rumo": "S"
    },
    "vaga": {
-    "altura": 1.28,
+    "altura": 1.33,
     "periodo": 9.85,
-    "direcao": 182.6,
+    "direcao": 188.74,
     "rumo": "S"
    },
-   "hora": "2027-01-02T09:10-03:00",
+   "hora": "2027-01-02T09:20-03:00",
    "tipo": "medido",
    "fonte": "ilha-do-pai",
    "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -1729,10 +1729,6 @@
    "vento": null,
    "chave": "ilha-do-pai",
    "serie": [
-    [
-     "2026-12-31T09:00-03:00",
-     0.82
-    ],
     [
      "2026-12-31T10:00-03:00",
      0.82
@@ -1998,28 +1994,24 @@
    ]
   },
   {
-   "altura": 1.03,
-   "periodo": 11.1,
-   "direcao": 145.485,
+   "altura": 0.99,
+   "periodo": 10.5,
+   "direcao": 141.785,
    "swell": null,
    "vaga": null,
-   "hora": "2027-01-02T08:21-03:00",
+   "hora": "2027-01-02T09:21-03:00",
    "tipo": "medido",
    "fonte": "rj-4",
    "fonte_txt": "boia RJ-4, perto de Copacabana (SiMCosta)",
-   "temp_agua": 25.07,
+   "temp_agua": 26.82,
    "vento": {
-    "kmh": 11,
-    "direcao": 114.985,
+    "kmh": 13,
+    "direcao": 126.985,
     "rumo": "SE",
     "lado": "maral"
    },
    "chave": "rj-4",
    "serie": [
-    [
-     "2026-12-31T09:00-03:00",
-     0.68
-    ],
     [
      "2026-12-31T10:00-03:00",
      0.59
@@ -2199,6 +2191,10 @@
     [
      "2027-01-02T08:00-03:00",
      1.13
+    ],
+    [
+     "2027-01-02T09:00-03:00",
+     0.94
     ]
    ],
    "curto": "Copacabana",
