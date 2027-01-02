@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizado": "2027-01-02T05:48-03:00",
+ "atualizado": "2027-01-02T06:24-03:00",
  "veredito_publicado": false,
  "condicao": "dia-bom",
  "textos": {
@@ -16,7 +16,7 @@
   },
   "surfista": {
    "titulo": "MAR COM ONDA",
-   "frase": "Vaga de vento de sudeste, 1,0 m e 7 s. Vento nordeste de 8 km/h, terral: alisa a onda."
+   "frase": "Vaga de vento de sul, 1,1 m e 10 s. Vento nordeste de 8 km/h, terral: alisa a onda."
   }
  },
  "sem_calor": null,
@@ -35,38 +35,38 @@
    },
    "surfista": {
     "titulo": "ONDAS MÉDIAS",
-    "frase": "Ondas de 1,0 m, formadas pelo vento, vindas do sudeste, a cada 7 segundos. Vento nordeste de 8 km/h, da terra para o mar (terral): deixa a onda lisa."
+    "frase": "Ondas de 1,1 m, formadas pelo vento, vindas do sul, a cada 10 segundos. Vento nordeste de 8 km/h, da terra para o mar (terral): deixa a onda lisa."
    }
   },
   "reserva": null
  },
  "nota": null,
  "mar": {
-  "altura": 1.27,
-  "periodo": 7.11,
-  "direcao": 138.28,
+  "altura": 1.33,
+  "periodo": 9.85,
+  "direcao": 161.79,
   "swell": {
-   "altura": 0.83,
-   "periodo": 11.13,
-   "direcao": 155.42,
-   "rumo": "SE"
+   "altura": 0.75,
+   "periodo": 10.67,
+   "direcao": 182.65,
+   "rumo": "S"
   },
   "vaga": {
-   "altura": 0.97,
-   "periodo": 7.11,
-   "direcao": 135.18,
-   "rumo": "SE"
+   "altura": 1.1,
+   "periodo": 9.85,
+   "direcao": 188.43,
+   "rumo": "S"
   },
-  "hora": "2027-01-02T05:30-03:00",
+  "hora": "2027-01-02T06:00-03:00",
   "tipo": "medido",
   "fonte": "ilha-do-pai",
   "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
   "temp_agua": null,
   "reserva": false,
-  "rumo": "SE",
+  "rumo": "S",
   "tamanho": "com onda",
-  "energia": 1014,
-  "potencia": 5.6
+  "energia": 1112,
+  "potencia": 8.5
  },
  "vento": {
   "kmh": 8,
@@ -77,9 +77,9 @@
   "lado": "terral"
  },
  "tempo": {
-  "temp": 26,
-  "indice": 27,
-  "hora": "2027-01-02T05:00-03:00",
+  "temp": 27,
+  "indice": 29,
+  "hora": "2027-01-02T06:00-03:00",
   "fonte": "INMET, estação Niterói",
   "resumo": "Muitas nuvens"
  },
@@ -1582,13 +1582,13 @@
  },
  "fontes": {
   "boias:ilha-do-pai": {
-   "ok": "2027-01-02T05:48-03:00",
+   "ok": "2027-01-02T06:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "boias:rj-4": {
-   "ok": "2027-01-02T05:48-03:00",
+   "ok": "2027-01-02T06:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1613,7 +1613,7 @@
   },
   "inpe": {
    "ok": "2027-01-01T20:24-03:00",
-   "falhas": 8,
+   "falhas": 9,
    "fora_desde": "2027-01-02T02:24-03:00",
    "erro": "FonteFalhou: previsao do INPE velha"
   },
@@ -1624,7 +1624,7 @@
    "erro": null
   },
   "estacao": {
-   "ok": "2027-01-02T05:24-03:00",
+   "ok": "2027-01-02T06:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1636,7 +1636,7 @@
    "erro": null
   },
   "metar": {
-   "ok": "2027-01-02T05:24-03:00",
+   "ok": "2027-01-02T06:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1654,19 +1654,19 @@
    "erro": null
   },
   "idap": {
-   "ok": "2027-01-02T05:24-03:00",
+   "ok": "2027-01-02T06:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "inmet": {
-   "ok": "2027-01-02T05:24-03:00",
+   "ok": "2027-01-02T06:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "marinha": {
-   "ok": "2027-01-02T05:24-03:00",
+   "ok": "2027-01-02T06:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1684,22 +1684,22 @@
  },
  "boias": [
   {
-   "altura": 1.27,
-   "periodo": 7.11,
-   "direcao": 138.28,
+   "altura": 1.33,
+   "periodo": 9.85,
+   "direcao": 161.79,
    "swell": {
-    "altura": 0.83,
-    "periodo": 11.13,
-    "direcao": 155.42,
-    "rumo": "SE"
+    "altura": 0.75,
+    "periodo": 10.67,
+    "direcao": 182.65,
+    "rumo": "S"
    },
    "vaga": {
-    "altura": 0.97,
-    "periodo": 7.11,
-    "direcao": 135.18,
-    "rumo": "SE"
+    "altura": 1.1,
+    "periodo": 9.85,
+    "direcao": 188.43,
+    "rumo": "S"
    },
-   "hora": "2027-01-02T05:30-03:00",
+   "hora": "2027-01-02T06:00-03:00",
    "tipo": "medido",
    "fonte": "ilha-do-pai",
    "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -1898,17 +1898,17 @@
     [
      "2027-01-02T05:00-03:00",
      1.32
+    ],
+    [
+     "2027-01-02T06:00-03:00",
+     1.33
     ]
    ],
    "curto": "Ilha do Pai",
    "sigla": "CDRJ-1",
    "lugar": "Mar aberto em frente a Niterói, a uns 6 km da praia",
-   "rumo": "SE",
+   "rumo": "S",
    "previsto": [
-    [
-     "2026-12-31T06:00-03:00",
-     1.09
-    ],
     [
      "2026-12-31T09:00-03:00",
      0.99
