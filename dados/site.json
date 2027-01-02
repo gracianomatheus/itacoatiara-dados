@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizado": "2027-01-01T22:24-03:00",
+ "atualizado": "2027-01-01T22:48-03:00",
  "veredito_publicado": false,
  "condicao": "chuva",
  "textos": {
@@ -16,28 +16,28 @@
   },
   "surfista": {
    "titulo": "MAR PEQUENO",
-   "frase": "Vaga de vento de sul, 0,9 m e 7 s. Vento sudoeste de 7 km/h, do mar: mexe a onda."
+   "frase": "Vaga de vento de sul, 0,9 m e 8 s. Vento sudeste de 8 km/h, do mar: mexe a onda."
   }
  },
  "sem_calor": null,
  "nota": null,
  "mar": {
   "altura": 0.99,
-  "periodo": 6.92,
-  "direcao": 168.07,
+  "periodo": 7.53,
+  "direcao": 167.78,
   "swell": {
    "altura": 0.42,
    "periodo": 12.19,
-   "direcao": 157.19,
+   "direcao": 146.54,
    "rumo": "SE"
   },
   "vaga": {
    "altura": 0.89,
-   "periodo": 6.92,
-   "direcao": 196.5,
+   "periodo": 7.53,
+   "direcao": 202.25,
    "rumo": "S"
   },
-  "hora": "2027-01-01T22:00-03:00",
+  "hora": "2027-01-01T22:30-03:00",
   "tipo": "medido",
   "fonte": "ilha-do-pai",
   "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -46,14 +46,14 @@
   "rumo": "S",
   "tamanho": "pequeno",
   "energia": 616,
-  "potencia": 3.3
+  "potencia": 3.6
  },
  "vento": {
-  "kmh": 7,
-  "direcao": 203.985,
-  "hora": "2027-01-01T21:21-03:00",
+  "kmh": 8,
+  "direcao": 156.985,
+  "hora": "2027-01-01T22:21-03:00",
   "fonte": "boia RJ-4, perto de Copacabana (SiMCosta)",
-  "rumo": "SW",
+  "rumo": "SE",
   "lado": "maral"
  },
  "tempo": {
@@ -1312,13 +1312,13 @@
  },
  "fontes": {
   "boias:ilha-do-pai": {
-   "ok": "2027-01-01T22:24-03:00",
+   "ok": "2027-01-01T22:48-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "boias:rj-4": {
-   "ok": "2027-01-01T22:24-03:00",
+   "ok": "2027-01-01T22:48-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1378,19 +1378,19 @@
    "erro": null
   },
   "agua": {
-   "ok": "2027-01-01T21:48-03:00",
+   "ok": "2027-01-01T22:48-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "idap": {
-   "ok": "2027-01-01T22:24-03:00",
+   "ok": "2027-01-01T22:48-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "inmet": {
-   "ok": "2027-01-01T22:24-03:00",
+   "ok": "2027-01-01T22:48-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1409,27 +1409,27 @@
   "mostrando": "ilha-do-pai"
  },
  "temp_agua": {
-  "valor": 26.3,
+  "valor": 25.24,
   "fonte": "boia RJ-4, perto de Copacabana (SiMCosta)"
  },
  "boias": [
   {
    "altura": 0.99,
-   "periodo": 6.92,
-   "direcao": 168.07,
+   "periodo": 7.53,
+   "direcao": 167.78,
    "swell": {
     "altura": 0.42,
     "periodo": 12.19,
-    "direcao": 157.19,
+    "direcao": 146.54,
     "rumo": "SE"
    },
    "vaga": {
     "altura": 0.89,
-    "periodo": 6.92,
-    "direcao": 196.5,
+    "periodo": 7.53,
+    "direcao": 202.25,
     "rumo": "S"
    },
-   "hora": "2027-01-01T22:00-03:00",
+   "hora": "2027-01-01T22:30-03:00",
    "tipo": "medido",
    "fonte": "ilha-do-pai",
    "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -1437,10 +1437,6 @@
    "vento": null,
    "chave": "ilha-do-pai",
    "serie": [
-    [
-     "2026-12-30T22:00-03:00",
-     0.98
-    ],
     [
      "2026-12-30T23:00-03:00",
      0.9
@@ -1702,32 +1698,32 @@
     [
      "2027-01-01T21:00-03:00",
      1.0
+    ],
+    [
+     "2027-01-02T00:00-03:00",
+     1.13
     ]
    ]
   },
   {
-   "altura": 0.71,
-   "periodo": 7.1,
-   "direcao": 131.685,
+   "altura": 0.79,
+   "periodo": 7.4,
+   "direcao": 169.085,
    "swell": null,
    "vaga": null,
-   "hora": "2027-01-01T21:21-03:00",
+   "hora": "2027-01-01T22:21-03:00",
    "tipo": "medido",
    "fonte": "rj-4",
    "fonte_txt": "boia RJ-4, perto de Copacabana (SiMCosta)",
-   "temp_agua": 26.3,
+   "temp_agua": 25.24,
    "vento": {
-    "kmh": 7,
-    "direcao": 203.985,
-    "rumo": "SW",
+    "kmh": 8,
+    "direcao": 156.985,
+    "rumo": "SE",
     "lado": "maral"
    },
    "chave": "rj-4",
    "serie": [
-    [
-     "2026-12-30T22:00-03:00",
-     0.86
-    ],
     [
      "2026-12-30T23:00-03:00",
      0.82
@@ -1907,12 +1903,16 @@
     [
      "2027-01-01T21:00-03:00",
      0.71
+    ],
+    [
+     "2027-01-01T22:00-03:00",
+     0.8
     ]
    ],
    "curto": "Copacabana",
    "sigla": "RJ-4",
    "lugar": "Do outro lado da entrada da baía, perto de Copacabana",
-   "rumo": "SE",
+   "rumo": "S",
    "previsto": []
   }
  ]
