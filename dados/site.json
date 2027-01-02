@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizado": "2027-01-01T22:48-03:00",
+ "atualizado": "2027-01-01T23:23-03:00",
  "veredito_publicado": false,
  "condicao": "chuva",
  "textos": {
@@ -15,38 +15,58 @@
    "frase": "Há aviso oficial de chuva. Se já estiver na praia, saia da água ao primeiro trovão."
   },
   "surfista": {
-   "titulo": "MAR PEQUENO",
-   "frase": "Vaga de vento de sul, 0,9 m e 8 s. Vento sudeste de 8 km/h, do mar: mexe a onda."
+   "titulo": "MAR COM ONDA",
+   "frase": "Vaga de vento de sudeste, 0,9 m e 7 s. Vento sudeste de 8 km/h, do mar: mexe a onda."
   }
  },
  "sem_calor": null,
+ "v4": {
+  "condicao": "chuva",
+  "textos": {
+   "morador": {
+    "titulo": "AVISO DE CHUVA",
+    "frase": "Há aviso oficial: pode chover forte. Se trovejar, saia da água e da areia."
+   },
+   "visitante": {
+    "pergunta": "Como está a praia hoje?",
+    "grande": "CHUVA",
+    "sub": "AVISO OFICIAL",
+    "frase": "Há aviso oficial: pode chover forte. Se estiver na praia, saia da água e da areia ao primeiro trovão."
+   },
+   "surfista": {
+    "titulo": "ONDAS MÉDIAS",
+    "frase": "Ondas de 0,9 m, formadas pelo vento, vindas do sudeste, a cada 7 segundos. Vento sudeste de 8 km/h, do mar para a terra (maral): bagunça a onda."
+   }
+  },
+  "reserva": null
+ },
  "nota": null,
  "mar": {
-  "altura": 0.99,
-  "periodo": 7.53,
-  "direcao": 167.78,
+  "altura": 1.02,
+  "periodo": 6.74,
+  "direcao": 151.03,
   "swell": {
-   "altura": 0.42,
+   "altura": 0.43,
    "periodo": 12.19,
-   "direcao": 146.54,
+   "direcao": 135.43,
    "rumo": "SE"
   },
   "vaga": {
-   "altura": 0.89,
-   "periodo": 7.53,
-   "direcao": 202.25,
-   "rumo": "S"
+   "altura": 0.92,
+   "periodo": 6.74,
+   "direcao": 153.84,
+   "rumo": "SE"
   },
-  "hora": "2027-01-01T22:30-03:00",
+  "hora": "2027-01-01T22:50-03:00",
   "tipo": "medido",
   "fonte": "ilha-do-pai",
   "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
   "temp_agua": null,
   "reserva": false,
-  "rumo": "S",
-  "tamanho": "pequeno",
-  "energia": 616,
-  "potencia": 3.6
+  "rumo": "SE",
+  "tamanho": "com onda",
+  "energia": 654,
+  "potencia": 3.4
  },
  "vento": {
   "kmh": 8,
@@ -57,9 +77,9 @@
   "lado": "maral"
  },
  "tempo": {
-  "temp": 29,
+  "temp": 28,
   "indice": 32,
-  "hora": "2027-01-01T22:00-03:00",
+  "hora": "2027-01-01T23:00-03:00",
   "fonte": "INMET, estação Niterói",
   "resumo": "Muitas nuvens com chuva isolada"
  },
@@ -1312,31 +1332,31 @@
  },
  "fontes": {
   "boias:ilha-do-pai": {
-   "ok": "2027-01-01T22:48-03:00",
+   "ok": "2027-01-01T23:23-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "boias:rj-4": {
-   "ok": "2027-01-01T22:48-03:00",
+   "ok": "2027-01-01T23:23-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "noaa": {
-   "ok": "2027-01-01T22:24-03:00",
+   "ok": "2027-01-01T23:23-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "gfs": {
-   "ok": "2027-01-01T22:24-03:00",
+   "ok": "2027-01-01T23:23-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "ecmwf": {
-   "ok": "2027-01-01T21:24-03:00",
+   "ok": "2027-01-01T23:23-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1354,19 +1374,19 @@
    "erro": null
   },
   "estacao": {
-   "ok": "2027-01-01T22:24-03:00",
+   "ok": "2027-01-01T23:23-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "previsao_inmet": {
-   "ok": "2027-01-01T22:24-03:00",
+   "ok": "2027-01-01T23:23-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "metar": {
-   "ok": "2027-01-01T22:24-03:00",
+   "ok": "2027-01-01T23:23-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1384,19 +1404,19 @@
    "erro": null
   },
   "idap": {
-   "ok": "2027-01-01T22:48-03:00",
+   "ok": "2027-01-01T23:23-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "inmet": {
-   "ok": "2027-01-01T22:48-03:00",
+   "ok": "2027-01-01T23:23-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "marinha": {
-   "ok": "2027-01-01T22:24-03:00",
+   "ok": "2027-01-01T23:23-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1414,22 +1434,22 @@
  },
  "boias": [
   {
-   "altura": 0.99,
-   "periodo": 7.53,
-   "direcao": 167.78,
+   "altura": 1.02,
+   "periodo": 6.74,
+   "direcao": 151.03,
    "swell": {
-    "altura": 0.42,
+    "altura": 0.43,
     "periodo": 12.19,
-    "direcao": 146.54,
+    "direcao": 135.43,
     "rumo": "SE"
    },
    "vaga": {
-    "altura": 0.89,
-    "periodo": 7.53,
-    "direcao": 202.25,
-    "rumo": "S"
+    "altura": 0.92,
+    "periodo": 6.74,
+    "direcao": 153.84,
+    "rumo": "SE"
    },
-   "hora": "2027-01-01T22:30-03:00",
+   "hora": "2027-01-01T22:50-03:00",
    "tipo": "medido",
    "fonte": "ilha-do-pai",
    "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -1628,12 +1648,16 @@
     [
      "2027-01-01T22:00-03:00",
      0.99
+    ],
+    [
+     "2027-01-01T23:00-03:00",
+     1.02
     ]
    ],
    "curto": "Ilha do Pai",
    "sigla": "CDRJ-1",
    "lugar": "Mar aberto em frente a Niterói, a uns 6 km da praia",
-   "rumo": "S",
+   "rumo": "SE",
    "previsto": [
     [
      "2026-12-31T00:00-03:00",
