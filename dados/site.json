@@ -1,18 +1,18 @@
 {
  "versao": 1,
- "atualizado": "2027-01-02T08:00-03:00",
+ "atualizado": "2027-01-02T08:24-03:00",
  "veredito_publicado": false,
  "condicao": "dia-bom",
  "textos": {
   "morador": {
    "titulo": "MAR COM ONDA",
-   "frase": "Ondas de 1,4 m e água própria. A praia principal puxa: banho na Prainha ou no raso."
+   "frase": "Ondas de 1,5 m e água própria. A praia principal puxa: banho na Prainha ou no raso."
   },
   "visitante": {
    "pergunta": "Como está a praia hoje?",
    "grande": "MAR",
    "sub": "COM ONDA",
-   "frase": "Ondas de 1,4 m. A praia principal puxa mesmo em dia assim: banho só na Prainha ou no raso."
+   "frase": "Ondas de 1,5 m. A praia principal puxa mesmo em dia assim: banho só na Prainha ou no raso."
   },
   "surfista": {
    "titulo": "MAR COM ONDA",
@@ -25,13 +25,13 @@
   "textos": {
    "morador": {
     "titulo": "ONDAS MÉDIAS",
-    "frase": "Ondas de 1,4 m e água própria para banho. O Praião tem correnteza forte: entre só na Prainha."
+    "frase": "Ondas de 1,5 m e água própria para banho. O Praião tem correnteza forte: entre só na Prainha."
    },
    "visitante": {
     "pergunta": "Como está a praia hoje?",
     "grande": "ONDAS",
     "sub": "MÉDIAS",
-    "frase": "Ondas de 1,4 m. Mesmo em dia assim, o Praião, que é a praia principal, tem correnteza forte. Entre só na Prainha, à direita de quem olha para o mar."
+    "frase": "Ondas de 1,5 m. Mesmo em dia assim, o Praião, que é a praia principal, tem correnteza forte. Entre só na Prainha, à direita de quem olha para o mar."
    },
    "surfista": {
     "titulo": "ONDAS MÉDIAS",
@@ -42,22 +42,22 @@
  },
  "nota": null,
  "mar": {
-  "altura": 1.42,
+  "altura": 1.47,
   "periodo": 9.85,
-  "direcao": 161.12,
+  "direcao": 159.75,
   "swell": {
-   "altura": 0.81,
+   "altura": 0.88,
    "periodo": 11.13,
-   "direcao": 160.75,
+   "direcao": 163.4,
    "rumo": "S"
   },
   "vaga": {
-   "altura": 1.17,
+   "altura": 1.18,
    "periodo": 9.85,
-   "direcao": 180.91,
+   "direcao": 183.79,
    "rumo": "S"
   },
-  "hora": "2027-01-02T07:50-03:00",
+  "hora": "2027-01-02T08:00-03:00",
   "tipo": "medido",
   "fonte": "ilha-do-pai",
   "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -65,8 +65,8 @@
   "reserva": false,
   "rumo": "S",
   "tamanho": "com onda",
-  "energia": 1267,
-  "potencia": 9.7
+  "energia": 1358,
+  "potencia": 10.4
  },
  "vento": {
   "kmh": 9,
@@ -109,14 +109,6 @@
  "mare": {
   "fonte": "modelo Open-Meteo",
   "eventos": [
-   {
-    "t": "2027-01-01T08:50-03:00",
-    "tipo": "cheia"
-   },
-   {
-    "t": "2027-01-01T15:54-03:00",
-    "tipo": "baixa"
-   },
    {
     "t": "2027-01-01T22:30-03:00",
     "tipo": "cheia"
@@ -187,6 +179,14 @@
    },
    {
     "t": "2027-01-06T08:23-03:00",
+    "tipo": "baixa"
+   },
+   {
+    "t": "2027-01-06T13:36-03:00",
+    "tipo": "cheia"
+   },
+   {
+    "t": "2027-01-06T20:15-03:00",
     "tipo": "baixa"
    }
   ]
@@ -1552,13 +1552,13 @@
  },
  "fontes": {
   "boias:ilha-do-pai": {
-   "ok": "2027-01-02T08:00-03:00",
+   "ok": "2027-01-02T08:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "boias:rj-4": {
-   "ok": "2027-01-02T08:00-03:00",
+   "ok": "2027-01-02T08:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1583,12 +1583,12 @@
   },
   "inpe": {
    "ok": "2027-01-01T20:24-03:00",
-   "falhas": 13,
+   "falhas": 14,
    "fora_desde": "2027-01-02T02:24-03:00",
    "erro": "FonteFalhou: previsao do INPE velha"
   },
   "open-meteo-mar": {
-   "ok": "2027-01-01T20:24-03:00",
+   "ok": "2027-01-02T08:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1600,7 +1600,7 @@
    "erro": null
   },
   "previsao_inmet": {
-   "ok": "2027-01-02T05:24-03:00",
+   "ok": "2027-01-02T08:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1636,7 +1636,7 @@
    "erro": null
   },
   "marinha": {
-   "ok": "2027-01-02T07:24-03:00",
+   "ok": "2027-01-02T08:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1654,22 +1654,22 @@
  },
  "boias": [
   {
-   "altura": 1.42,
+   "altura": 1.47,
    "periodo": 9.85,
-   "direcao": 161.12,
+   "direcao": 159.75,
    "swell": {
-    "altura": 0.81,
+    "altura": 0.88,
     "periodo": 11.13,
-    "direcao": 160.75,
+    "direcao": 163.4,
     "rumo": "S"
    },
    "vaga": {
-    "altura": 1.17,
+    "altura": 1.18,
     "periodo": 9.85,
-    "direcao": 180.91,
+    "direcao": 183.79,
     "rumo": "S"
    },
-   "hora": "2027-01-02T07:50-03:00",
+   "hora": "2027-01-02T08:00-03:00",
    "tipo": "medido",
    "fonte": "ilha-do-pai",
    "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -1871,7 +1871,7 @@
     ],
     [
      "2027-01-02T08:00-03:00",
-     1.42
+     1.47
     ]
    ],
    "curto": "Ilha do Pai",
