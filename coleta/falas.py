@@ -43,6 +43,7 @@ def textos(k, d, agora):
     chuva = "Choveu nas últimas 24 horas, e a chuva leva sujeira para o mar. O INEA recomenda esperar 24 horas para entrar na água."
     sem_agua = "%s. Não sabemos se a água está limpa: %s" % (ond, "a última análise do INEA é de %s. Naquele dia, estava %s para banho." % (dia, a["ultima"]) if dia else "ainda não temos análise do INEA.")
     vai = "Mar liso, vento fraco e água própria para banho. Confira se a BANDEIRA VERDE está na praia indicada pelos guarda-vidas. Se sim, dá pra entrar no mar. Dia raro no Praião, aproveite!"
+    liso = "%s e água própria para banho. Se tiver BANDEIRA VERDE, aproveite o Praião! Prefere mais tranquilidade? Vá na Prainha." % ond if h is not None and tamanho(h) == "liso" else None      # texto do Matheus, 01/01/2027
     mor = {
         "temporal": ("TEMPORAL", "Fique em casa. Se você mora perto de encosta e a sirene tocar, vá para o ponto de apoio da Defesa Civil. Dúvida ou perigo: ligue 199."),
         "ressaca": ("RESSACA", "Não entre no mar, não fique na beira nem suba a Pedra do Pampo. A onda pode bater lá em cima e levar você."),
@@ -55,7 +56,7 @@ def textos(k, d, agora):
         "choveu-ontem": ("CHUVA RECENTE", chuva),
         "agua-sem-dado": (" ".join(T or ()), sem_agua),
         "itacoaradise": ("HOJE VAI DAR PRAIA", vai),
-        "dia-bom": (" ".join(T or ()), "%s e água própria para banho. O Praião tem correnteza forte: entre só na Prainha." % ond),
+        "dia-bom": (" ".join(T or ()), liso or "%s e água própria para banho. O Praião tem correnteza forte: entre só na Prainha." % ond),
     }[k]
     P, W = "Como está a praia hoje?", "Vale a viagem hoje?"
     vis = {
@@ -70,7 +71,7 @@ def textos(k, d, agora):
         "choveu-ontem": (P, "CHUVA", "RECENTE", chuva),
         "agua-sem-dado": (P, "ÁGUA", "SEM MEDIÇÃO", sem_agua),
         "itacoaradise": (P, "HOJE", "VAI DAR PRAIA", vai),
-        "dia-bom": (P,) + (T or ("", "")) + ("%s. Mesmo em dia assim, o Praião, que é a praia principal, tem correnteza forte. Entre só na Prainha, à direita de quem olha para o mar." % ond,),
+        "dia-bom": (P,) + (T or ("", "")) + (liso or "%s. Mesmo em dia assim, o Praião, que é a praia principal, tem correnteza forte. Entre só na Prainha, à direita de quem olha para o mar." % ond,),
     }[k]
     # nada grave pode ficar escondido atras de outra condicao
     extra = []
