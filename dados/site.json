@@ -1,72 +1,108 @@
 {
  "versao": 1,
- "atualizado": "2027-01-02T08:48-03:00",
+ "atualizado": "2027-01-02T09:24-03:00",
  "veredito_publicado": false,
- "condicao": "dia-bom",
+ "condicao": "calor",
  "textos": {
   "morador": {
-   "titulo": "MAR COM ONDA",
-   "frase": "Ondas de 1,4 m e água própria. A praia principal puxa: banho na Prainha ou no raso."
+   "titulo": "CALOR EXTREMO",
+   "frase": "Evite a areia e o sol das 10h às 16h. Beba água mesmo sem sede e cuide de crianças, idosos e animais. O mar está grande, com ondas de 1,5 m."
   },
   "visitante": {
    "pergunta": "Como está a praia hoje?",
-   "grande": "MAR",
-   "sub": "COM ONDA",
-   "frase": "Ondas de 1,4 m. A praia principal puxa mesmo em dia assim: banho só na Prainha ou no raso."
+   "grande": "CALOR",
+   "sub": "EXTREMO",
+   "frase": "Venha antes das 10h ou depois das 16h. Traga água, chapéu e protetor, e deixe a trilha para outro dia. O mar está grande, com ondas de 1,5 m."
   },
   "surfista": {
-   "titulo": "MAR COM ONDA",
-   "frase": "Vaga de vento de sul, 1,2 m e 10 s. Vento sudeste de 11 km/h, do mar: mexe a onda."
+   "titulo": "MAR GRANDE",
+   "frase": "Vaga de vento de sul, 1,3 m e 10 s. Vento sudeste de 11 km/h, do mar: mexe a onda. Calor extremo: evite das 10h às 16h."
   }
  },
- "sem_calor": null,
- "v4": {
-  "condicao": "dia-bom",
+ "sem_calor": {
+  "condicao": "mar-grande",
   "textos": {
    "morador": {
-    "titulo": "ONDAS MÉDIAS",
-    "frase": "Ondas de 1,4 m e água própria para banho. O Praião tem correnteza forte: entre só na Prainha."
+    "titulo": "MAR GRANDE",
+    "frase": "Ondas de 1,5 m. Banho não: a praia principal quebra com força na beira. É dia de assistir ao surfe."
    },
    "visitante": {
     "pergunta": "Como está a praia hoje?",
-    "grande": "ONDAS",
-    "sub": "MÉDIAS",
-    "frase": "Ondas de 1,4 m. Mesmo em dia assim, o Praião, que é a praia principal, tem correnteza forte. Entre só na Prainha, à direita de quem olha para o mar."
+    "grande": "MAR",
+    "sub": "GRANDE",
+    "frase": "Mar grande: ondas de 1,5 m, perigosas para banho. Venha pela vista e pelo surfe."
    },
    "surfista": {
-    "titulo": "ONDAS MÉDIAS",
-    "frase": "Ondas de 1,2 m, formadas pelo vento, vindas do sul, a cada 10 segundos. Vento sudeste de 11 km/h, do mar para a terra (maral), mas fraco: mexe pouco na onda."
+    "titulo": "MAR GRANDE",
+    "frase": "Vaga de vento de sul, 1,3 m e 10 s. Vento sudeste de 11 km/h, do mar: mexe a onda."
+   }
+  }
+ },
+ "v4": {
+  "condicao": "calor",
+  "textos": {
+   "morador": {
+    "titulo": "CALOR EXTREMO",
+    "frase": "Evite a areia e o sol das 10h às 16h. Beba água mesmo sem sede e cuide de crianças, idosos e animais. O mar está grande, com ondas de 1,5 m."
+   },
+   "visitante": {
+    "pergunta": "Como está a praia hoje?",
+    "grande": "CALOR",
+    "sub": "EXTREMO",
+    "frase": "Deixe para vir depois das 16h. Traga água, chapéu e protetor, e faça a trilha outro dia. O mar está grande, com ondas de 1,5 m."
+   },
+   "surfista": {
+    "titulo": "MAR GRANDE",
+    "frase": "Ondas de 1,3 m, formadas pelo vento, vindas do sul, a cada 10 segundos. Vento sudeste de 11 km/h, do mar para a terra (maral), mas fraco: mexe pouco na onda. Calor extremo: evite das 10h às 16h."
    }
   },
-  "reserva": null
+  "reserva": {
+   "condicao": "mar-grande",
+   "textos": {
+    "morador": {
+     "titulo": "NEM SE ATREVA!",
+     "frase": "Ondas de 1,5 m. Não entre no mar: a onda quebra com força na beira. É dia de assistir ao surfe."
+    },
+    "visitante": {
+     "pergunta": "Como está a praia hoje?",
+     "grande": "NEM",
+     "sub": "SE ATREVA!",
+     "frase": "Ondas de 1,5 m. É perigoso entrar no mar. Venha pela vista e para ver o surfe."
+    },
+    "surfista": {
+     "titulo": "MAR GRANDE",
+     "frase": "Ondas de 1,3 m, formadas pelo vento, vindas do sul, a cada 10 segundos. Vento sudeste de 11 km/h, do mar para a terra (maral), mas fraco: mexe pouco na onda."
+    }
+   }
+  }
  },
  "nota": null,
  "mar": {
-  "altura": 1.44,
+  "altura": 1.53,
   "periodo": 9.85,
-  "direcao": 172.97,
+  "direcao": 164.07,
   "swell": {
-   "altura": 0.78,
+   "altura": 0.84,
    "periodo": 10.24,
-   "direcao": 191.71,
+   "direcao": 178.08,
    "rumo": "S"
   },
   "vaga": {
-   "altura": 1.21,
+   "altura": 1.28,
    "periodo": 9.85,
-   "direcao": 194.15,
+   "direcao": 182.6,
    "rumo": "S"
   },
-  "hora": "2027-01-02T08:30-03:00",
+  "hora": "2027-01-02T09:10-03:00",
   "tipo": "medido",
   "fonte": "ilha-do-pai",
   "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
   "temp_agua": null,
   "reserva": false,
   "rumo": "S",
-  "tamanho": "com onda",
-  "energia": 1303,
-  "potencia": 10.0
+  "tamanho": "grande",
+  "energia": 1471,
+  "potencia": 11.3
  },
  "vento": {
   "kmh": 11,
@@ -78,8 +114,8 @@
  },
  "tempo": {
   "temp": 30,
-  "indice": 34,
-  "hora": "2027-01-02T08:00-03:00",
+  "indice": 33,
+  "hora": "2027-01-02T09:00-03:00",
   "fonte": "INMET, estação Niterói",
   "resumo": "Muitas nuvens"
  },
@@ -1547,43 +1583,59 @@
   }
  },
  "avisos": {
-  "lista": [],
+  "lista": [
+   {
+    "id": "idap-207016/2027",
+    "fonte": "Defesa Civil de Niterói",
+    "tipo": "calor",
+    "nivel": 3,
+    "gravidade": 2,
+    "inicio": "2027-01-02T09:11-03:00",
+    "fim": "2027-01-02T13:00-03:00",
+    "emitido": "2027-01-02T09:11-03:00",
+    "titulo": "Permanencia do Nivel 3 de calor neste sabado (02/01). Hidrate-se, use roupas leves e aplique protetor solar. Em caso de emergencia, 199.",
+    "texto": "Defesa civil de Niterói informa: Devido aos registros de temperatura do ar elevados e umidade relativa nos últimos dias, o Nível de Calor está no NÍVEL 3.",
+    "orientacao": "Crianças, idosos e animais de estimação precisam de cuidado redobrado Mantenha-se em locais frescos Beba bastante água e evite ficar exposto ao sol nos horários mais quentes do dia Opte por refeições leves e alimentos ricos em água, como frutas, verduras e legumes; Use roupas leves e claras, aplique protetor solar, utilize chapéu ou sombrinha e procure permanecer na sombra sempre que possível.",
+    "url": null,
+    "rotulo": "Alerta"
+   }
+  ],
   "sem_verificar": []
  },
  "fontes": {
   "boias:ilha-do-pai": {
-   "ok": "2027-01-02T08:48-03:00",
+   "ok": "2027-01-02T09:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "boias:rj-4": {
-   "ok": "2027-01-02T08:48-03:00",
+   "ok": "2027-01-02T09:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "noaa": {
-   "ok": "2027-01-02T08:00-03:00",
+   "ok": "2027-01-02T09:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "gfs": {
-   "ok": "2027-01-02T08:00-03:00",
+   "ok": "2027-01-02T09:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "ecmwf": {
-   "ok": "2027-01-02T07:24-03:00",
+   "ok": "2027-01-02T09:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "inpe": {
    "ok": "2027-01-01T20:24-03:00",
-   "falhas": 15,
+   "falhas": 16,
    "fora_desde": "2027-01-02T02:24-03:00",
    "erro": "FonteFalhou: previsao do INPE velha"
   },
@@ -1594,7 +1646,7 @@
    "erro": null
   },
   "estacao": {
-   "ok": "2027-01-02T08:48-03:00",
+   "ok": "2027-01-02T09:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1606,7 +1658,7 @@
    "erro": null
   },
   "metar": {
-   "ok": "2027-01-02T08:48-03:00",
+   "ok": "2027-01-02T09:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1618,25 +1670,25 @@
    "erro": null
   },
   "agua": {
-   "ok": "2027-01-02T08:00-03:00",
+   "ok": "2027-01-02T09:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "idap": {
-   "ok": "2027-01-02T08:48-03:00",
+   "ok": "2027-01-02T09:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "inmet": {
-   "ok": "2027-01-02T08:48-03:00",
+   "ok": "2027-01-02T09:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "marinha": {
-   "ok": "2027-01-02T08:24-03:00",
+   "ok": "2027-01-02T09:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1654,22 +1706,22 @@
  },
  "boias": [
   {
-   "altura": 1.44,
+   "altura": 1.53,
    "periodo": 9.85,
-   "direcao": 172.97,
+   "direcao": 164.07,
    "swell": {
-    "altura": 0.78,
+    "altura": 0.84,
     "periodo": 10.24,
-    "direcao": 191.71,
+    "direcao": 178.08,
     "rumo": "S"
    },
    "vaga": {
-    "altura": 1.21,
+    "altura": 1.28,
     "periodo": 9.85,
-    "direcao": 194.15,
+    "direcao": 182.6,
     "rumo": "S"
    },
-   "hora": "2027-01-02T08:30-03:00",
+   "hora": "2027-01-02T09:10-03:00",
    "tipo": "medido",
    "fonte": "ilha-do-pai",
    "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -1868,6 +1920,10 @@
     [
      "2027-01-02T08:00-03:00",
      1.47
+    ],
+    [
+     "2027-01-02T09:00-03:00",
+     1.49
     ]
    ],
    "curto": "Ilha do Pai",
@@ -1875,10 +1931,6 @@
    "lugar": "Mar aberto em frente a Niterói, a uns 6 km da praia",
    "rumo": "S",
    "previsto": [
-    [
-     "2026-12-31T09:00-03:00",
-     0.99
-    ],
     [
      "2026-12-31T12:00-03:00",
      0.95

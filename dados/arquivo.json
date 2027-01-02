@@ -1,5 +1,17 @@
 [
  {
+  "id": "idap-207016/2027",
+  "fonte": "Defesa Civil de Niterói",
+  "tipo": "calor",
+  "gravidade": 2,
+  "rotulo": "Alerta",
+  "inicio": "2027-01-02T09:11-03:00",
+  "fim": "2027-01-02T13:00-03:00",
+  "titulo": "Permanencia do Nivel 3 de calor neste sabado (02/01). Hidrate-se, use roupas leves e aplique protetor solar. Em caso de emergencia, 199.",
+  "texto": "Defesa civil de Niterói informa: Devido aos registros de temperatura do ar elevados e umidade relativa nos últimos dias, o Nível de Calor está no NÍVEL 3.",
+  "url": null
+ },
+ {
   "id": "idap-206798/2027",
   "fonte": "Defesa Civil de Niterói",
   "tipo": "calor",

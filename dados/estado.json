@@ -1,39 +1,39 @@
 {
  "fontes": {
   "boias:ilha-do-pai": {
-   "tentou": "2027-01-02T08:48-03:00",
-   "ok": "2027-01-02T08:48-03:00",
+   "tentou": "2027-01-02T09:24-03:00",
+   "ok": "2027-01-02T09:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "boias:rj-4": {
-   "tentou": "2027-01-02T08:48-03:00",
-   "ok": "2027-01-02T08:48-03:00",
+   "tentou": "2027-01-02T09:24-03:00",
+   "ok": "2027-01-02T09:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "noaa": {
-   "tentou": "2027-01-02T08:00-03:00",
-   "ok": "2027-01-02T08:00-03:00",
+   "tentou": "2027-01-02T09:24-03:00",
+   "ok": "2027-01-02T09:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "gfs": {
-   "tentou": "2027-01-02T08:00-03:00",
-   "ok": "2027-01-02T08:00-03:00",
+   "tentou": "2027-01-02T09:24-03:00",
+   "ok": "2027-01-02T09:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "ecmwf": {
-   "tentou": "2027-01-02T07:24-03:00",
-   "ok": "2027-01-02T07:24-03:00",
+   "tentou": "2027-01-02T09:24-03:00",
+   "ok": "2027-01-02T09:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "inpe": {
-   "tentou": "2027-01-02T08:48-03:00",
+   "tentou": "2027-01-02T09:24-03:00",
    "ok": "2027-01-01T20:24-03:00",
-   "falhas": 15,
+   "falhas": 16,
    "erro": "FonteFalhou: previsao do INPE velha",
    "fora_desde": "2027-01-02T02:24-03:00"
   },
@@ -44,8 +44,8 @@
    "erro": null
   },
   "estacao": {
-   "tentou": "2027-01-02T08:48-03:00",
-   "ok": "2027-01-02T08:48-03:00",
+   "tentou": "2027-01-02T09:24-03:00",
+   "ok": "2027-01-02T09:24-03:00",
    "falhas": 0,
    "erro": null
   },
@@ -56,8 +56,8 @@
    "erro": null
   },
   "metar": {
-   "tentou": "2027-01-02T08:48-03:00",
-   "ok": "2027-01-02T08:48-03:00",
+   "tentou": "2027-01-02T09:24-03:00",
+   "ok": "2027-01-02T09:24-03:00",
    "falhas": 0,
    "erro": null
   },
@@ -68,46 +68,46 @@
    "erro": null
   },
   "agua": {
-   "tentou": "2027-01-02T08:00-03:00",
+   "tentou": "2027-01-02T09:24-03:00",
    "erro": null,
    "falhas": 0,
-   "ok": "2027-01-02T08:00-03:00"
+   "ok": "2027-01-02T09:24-03:00"
   },
   "idap": {
-   "tentou": "2027-01-02T08:48-03:00",
-   "ok": "2027-01-02T08:48-03:00",
+   "tentou": "2027-01-02T09:24-03:00",
+   "ok": "2027-01-02T09:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "inmet": {
-   "tentou": "2027-01-02T08:48-03:00",
-   "ok": "2027-01-02T08:48-03:00",
+   "tentou": "2027-01-02T09:24-03:00",
+   "ok": "2027-01-02T09:24-03:00",
    "falhas": 0,
    "erro": null
   },
   "marinha": {
-   "tentou": "2027-01-02T08:24-03:00",
-   "ok": "2027-01-02T08:24-03:00",
+   "tentou": "2027-01-02T09:24-03:00",
+   "ok": "2027-01-02T09:24-03:00",
    "falhas": 0,
    "erro": null
   }
  },
  "cache": {
   "boias:ilha-do-pai": {
-   "altura": 1.44,
+   "altura": 1.53,
    "periodo": 9.85,
-   "direcao": 172.97,
+   "direcao": 164.07,
    "swell": {
-    "altura": 0.78,
+    "altura": 0.84,
     "periodo": 10.24,
-    "direcao": 191.71
+    "direcao": 178.08
    },
    "vaga": {
-    "altura": 1.21,
+    "altura": 1.28,
     "periodo": 9.85,
-    "direcao": 194.15
+    "direcao": 182.6
    },
-   "hora": "2027-01-02T08:30-03:00",
+   "hora": "2027-01-02T09:10-03:00",
    "tipo": "medido",
    "fonte": "ilha-do-pai",
    "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -7424,14 +7424,14 @@
   },
   "estacao": {
    "temp": 30,
-   "umidade": 69.0,
-   "indice": 34,
+   "umidade": 65.0,
+   "indice": 33,
    "chuva": 0.0,
-   "hora": "2027-01-02T08:00-03:00",
+   "hora": "2027-01-02T09:00-03:00",
    "fonte": "INMET, estação Niterói",
    "vento": {
-    "kmh": 4,
-    "direcao": 75.0
+    "kmh": 5,
+    "direcao": 122.0
    }
   },
   "previsao_inmet": {
@@ -7440,12 +7440,12 @@
    "minima": 25.0
   },
   "metar": {
-   "hora": "2027-01-02T08:00-03:00",
+   "hora": "2027-01-02T09:00-03:00",
    "fonte": "METAR, aeroporto Santos Dumont",
    "temp": 29,
    "vento": {
-    "kmh": 7,
-    "direcao": 120.0
+    "kmh": 9,
+    "direcao": 150.0
    }
   },
   "open-meteo-tempo": {
@@ -7459,7 +7459,22 @@
    },
    "chuva24": 0.0
   },
-  "idap": [],
+  "idap": [
+   {
+    "id": "idap-207016/2027",
+    "fonte": "Defesa Civil de Niterói",
+    "tipo": "calor",
+    "nivel": 3,
+    "gravidade": 2,
+    "inicio": "2027-01-02T09:11-03:00",
+    "fim": "2027-01-02T13:00-03:00",
+    "emitido": "2027-01-02T09:11-03:00",
+    "titulo": "Permanencia do Nivel 3 de calor neste sabado (02/01). Hidrate-se, use roupas leves e aplique protetor solar. Em caso de emergencia, 199.",
+    "texto": "Defesa civil de Niterói informa: Devido aos registros de temperatura do ar elevados e umidade relativa nos últimos dias, o Nível de Calor está no NÍVEL 3.",
+    "orientacao": "Crianças, idosos e animais de estimação precisam de cuidado redobrado\nMantenha-se em locais frescos\nBeba bastante água e evite ficar exposto ao sol nos horários mais quentes do dia\nOpte por refeições leves e alimentos ricos em água, como frutas, verduras e legumes; \nUse roupas leves e claras, aplique protetor solar, utilize chapéu ou sombrinha e procure permanecer na sombra sempre que possível.",
+    "url": null
+   }
+  ],
   "inmet": [],
   "marinha": [],
   "agua": {
@@ -7499,20 +7514,20 @@
  },
  "paineis": {
   "ilha-do-pai": {
-   "altura": 1.44,
+   "altura": 1.53,
    "periodo": 9.85,
-   "direcao": 172.97,
+   "direcao": 164.07,
    "swell": {
-    "altura": 0.78,
+    "altura": 0.84,
     "periodo": 10.24,
-    "direcao": 191.71
+    "direcao": 178.08
    },
    "vaga": {
-    "altura": 1.21,
+    "altura": 1.28,
     "periodo": 9.85,
-    "direcao": 194.15
+    "direcao": 182.6
    },
-   "hora": "2027-01-02T08:30-03:00",
+   "hora": "2027-01-02T09:10-03:00",
    "tipo": "medido",
    "fonte": "ilha-do-pai",
    "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -7711,6 +7726,10 @@
     [
      "2027-01-02T08:00-03:00",
      1.47
+    ],
+    [
+     "2027-01-02T09:00-03:00",
+     1.49
     ]
    ],
    "curto": "Ilha do Pai",
@@ -8101,6 +8120,10 @@
    "1798880400": [
     1.33,
     0
+   ],
+   "1798891200": [
+    1.49,
+    0
    ]
   },
   "previsto": {
@@ -8488,7 +8511,6 @@
   "mostrando": "ilha-do-pai"
  },
  "chuva": {
-  "2026-12-30T09:00-03:00": 0.0,
   "2026-12-30T10:00-03:00": 0.0,
   "2026-12-30T11:00-03:00": 0.0,
   "2026-12-30T12:00-03:00": 0.0,
@@ -8559,8 +8581,25 @@
   "2027-01-02T05:00-03:00": 0.0,
   "2027-01-02T06:00-03:00": 0.0,
   "2027-01-02T07:00-03:00": 0.0,
-  "2027-01-02T08:00-03:00": 0.0
+  "2027-01-02T08:00-03:00": 0.0,
+  "2027-01-02T09:00-03:00": 0.0
  },
- "avisos": [],
- "estado_do_tempo": "normal"
+ "avisos": [
+  {
+   "id": "idap-207016/2027",
+   "fonte": "Defesa Civil de Niterói",
+   "tipo": "calor",
+   "nivel": 3,
+   "gravidade": 2,
+   "inicio": "2027-01-02T09:11-03:00",
+   "fim": "2027-01-02T13:00-03:00",
+   "emitido": "2027-01-02T09:11-03:00",
+   "titulo": "Permanencia do Nivel 3 de calor neste sabado (02/01). Hidrate-se, use roupas leves e aplique protetor solar. Em caso de emergencia, 199.",
+   "texto": "Defesa civil de Niterói informa: Devido aos registros de temperatura do ar elevados e umidade relativa nos últimos dias, o Nível de Calor está no NÍVEL 3.",
+   "orientacao": "Crianças, idosos e animais de estimação precisam de cuidado redobrado Mantenha-se em locais frescos Beba bastante água e evite ficar exposto ao sol nos horários mais quentes do dia Opte por refeições leves e alimentos ricos em água, como frutas, verduras e legumes; Use roupas leves e claras, aplique protetor solar, utilize chapéu ou sombrinha e procure permanecer na sombra sempre que possível.",
+   "url": null,
+   "rotulo": "Alerta"
+  }
+ ],
+ "estado_do_tempo": "evento"
 }
