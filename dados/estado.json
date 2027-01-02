@@ -1,26 +1,26 @@
 {
  "fontes": {
   "boias:ilha-do-pai": {
-   "tentou": "2027-01-02T04:24-03:00",
-   "ok": "2027-01-02T04:24-03:00",
+   "tentou": "2027-01-02T04:48-03:00",
+   "ok": "2027-01-02T04:48-03:00",
    "falhas": 0,
    "erro": null
   },
   "boias:rj-4": {
-   "tentou": "2027-01-02T04:24-03:00",
-   "ok": "2027-01-02T04:24-03:00",
+   "tentou": "2027-01-02T04:48-03:00",
+   "ok": "2027-01-02T04:48-03:00",
    "falhas": 0,
    "erro": null
   },
   "noaa": {
-   "tentou": "2027-01-02T03:48-03:00",
-   "ok": "2027-01-02T03:48-03:00",
+   "tentou": "2027-01-02T04:48-03:00",
+   "ok": "2027-01-02T04:48-03:00",
    "falhas": 0,
    "erro": null
   },
   "gfs": {
-   "tentou": "2027-01-02T03:48-03:00",
-   "ok": "2027-01-02T03:48-03:00",
+   "tentou": "2027-01-02T04:48-03:00",
+   "ok": "2027-01-02T04:48-03:00",
    "falhas": 0,
    "erro": null
   },
@@ -31,9 +31,9 @@
    "erro": null
   },
   "inpe": {
-   "tentou": "2027-01-02T04:24-03:00",
+   "tentou": "2027-01-02T04:48-03:00",
    "ok": "2027-01-01T20:24-03:00",
-   "falhas": 5,
+   "falhas": 6,
    "erro": "FonteFalhou: previsao do INPE velha",
    "fora_desde": "2027-01-02T02:24-03:00"
   },
@@ -68,10 +68,10 @@
    "erro": null
   },
   "agua": {
-   "tentou": "2027-01-02T03:48-03:00",
+   "tentou": "2027-01-02T04:48-03:00",
    "erro": null,
    "falhas": 0,
-   "ok": "2027-01-02T03:48-03:00"
+   "ok": "2027-01-02T04:48-03:00"
   },
   "idap": {
    "tentou": "2027-01-02T04:24-03:00",
@@ -94,20 +94,20 @@
  },
  "cache": {
   "boias:ilha-do-pai": {
-   "altura": 1.36,
-   "periodo": 6.74,
-   "direcao": 156.96,
+   "altura": 1.38,
+   "periodo": 9.85,
+   "direcao": 169.54,
    "swell": {
-    "altura": 0.89,
-    "periodo": 11.13,
-    "direcao": 174.75
+    "altura": 0.86,
+    "periodo": 10.67,
+    "direcao": 187.89
    },
    "vaga": {
-    "altura": 1.03,
-    "periodo": 6.74,
-    "direcao": 134.13
+    "altura": 1.07,
+    "periodo": 9.85,
+    "direcao": 179.04
    },
-   "hora": "2027-01-02T04:00-03:00",
+   "hora": "2027-01-02T04:20-03:00",
    "tipo": "medido",
    "fonte": "ilha-do-pai",
    "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -7486,37 +7486,37 @@
   },
   "boias:rj-4": {
    "altura": 0.82,
-   "periodo": 11.1,
-   "direcao": 134.485,
+   "periodo": 10.5,
+   "direcao": 120.685,
    "swell": null,
    "vaga": null,
-   "hora": "2027-01-02T03:21-03:00",
+   "hora": "2027-01-02T04:21-03:00",
    "tipo": "medido",
    "fonte": "rj-4",
    "fonte_txt": "boia RJ-4, perto de Copacabana (SiMCosta)",
-   "temp_agua": 26.19,
+   "temp_agua": 26.14,
    "vento": {
-    "kmh": 3,
-    "direcao": 78.985
+    "kmh": 9,
+    "direcao": 58.985
    }
   }
  },
  "paineis": {
   "ilha-do-pai": {
-   "altura": 1.36,
-   "periodo": 6.74,
-   "direcao": 156.96,
+   "altura": 1.38,
+   "periodo": 9.85,
+   "direcao": 169.54,
    "swell": {
-    "altura": 0.89,
-    "periodo": 11.13,
-    "direcao": 174.75
+    "altura": 0.86,
+    "periodo": 10.67,
+    "direcao": 187.89
    },
    "vaga": {
-    "altura": 1.03,
-    "periodo": 6.74,
-    "direcao": 134.13
+    "altura": 1.07,
+    "periodo": 9.85,
+    "direcao": 179.04
    },
-   "hora": "2027-01-02T04:00-03:00",
+   "hora": "2027-01-02T04:20-03:00",
    "tipo": "medido",
    "fonte": "ilha-do-pai",
    "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -7524,10 +7524,6 @@
    "vento": null,
    "chave": "ilha-do-pai",
    "serie": [
-    [
-     "2026-12-31T04:00-03:00",
-     0.85
-    ],
     [
      "2026-12-31T05:00-03:00",
      0.85
@@ -7727,25 +7723,21 @@
   },
   "rj-4": {
    "altura": 0.82,
-   "periodo": 11.1,
-   "direcao": 134.485,
+   "periodo": 10.5,
+   "direcao": 120.685,
    "swell": null,
    "vaga": null,
-   "hora": "2027-01-02T03:21-03:00",
+   "hora": "2027-01-02T04:21-03:00",
    "tipo": "medido",
    "fonte": "rj-4",
    "fonte_txt": "boia RJ-4, perto de Copacabana (SiMCosta)",
-   "temp_agua": 26.19,
+   "temp_agua": 26.14,
    "vento": {
-    "kmh": 3,
-    "direcao": 78.985
+    "kmh": 9,
+    "direcao": 58.985
    },
    "chave": "rj-4",
    "serie": [
-    [
-     "2026-12-31T04:00-03:00",
-     0.77
-    ],
     [
      "2026-12-31T05:00-03:00",
      0.76
@@ -7925,6 +7917,10 @@
     [
      "2027-01-02T03:00-03:00",
      0.82
+    ],
+    [
+     "2027-01-02T04:00-03:00",
+     0.89
     ]
    ],
    "curto": "Copacabana",
