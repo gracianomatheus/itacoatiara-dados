@@ -195,6 +195,23 @@ class Condicao(unittest.TestCase):
     def test_veredito_ligado(self):
         s = self.k(manual(veredito=True), ilha=self.boia(2.0)); self.assertEqual(s["textos"]["surfista"]["titulo"], "DIA DE ONDA"); self.assertEqual(s["nota"], 5)
 
+    def test_textos_da_versao_4(self):
+        for h, t in ((.3, "MAR LISO"), (.4, "ONDAS PEQUENAS"), (.9, "ONDAS PEQUENAS"), (1.2, "ONDAS MÉDIAS"), (1.8, "NEM SE ATREVA!")):
+            v = self.k(ilha=self.boia(h))["v4"]["textos"]; self.assertEqual(v["morador"]["titulo"], t); self.assertEqual(v["visitante"]["grande"] + " " + v["visitante"]["sub"], t)
+            self.assertEqual(v["surfista"]["titulo"], "MAR GRANDE" if h > 1.5 else t); self.assertNotRegex(json.dumps(v, ensure_ascii=False), r"no raso|None|%s|VAI DAR")
+
+    def test_hoje_vai_dar_praia_exige_tudo(self):
+        from coleta import falas
+        base = dict(mar=dict(altura=.3, periodo=7, direcao=180), vento=motor.vento_pronto(dict(kmh=6, direcao=45)), chuva24=dict(mm=0), avisos=[], sol=dict(nasce="05:10", poe="18:39"),
+                    agua=dict(situacao="própria", coleta="2026-12-22", ultima="própria", pontos=[]), mare=dict(eventos=[dict(t="2026-12-28T13:00-03:00", tipo="cheia")]))
+        quando = dt.datetime(2026, 12, 28, 13, 0, tzinfo=UTC); noite = dt.datetime(2026, 12, 28, 5, 0, tzinfo=UTC)
+        p = falas.pacote(base, quando, True); self.assertEqual((p["condicao"], p["textos"]["morador"]["titulo"]), ("itacoaradise", "HOJE VAI DAR PRAIA"))
+        self.assertIn("BANDEIRA VERDE", p["textos"]["visitante"]["frase"]); self.assertEqual(p["reserva"]["textos"]["morador"]["titulo"], "MAR LISO")
+        for d, q, lig in ((base, quando, False), (base, noite, True), (dict(base, mar=dict(base["mar"], altura=.4)), quando, True), (dict(base, vento=motor.vento_pronto(dict(kmh=16, direcao=180))), quando, True),
+                          (dict(base, mare=dict(eventos=[dict(t="2026-12-28T13:00-03:00", tipo="baixa")])), quando, True), (dict(base, chuva24=dict(mm=2)), quando, True), (dict(base, agua=dict(base["agua"], situacao="imprópria")), quando, True),
+                          (dict(base, avisos=[dict(tipo="umidade", gravidade=1, inicio="2026-12-28T00:00-03:00", fim="2026-12-28T23:00-03:00")]), quando, True)):
+            self.assertNotIn("VAI DAR", json.dumps(falas.pacote(d, q, lig), ensure_ascii=False))
+
     def test_itacoaradise_exige_tudo(self):
         d = dict(mar=dict(altura=.4), vento=motor.vento_pronto(dict(kmh=6, direcao=45)), chuva24=dict(mm=0), agua=dict(situacao="própria"), avisos=[],
                  mare=dict(eventos=[dict(t="2026-12-28T13:00-03:00", tipo="cheia")]))

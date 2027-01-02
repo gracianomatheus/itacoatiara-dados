@@ -159,7 +159,7 @@ def roda(agora, estado, manual, rede):
              agua=motor.agua(agua, agora), avisos=lista, sem_verificar=sem,
              fontes={k: dict(ok=v.get("ok"), falhas=v.get("falhas", 0), fora_desde=v.get("fora_desde"), erro=v.get("erro")) for k, v in F.items()})
     cfg = (le_json(os.path.join(M, "config.json")) if manual is None else manual["config"]) or {}
-    s = motor.site(d, agora, cfg.get("veredito_publicado") is True)
+    s = motor.site(d, agora, cfg.get("veredito_publicado") is True, cfg.get("hoje_vai_dar_praia") is True)
     s["gatilho"], s["temp_agua"] = E["gatilho"], ta
     s["boias"] = [motor.boia_pronta(P[k]) for k in MAR.BOIAS if P.get(k) and (agora - hora(P[k]["hora"])).total_seconds() < 45 * 86400]
     for b in s["boias"]:

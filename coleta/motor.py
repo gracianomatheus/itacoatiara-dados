@@ -176,7 +176,8 @@ def sem_calor(d, agora, ligado):
     return dict(condicao=k, textos=textos(k, x, ligado, agora))
 
 
-def site(d, agora, ligado):
+def site(d, agora, ligado, vai=False):
+    from . import falas
     k = condicao(d, agora)
     m = d["mar"]
     if m:
@@ -187,6 +188,6 @@ def site(d, agora, ligado):
                 m[p] = dict(m[p], rumo=None if m[p].get("direcao") is None else rumo(m[p]["direcao"]))
         m.pop("vento", None)
     faixa = [a for a in d["avisos"] if hora(a["inicio"]) <= agora]
-    return dict(versao=1, atualizado=hora(agora).isoformat(timespec="minutes"), veredito_publicado=ligado, condicao=k, textos=textos(k, d, ligado, agora), sem_calor=sem_calor(d, agora, ligado) if k == "calor" else None,
+    return dict(versao=1, atualizado=hora(agora).isoformat(timespec="minutes"), veredito_publicado=ligado, condicao=k, textos=textos(k, d, ligado, agora), sem_calor=sem_calor(d, agora, ligado) if k == "calor" else None, v4=falas.pacote(d, agora, vai),
                 nota=nota(d) if ligado else None, mar=m, vento=d["vento"], tempo=d["tempo"], chuva24=d["chuva24"], agua=d["agua"], mare=d["mare"], sol=d["sol"],
                 previsao=d["previsao"], avisos=dict(lista=d["avisos"], sem_verificar=d["sem_verificar"]), fontes=d["fontes"])
