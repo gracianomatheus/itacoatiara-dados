@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizado": "2027-01-01T21:48-03:00",
+ "atualizado": "2027-01-01T22:24-03:00",
  "veredito_publicado": false,
  "condicao": "chuva",
  "textos": {
@@ -15,38 +15,38 @@
    "frase": "Há aviso oficial de chuva. Se já estiver na praia, saia da água ao primeiro trovão."
   },
   "surfista": {
-   "titulo": "MAR COM ONDA",
-   "frase": "Vaga de vento de sul, 0,9 m e 8 s. Vento sudoeste de 7 km/h, do mar: mexe a onda."
+   "titulo": "MAR PEQUENO",
+   "frase": "Vaga de vento de sul, 0,9 m e 7 s. Vento sudoeste de 7 km/h, do mar: mexe a onda."
   }
  },
  "sem_calor": null,
  "nota": null,
  "mar": {
-  "altura": 1.01,
-  "periodo": 8.0,
-  "direcao": 166.86,
+  "altura": 0.99,
+  "periodo": 6.92,
+  "direcao": 168.07,
   "swell": {
    "altura": 0.42,
-   "periodo": 10.24,
-   "direcao": 142.24,
+   "periodo": 12.19,
+   "direcao": 157.19,
    "rumo": "SE"
   },
   "vaga": {
-   "altura": 0.92,
-   "periodo": 8.0,
-   "direcao": 200.31,
+   "altura": 0.89,
+   "periodo": 6.92,
+   "direcao": 196.5,
    "rumo": "S"
   },
-  "hora": "2027-01-01T21:30-03:00",
+  "hora": "2027-01-01T22:00-03:00",
   "tipo": "medido",
   "fonte": "ilha-do-pai",
   "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
   "temp_agua": null,
   "reserva": false,
   "rumo": "S",
-  "tamanho": "com onda",
-  "energia": 641,
-  "potencia": 4.0
+  "tamanho": "pequeno",
+  "energia": 616,
+  "potencia": 3.3
  },
  "vento": {
   "kmh": 7,
@@ -59,7 +59,7 @@
  "tempo": {
   "temp": 29,
   "indice": 32,
-  "hora": "2027-01-01T21:00-03:00",
+  "hora": "2027-01-01T22:00-03:00",
   "fonte": "INMET, estação Niterói",
   "resumo": "Muitas nuvens com chuva isolada"
  },
@@ -1312,25 +1312,25 @@
  },
  "fontes": {
   "boias:ilha-do-pai": {
-   "ok": "2027-01-01T21:48-03:00",
+   "ok": "2027-01-01T22:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "boias:rj-4": {
-   "ok": "2027-01-01T21:48-03:00",
+   "ok": "2027-01-01T22:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "noaa": {
-   "ok": "2027-01-01T21:24-03:00",
+   "ok": "2027-01-01T22:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "gfs": {
-   "ok": "2027-01-01T21:24-03:00",
+   "ok": "2027-01-01T22:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1354,19 +1354,19 @@
    "erro": null
   },
   "estacao": {
-   "ok": "2027-01-01T21:24-03:00",
+   "ok": "2027-01-01T22:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "previsao_inmet": {
-   "ok": "2027-01-01T21:24-03:00",
+   "ok": "2027-01-01T22:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "metar": {
-   "ok": "2027-01-01T21:24-03:00",
+   "ok": "2027-01-01T22:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1384,19 +1384,19 @@
    "erro": null
   },
   "idap": {
-   "ok": "2027-01-01T21:48-03:00",
+   "ok": "2027-01-01T22:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "inmet": {
-   "ok": "2027-01-01T21:48-03:00",
+   "ok": "2027-01-01T22:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
   },
   "marinha": {
-   "ok": "2027-01-01T21:24-03:00",
+   "ok": "2027-01-01T22:24-03:00",
    "falhas": 0,
    "fora_desde": null,
    "erro": null
@@ -1414,22 +1414,22 @@
  },
  "boias": [
   {
-   "altura": 1.01,
-   "periodo": 8.0,
-   "direcao": 166.86,
+   "altura": 0.99,
+   "periodo": 6.92,
+   "direcao": 168.07,
    "swell": {
     "altura": 0.42,
-    "periodo": 10.24,
-    "direcao": 142.24,
+    "periodo": 12.19,
+    "direcao": 157.19,
     "rumo": "SE"
    },
    "vaga": {
-    "altura": 0.92,
-    "periodo": 8.0,
-    "direcao": 200.31,
+    "altura": 0.89,
+    "periodo": 6.92,
+    "direcao": 196.5,
     "rumo": "S"
    },
-   "hora": "2027-01-01T21:30-03:00",
+   "hora": "2027-01-01T22:00-03:00",
    "tipo": "medido",
    "fonte": "ilha-do-pai",
    "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -1628,6 +1628,10 @@
     [
      "2027-01-01T21:00-03:00",
      1.05
+    ],
+    [
+     "2027-01-01T22:00-03:00",
+     0.99
     ]
    ],
    "curto": "Ilha do Pai",
