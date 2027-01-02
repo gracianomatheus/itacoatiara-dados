@@ -1,14 +1,14 @@
 {
  "fontes": {
   "boias:ilha-do-pai": {
-   "tentou": "2027-01-01T23:48-03:00",
-   "ok": "2027-01-01T23:48-03:00",
+   "tentou": "2027-01-02T00:18-03:00",
+   "ok": "2027-01-02T00:18-03:00",
    "falhas": 0,
    "erro": null
   },
   "boias:rj-4": {
-   "tentou": "2027-01-01T23:48-03:00",
-   "ok": "2027-01-01T23:48-03:00",
+   "tentou": "2027-01-02T00:18-03:00",
+   "ok": "2027-01-02T00:18-03:00",
    "falhas": 0,
    "erro": null
   },
@@ -43,8 +43,8 @@
    "erro": null
   },
   "estacao": {
-   "tentou": "2027-01-01T23:23-03:00",
-   "ok": "2027-01-01T23:23-03:00",
+   "tentou": "2027-01-02T00:18-03:00",
+   "ok": "2027-01-02T00:18-03:00",
    "falhas": 0,
    "erro": null
   },
@@ -55,8 +55,8 @@
    "erro": null
   },
   "metar": {
-   "tentou": "2027-01-01T23:23-03:00",
-   "ok": "2027-01-01T23:23-03:00",
+   "tentou": "2027-01-02T00:18-03:00",
+   "ok": "2027-01-02T00:18-03:00",
    "falhas": 0,
    "erro": null
   },
@@ -73,40 +73,40 @@
    "ok": "2027-01-01T23:48-03:00"
   },
   "idap": {
-   "tentou": "2027-01-01T23:48-03:00",
-   "ok": "2027-01-01T23:48-03:00",
+   "tentou": "2027-01-02T00:18-03:00",
+   "ok": "2027-01-02T00:18-03:00",
    "falhas": 0,
    "erro": null
   },
   "inmet": {
-   "tentou": "2027-01-01T23:48-03:00",
-   "ok": "2027-01-01T23:48-03:00",
+   "tentou": "2027-01-02T00:18-03:00",
+   "ok": "2027-01-02T00:18-03:00",
    "falhas": 0,
    "erro": null
   },
   "marinha": {
-   "tentou": "2027-01-01T23:23-03:00",
-   "ok": "2027-01-01T23:23-03:00",
+   "tentou": "2027-01-02T00:18-03:00",
+   "ok": "2027-01-02T00:18-03:00",
    "falhas": 0,
    "erro": null
   }
  },
  "cache": {
   "boias:ilha-do-pai": {
-   "altura": 1.1,
+   "altura": 1.06,
    "periodo": 6.74,
-   "direcao": 155.05,
+   "direcao": 150.6,
    "swell": {
-    "altura": 0.51,
-    "periodo": 12.8,
-    "direcao": 170.58
+    "altura": 0.52,
+    "periodo": 12.19,
+    "direcao": 181.8
    },
    "vaga": {
-    "altura": 0.98,
+    "altura": 0.93,
     "periodo": 6.74,
-    "direcao": 136.51
+    "direcao": 128.66
    },
-   "hora": "2027-01-01T23:30-03:00",
+   "hora": "2027-01-02T00:00-03:00",
    "tipo": "medido",
    "fonte": "ilha-do-pai",
    "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -7423,12 +7423,12 @@
    "minima": 26.0
   },
   "metar": {
-   "hora": "2027-01-01T23:00-03:00",
+   "hora": "2027-01-02T00:00-03:00",
    "fonte": "METAR, aeroporto Santos Dumont",
-   "temp": 27,
+   "temp": 25,
    "vento": {
-    "kmh": 11,
-    "direcao": 150.0
+    "kmh": 19,
+    "direcao": 160.0
    }
   },
   "open-meteo-tempo": {
@@ -7443,22 +7443,7 @@
    "chuva24": 0.0
   },
   "idap": [],
-  "inmet": [
-   {
-    "id": "inmet-56942",
-    "fonte": "INMET",
-    "tipo": "chuva",
-    "nivel": null,
-    "gravidade": 1,
-    "inicio": "2027-01-01T00:00-03:00",
-    "fim": "2027-01-01T23:59-03:00",
-    "emitido": null,
-    "titulo": "Tempestade: perigo potencial",
-    "texto": "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos.",
-    "orientacao": "Em caso de rajadas de vento: (não se abrigue debaixo de árvores, pois há leve risco de queda e descargas elétricas e não estacione veículos próximos a torres de transmissão e placas de propaganda).  Evite usar aparelhos eletrônicos ligados à tomada.  Obtenha mais informações junto à Defesa Civil (telefone 199) e ao Corpo de Bombeiros (telefone 193).",
-    "url": "https://avisos.inmet.gov.br/56942"
-   }
-  ],
+  "inmet": [],
   "marinha": [],
   "agua": {
    "coleta": "2026-12-29",
@@ -7497,20 +7482,20 @@
  },
  "paineis": {
   "ilha-do-pai": {
-   "altura": 1.1,
+   "altura": 1.06,
    "periodo": 6.74,
-   "direcao": 155.05,
+   "direcao": 150.6,
    "swell": {
-    "altura": 0.51,
-    "periodo": 12.8,
-    "direcao": 170.58
+    "altura": 0.52,
+    "periodo": 12.19,
+    "direcao": 181.8
    },
    "vaga": {
-    "altura": 0.98,
+    "altura": 0.93,
     "periodo": 6.74,
-    "direcao": 136.51
+    "direcao": 128.66
    },
-   "hora": "2027-01-01T23:30-03:00",
+   "hora": "2027-01-02T00:00-03:00",
    "tipo": "medido",
    "fonte": "ilha-do-pai",
    "fonte_txt": "boia da Ilha do Pai (SiMCosta)",
@@ -7709,6 +7694,10 @@
     [
      "2027-01-01T23:00-03:00",
      1.02
+    ],
+    [
+     "2027-01-02T00:00-03:00",
+     1.06
     ]
    ],
    "curto": "Ilha do Pai",
@@ -8087,6 +8076,10 @@
    "1798848000": [
     1.05,
     0
+   ],
+   "1798858800": [
+    1.06,
+    0
    ]
   },
   "previsto": {
@@ -8442,7 +8435,6 @@
   "mostrando": "ilha-do-pai"
  },
  "chuva": {
-  "2026-12-30T00:00-03:00": 0.0,
   "2026-12-30T01:00-03:00": 0.0,
   "2026-12-30T02:00-03:00": 0.0,
   "2026-12-30T03:00-03:00": 0.0,
@@ -8515,22 +8507,6 @@
   "2027-01-01T22:00-03:00": 0.0,
   "2027-01-01T23:00-03:00": 0.0
  },
- "avisos": [
-  {
-   "id": "inmet-56942",
-   "fonte": "INMET",
-   "tipo": "chuva",
-   "nivel": null,
-   "gravidade": 1,
-   "inicio": "2027-01-01T00:00-03:00",
-   "fim": "2027-01-01T23:59-03:00",
-   "emitido": null,
-   "titulo": "Tempestade: perigo potencial",
-   "texto": "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos.",
-   "orientacao": "Em caso de rajadas de vento: (não se abrigue debaixo de árvores, pois há leve risco de queda e descargas elétricas e não estacione veículos próximos a torres de transmissão e placas de propaganda). Evite usar aparelhos eletrônicos ligados à tomada. Obtenha mais informações junto à Defesa Civil (telefone 199) e ao Corpo de Bombeiros (telefone 193).",
-   "url": "https://avisos.inmet.gov.br/56942",
-   "rotulo": "Atenção"
-  }
- ],
- "estado_do_tempo": "atencao"
+ "avisos": [],
+ "estado_do_tempo": "normal"
 }
